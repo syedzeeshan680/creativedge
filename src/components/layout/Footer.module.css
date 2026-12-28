@@ -2,7 +2,7 @@
 .footer {
   position: relative;
   background: var(--footer-bg);
-  color: var(--color-on-accent);
+  color: var(--color-text);
 }
 
 /* ---------- Staircase: stands on the footer's top edge, over the section above */
@@ -22,7 +22,7 @@
 .step span {
   width: var(--footer-tile);
   height: var(--footer-tile);
-  background: color-mix(in srgb, var(--color-accent-light) calc(var(--tone) * 60%), var(--footer-bg));
+  background: color-mix(in srgb, var(--color-accent) calc(var(--tone) * 100%), var(--footer-bg));
   transition: background-color var(--motion-duration-slow) var(--motion-ease-out);
 }
 
@@ -44,6 +44,7 @@
 }
 
 .prompt {
+  color: var(--color-text-muted);
   font-size: var(--fs-body-lg);
 }
 
@@ -54,13 +55,14 @@
   line-height: var(--lh-heading);
   letter-spacing: var(--ls-display);
   text-decoration: underline;
+  text-decoration-color: var(--color-accent);
   text-decoration-thickness: 0.05em;
   text-underline-offset: 0.16em;
   transition: text-decoration-color var(--motion-duration-base) var(--motion-ease-standard);
 }
 
 .email:hover {
-  text-decoration-color: transparent;
+  text-decoration-color: var(--color-text);
 }
 
 .phone {
@@ -85,6 +87,13 @@
 .links li a {
   display: inline-block;
   padding-block: var(--space-1);
+  color: var(--color-text-muted);
+  transition: color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+.links li a:hover,
+.bottom a:hover {
+  color: var(--color-text);
 }
 
 .links a:hover,
@@ -104,6 +113,7 @@
   justify-content: space-between;
   gap: var(--space-3) var(--space-6);
   margin-top: var(--space-10);
+  color: var(--color-text-muted);
   font-size: var(--fs-small);
 }
 
@@ -113,10 +123,14 @@
   gap: var(--space-2) var(--space-5);
 }
 
-/* ---------- Wordmark: fills the row and stands on the bottom of the page */
+/* ---------- Wordmark: fills the row and stands on the bottom of the page.
+   FooterWordmark.jsx sets --p (0–1) per letter: how close the pointer is. */
 .markRow {
   container-type: inline-size;
-  margin-top: var(--space-5);
+  padding-top: calc(min(100vw, var(--container-max)) * var(--footer-mark-scale) * 0.72 * var(--footer-mark-stretch)); /* room to grow */
+  margin-top: var(--space-4);
+  cursor: default;
+  user-select: none;
 }
 
 .mark {
@@ -126,6 +140,28 @@
   line-height: 0.72; /* cap height: no empty space under the letters */
   letter-spacing: var(--ls-display);
   white-space: nowrap;
+}
+
+.mark span {
+  --p: 0;
+  display: inline-block;
+  color: color-mix(in srgb, var(--color-accent) calc(var(--p) * 100%), var(--color-text));
+  transform: scaleY(calc(1 + var(--p) * var(--footer-mark-stretch)));
+  transform-origin: bottom;
+  transition:
+    transform var(--motion-duration-slow) var(--motion-ease-out),
+    color var(--motion-duration-slow) var(--motion-ease-out);
+}
+
+/* Follow the pointer quickly, settle back slowly */
+.markRow:hover .mark span {
+  transition-duration: var(--motion-duration-base);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mark span {
+    transform: none;
+  }
 }
 
 @media (min-width: 810px) {

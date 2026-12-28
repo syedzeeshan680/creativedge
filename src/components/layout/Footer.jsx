@@ -1,5 +1,6 @@
 import { brand, footer, nav } from '../../content/site.js'
 import { withBase } from '../../utils/base.js'
+import FooterWordmark from './FooterWordmark.jsx'
 import styles from './Footer.module.css'
 
 /**
@@ -8,11 +9,11 @@ import styles from './Footer.module.css'
  */
 const STAIRS = [[0], [0.5, 0.15], [0.1, 0.7, 0.3], [0.4, 0, 0.55, 0.9]]
 
-/** Site footer (every page): blue slab whose top edge is the hero's staircase. */
+/** Site footer (every page): dark slab with the hero's staircase on its top edge. */
 export default function Footer() {
   const [user, domain] = brand.email.split('@')
   return (
-    <footer className={styles.footer}>
+    <footer data-theme="dark" className={styles.footer}>
       <div className={styles.stairs} aria-hidden="true">
         {STAIRS.map((column, c) => (
           <div key={c} className={styles.step}>
@@ -75,9 +76,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div className={styles.markRow} aria-hidden="true">
-          <p className={styles.mark}>{brand.wordmark}</p>
-        </div>
+        <FooterWordmark text={brand.wordmark} />
       </div>
     </footer>
   )
