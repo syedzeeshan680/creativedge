@@ -4,6 +4,7 @@ import { track } from './utils/campaign.js'
 import Router from './router/Router.jsx'
 import { useRouter } from './router/useRouter.js'
 import Navbar from './components/layout/Navbar.jsx'
+import Footer from './components/layout/Footer.jsx'
 import Contact from './components/sections/Contact.jsx'
 import HomePage from './pages/HomePage.jsx'
 import ServicesIndex from './pages/ServicesIndex.jsx'
@@ -66,6 +67,7 @@ export default function App() {
           <Routes />
           <Contact />
         </main>
+        <Footer />
       </BookCallProvider>
     </Router>
   )

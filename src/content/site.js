@@ -789,7 +789,7 @@ export const footer = {
   // e.g. { city: 'London', address: '…' }: shown in the footer, the menu and the JSON-LD
   offices: [],
   legal: [{ label: 'Privacy Policy', href: '/privacy-policy' }, { label: 'Terms of Use', href: '/terms-of-use' }],
-  cta: 'Contact us',
+  prompt: 'Prefer email? Write to us.',
 }
 
 export const bookCall = {

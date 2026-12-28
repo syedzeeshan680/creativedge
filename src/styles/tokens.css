@@ -250,6 +250,12 @@
   --hero-rule-gap-top: var(--space-7);  /* headline → divider */
   --hero-rule-color: linear-gradient(90deg, rgb(255 255 255 / 0.28), rgb(255 255 255 / 0.06));
 
+  /* ---------- 15c. Footer (blue slab with the hero's staircase on top) */
+  --footer-bg: var(--palette-blue-600);
+  --footer-tile: clamp(2.75rem, 1.6rem + 3.6vw, 5rem); /* 44 → 80px */
+  --footer-stairs: calc(var(--footer-tile) * 4); /* 4 = tallest column in Footer.jsx */
+  --footer-mark-scale: 0.152; /* wordmark size as a share of the row width */
+
   /* ---------- 16. Generated backdrop tones (hero, case studies, studios)
      Each tone = base gradient (a → b → c) + glow colours. */
   /* Names kept for compatibility; all tones now sit in the blue family. */

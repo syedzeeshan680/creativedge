@@ -28,6 +28,7 @@
 | Site address for canonical / sitemap / social cards | `VITE_SITE_URL` in `.env` (see `.env.example`; default https://creativedge.digital) |
 | Where the forms send leads | `VITE_LEAD_ENDPOINT` in `.env` (JSON POST, see `src/utils/leads.js`) |
 | Hero CTA, proof figures, form reassurance lines | `cro` in `site.js` |
+| Footer look (blue, staircase, big wordmark) | `tokens.css` section 15c (`--footer-*`), `src/components/layout/Footer.*`; links and text: `footer` in `site.js` |
 | Home section order / add / remove | `src/pages/HomePage.jsx` |
 | Routes (which URL shows which page) | `src/App.jsx` (`Routes`) |
 | A service page's text (hero, cards, steps, FAQ…) | `src/content/services/pages/<slug>.json` |
@@ -86,7 +87,7 @@ src/
   components/sections/     Hero, LogoStrip, About, CompanyCard, CaseStudies,
                            Services, Studios, WhyUs, Testimonials,
                            Technologies, Compliance, Industries, Faq,
-                           Contact (form + footer)
+                           Contact (form)
 ```
 
 ```

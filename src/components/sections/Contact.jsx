@@ -4,7 +4,7 @@ import { useBookCall } from '../../context/useBookCall.js'
 import { submitLead } from '../../utils/leads.js'
 import Section from '../layout/Section.jsx'
 import BlockButton from '../ui/BlockButton.jsx'
-import { ArrowLink, Dots, SectionLabel, TwoTone } from '../ui/Kit.jsx'
+import { Dots, SectionLabel, TwoTone } from '../ui/Kit.jsx'
 import Reveal from '../ui/Reveal.jsx'
 import CompanyCard from './CompanyCard.jsx'
 import styles from './Contact.module.css'
@@ -13,7 +13,7 @@ import { withBase } from '../../utils/base.js'
 const isEmail = (v) => /^\S+@\S+\.\S+$/.test(v)
 
 /**
- * Contact form + footer: the site's one central conversion point (every page).
+ * Contact form: the site's one central conversion point (every page).
  * Leads go through submitLead() (src/utils/leads.js) with the page topic and
  * the visit's campaign data.
  */
@@ -120,56 +120,6 @@ export default function Contact() {
             </form>
           )}
         </div>
-      </div>
-
-      {/* ---------- Footer */}
-      <footer className={`grid-4 ${styles.footerRow}`}>
-        <div className={styles.offices}>
-          {footer.offices.map((o) => (
-            <div key={o.city} className={styles.office}>
-              <strong>{o.city}</strong>
-              <p>{o.address}</p>
-            </div>
-          ))}
-        </div>
-        <nav className={styles.links} aria-label="Footer">
-          {footer.columns.map((col) => (
-            <div key={col.title}>
-              <p>{col.title}</p>
-              <ul>
-                {col.links.map((l) => (
-                  <li key={l.label}>
-                    <a href={withBase(l.href)}>{l.label}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </nav>
-        <div className={styles.reach}>
-          <a href={`mailto:${brand.email}`} className={styles.email}>
-            {/* Long addresses wrap after the @, never inside a word */}
-            {brand.email.split('@')[0]}@<wbr />
-            {brand.email.split('@')[1]}
-          </a>
-          {brand.phone && (
-            <a href={`tel:${brand.phone.replace(/\D/g, '')}`} className={styles.phone}>
-              {brand.phone}
-            </a>
-          )}
-          <ArrowLink href={`mailto:${brand.email}`}>{footer.cta}</ArrowLink>
-        </div>
-      </footer>
-
-      <div className={`grid-4 ${styles.bottom}`}>
-        <span className={styles.copy}>{brand.copyright}</span>
-        <span className={styles.legal}>
-          {footer.legal.map((l) => (
-            <a key={l.label} href={withBase(l.href)}>
-              {l.label}
-            </a>
-          ))}
-        </span>
       </div>
     </Section>
   )

@@ -1,0 +1,136 @@
+/* Colours and sizes: tokens.css → "Footer". */
+.footer {
+  position: relative;
+  background: var(--footer-bg);
+  color: var(--color-on-accent);
+}
+
+/* ---------- Staircase: stands on the footer's top edge, over the section above */
+.stairs {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.step {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.step span {
+  width: var(--footer-tile);
+  height: var(--footer-tile);
+  background: color-mix(in srgb, var(--color-accent-light) calc(var(--tone) * 60%), var(--footer-bg));
+  transition: background-color var(--motion-duration-slow) var(--motion-ease-out);
+}
+
+.step span:hover {
+  background: var(--color-accent-light);
+  transition-duration: 0ms;
+}
+
+/* ---------- Content */
+.inner {
+  padding-top: var(--section-pad-y-sm);
+  overflow: hidden;
+}
+
+.reach {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+
+.prompt {
+  font-size: var(--fs-body-lg);
+}
+
+.email {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-display);
+  text-decoration: underline;
+  text-decoration-thickness: 0.05em;
+  text-underline-offset: 0.16em;
+  transition: text-decoration-color var(--motion-duration-base) var(--motion-ease-standard);
+}
+
+.email:hover {
+  text-decoration-color: transparent;
+}
+
+.phone {
+  font-size: var(--fs-h5);
+}
+
+.links,
+.offices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-7) var(--grid-gap);
+  margin-top: var(--space-10);
+}
+
+.colTitle {
+  margin-bottom: var(--space-3);
+  font-family: var(--font-display);
+  font-size: var(--fs-h5);
+  letter-spacing: var(--ls-subheading);
+}
+
+.links li a {
+  display: inline-block;
+  padding-block: var(--space-1);
+}
+
+.links a:hover,
+.bottom a:hover,
+.phone:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.footer a:focus-visible {
+  outline-color: currentColor;
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  margin-top: var(--space-10);
+  font-size: var(--fs-small);
+}
+
+.bottom ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+/* ---------- Wordmark: fills the row and stands on the bottom of the page */
+.markRow {
+  container-type: inline-size;
+  margin-top: var(--space-5);
+}
+
+.mark {
+  font-family: var(--font-display);
+  font-size: calc(100cqi * var(--footer-mark-scale));
+  font-weight: var(--fw-medium);
+  line-height: 0.72; /* cap height: no empty space under the letters */
+  letter-spacing: var(--ls-display);
+  white-space: nowrap;
+}
+
+@media (min-width: 810px) {
+  .links,
+  .offices {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
