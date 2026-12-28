@@ -1,0 +1,353 @@
+{
+ "slug": "indie-game-development",
+ "source": "https://www.cubix.co/indie-game-development/",
+ "label": "indie-game-development",
+ "metaTitle": "Indie Game Development Company | Hire Indie Game Developers",
+ "description": "We're an indie game development company, helping you realize your unique game visions and building scalable, enthralling games that excite millions of players.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Indie Game Development Company",
+   "text": [
+    "Our unwavering commitment to providing unrivaled indie game development services makes us a trustworthy partner who brings game visions to life."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Tech-savvy indie games that scale effortlessly",
+   "text": [],
+   "stats": [
+    {
+     "value": "300+",
+     "label": "Games Delivered"
+    },
+    {
+     "value": "250+",
+     "label": "Developers & Designers"
+    },
+    {
+     "value": "10+",
+     "label": "Years of Experience"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our indie Game Development Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Concept Design",
+     "text": "You have an incredible game idea - our experts can refine it further. Our team crafts perfection-driven concept game designs that resonate perfectly with your ideas."
+    },
+    {
+     "title": "Full-suite Game Development",
+     "text": "Our game developers bolster your development workflows by harnessing advanced tools and engines to build games that boost your popularity in the gaming industry."
+    },
+    {
+     "title": "Art & Animation",
+     "text": "Cubix’s highly creative team of game designers and animation experts crafts eye-catching visuals that transport the game concepts from your imagination to screens."
+    },
+    {
+     "title": "Game Mechanics",
+     "text": "We streamline your game’s performance by enhancing its mechanics, physics, and overall functionality to boost interactivity and engagement."
+    },
+    {
+     "title": "QA & Testing",
+     "text": "You might think your game’s ready for release, but it might have some underlying issues or bugs that only our QA teams can identify and fix to set the stage for a perfect launch."
+    },
+    {
+     "title": "Post-launch Support",
+     "text": "To keep your game functioning as intended and update itself to meet changing player demands, we offer end-to-end post-launch support and maintenance services."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Tech-Forward indie Game Solutions",
+   "text": [
+    "Cubix is an innovation-obsessed game development company disrupting the global gaming market with its ingenious, stand-out indie game development services."
+   ],
+   "items": [
+    {
+     "title": "AI/ML Integration",
+     "text": "Thanks to Cubix, you can build intelligent, interactive gaming experiences even as a solo developer. All you need is our AI/ML integration brilliance to augment your creations."
+    },
+    {
+     "title": "Blockchain Implementation",
+     "text": "Revolutionize the in-game economy and enable true digital asset ownership for players by leveraging our blockchain expertise to build secure, decentralized indie games."
+    },
+    {
+     "title": "AR/VR Development",
+     "text": "Make your indie games more immersive and exciting by opting for our AR/VR development solutions that can prepare your game for a potential transition to the Metaverse."
+    },
+    {
+     "title": "Game Outsourcing",
+     "text": "Leave your game development efforts to our highly experienced teams so that you can shift your focus toward other tasks and priorities."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Platforms we reign over",
+   "text": [],
+   "items": [
+    {
+     "title": "Android",
+     "text": "Building feature-packed Android games that work seamlessly across smartphones and tablets."
+    },
+    {
+     "title": "iOS",
+     "text": "Delivering transcendent gaming experiences across iOS devices while ensuring compliance."
+    },
+    {
+     "title": "Cross-Platform",
+     "text": "Enabling wider reach by developing cross-platform indie games that work flawlessly across platforms."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our indie game development process",
+   "text": [
+    "Cubix is known for its rapid, high-quality delivery, and we achieve that with our unique agile development approach."
+   ],
+   "items": [
+    {
+     "title": "Consulting",
+     "text": "Our team of consultants and developers analyze your requirements and game vision and form a pragmatic strategy and project roadmap.",
+     "num": "01"
+    },
+    {
+     "title": "Design",
+     "text": "After discovery sessions, our game designers and architects craft the initial architecture, blueprint, and design before writing a single line of code.",
+     "num": "02"
+    },
+    {
+     "title": "Prototyping",
+     "text": "We create a working, feature-rich MVP perfectly aligned with your project specifications, requirements, and game vision.",
+     "num": "03"
+    },
+    {
+     "title": "Development",
+     "text": "Once the MVP is approved, we navigate the entire indie game programming and testing cycle accordingly and deliver iterative builds until perfection is achieved.",
+     "num": "04"
+    },
+    {
+     "title": "Testing",
+     "text": "Cubix focuses on delivering a flawless game that exceeds your expectations. To achieve this, our QA teams rigorously test the final build before release.",
+     "num": "05"
+    },
+    {
+     "title": "Launch",
+     "text": "After clearing all checks, your indie game is released on the specified platform. We also offer extensive post-launch support to improve and elevate your games with time.",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Future-ready indie Game Development",
+   "text": [
+    "Over the past decade, Cubix has cemented its legacy by empowering aspiring game companies and brands with tailored indie game development services."
+   ],
+   "tags": [
+    "600+ Successful Games",
+    "250+ Game Designers, Developers & Artists",
+    "Agile-driven, Scalable Development Process",
+    "10+ Years of Experience",
+    "Proven Expertise in Cutting-Edge Technologies",
+    "Dart",
+    "ionic",
+    "JavaScript",
+    "React",
+    "Flutter",
+    "Xamarin",
+    "Unity",
+    "Hive",
+    "C Sharp"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix?",
+   "text": [],
+   "items": [
+    {
+     "title": "Collaborative Approach",
+     "text": "Our designers and developers work cohesively and leverage their expertise to deliver games that reign over their categories."
+    },
+    {
+     "title": "Inventive Tech Stack",
+     "text": "We harness the latest game technologies and software to build scalable indie games that keep players glued to their screens."
+    },
+    {
+     "title": "Holistic Approach",
+     "text": "Our teams streamline every aspect of your game development workflows, create intuitive designs, and come up with gripping narratives."
+    },
+    {
+     "title": "Flexibility & Adaptability",
+     "text": "To keep up with the highly dynamic gaming world, you need a reliable partner like Cubix that enables you to adapt, innovate, and scale."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Technologies we excel in",
+   "text": [
+    "Our indie game development company employs the latest technologies, software, and gaming engines."
+   ],
+   "tags": [
+    "Phaser",
+    "Three.js",
+    "Unreal",
+    "Unity",
+    "DirectX 12",
+    "OpenGL",
+    "Max",
+    "Python",
+    "Azure",
+    "MongoDB",
+    ".Net",
+    "Java",
+    "Maya",
+    "AWS",
+    "Cryengine",
+    "Gadot"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Building cutting-edge gaming experiences",
+   "text": [],
+   "items": [
+    {
+     "title": "XR Development",
+     "text": "Utilizing the power of Extended Reality, turn your wildest gaming concepts and imaginations into reality."
+    },
+    {
+     "title": "Metaverse Transition",
+     "text": "Creating interconnected virtual worlds where players can socialize, engage, and trade digital assets."
+    },
+    {
+     "title": "Payment Gateways",
+     "text": "Enhancing game monetization and in-game purchases by integrating frictionless payment gateways."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Delivering industry-wide game development brilliance",
+   "text": [],
+   "items": [
+    {
+     "title": "Multiplayer P2E Tower Defense Strategy Game",
+     "text": "Wagmi is a P2E tower defense game with in-game NFT assets, engaging gameplay, and innovative mechanics."
+    },
+    {
+     "title": "The First Realistic All-Star Cheerleading Game",
+     "text": "Boss of the World is a cheerleading game where you play as the coach of an All-Star team of cheerleaders."
+    },
+    {
+     "title": "Magical Merge-3 Puzzle Adventure in an Enchanted Forest",
+     "text": "Forest Fusion is a Unity-powered merge-3 game where players restore forests, unlock mystical creatures, and conquer magical quests."
+    },
+    {
+     "title": "Blockchain-Based Dominoes Mobile Gaming App",
+     "text": "Domino Earning World (DEW) is a blockchain-based mobile game where users can play dominoes and earn real rewards."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Delivering indie Games across various genres",
+   "text": [],
+   "tags": [
+    "Adventure Games",
+    "Strategy Games",
+    "Escape Room Games",
+    "Zombie Survival Games",
+    "PvP Games",
+    "Open-World Games",
+    "Multiplayer Online Games",
+    "Casino games",
+    "Hyper Casual Games"
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "items": [
+    {
+     "q": "Why Choose Cubix?",
+     "a": "Collaborative Approach Our designers and developers work cohesively and leverage their expertise to deliver games that reign over their categories. Inventive Tech Stack We harness the latest game technologies and software to build scalable indie games that keep players glued to their screens. Holistic Approach Our teams streamline every aspect of your game development workflows, create intuitive designs, and come up with gripping narratives. Flexibility & Adaptability To keep up with the highly dynamic gaming world, you need a reliable partner like Cubix that enables you to adapt, innovate, and scale. Technologies we excel in Our indie game development company employs the latest technologies, software, and gaming engines. Phaser Three.js Unreal Unity DirectX 12 OpenGL Max Python Azure MongoDB .Net Java Maya AWS Cryengine Gadot Building cutting-edge gaming experiences XR Development Utilizing the power of Extended Reality, turn your wildest gaming concepts and imaginations into reality. Metaverse Transition Creating interconnected virtual worlds where players can socialize, engage, and trade digital assets. Payment Gateways Enhancing game monetization and in-game purchases by integrating frictionless payment gateways."
+    },
+    {
+     "q": "Ready to launch your next successful indie game?",
+     "a": "Request Consultation Request Consultation Our clients simply love What we do Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand. “Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.” CK Cleitn Kimberly A. Dalius, Founder “The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.” HA Hamed Al Zadjal, Digital Manager \"Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.\" JD Jackie Dallas, Director “Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.” GA Geoffrey Anderson, Co-Founder and CEO Delivering industry-wide game development brilliance Multiplayer P2E Tower Defense Strategy Game Wagmi is a P2E tower defense game with in-game NFT assets, engaging gameplay, and innovative mechanics. The First Realistic All-Star Cheerleading Game Boss of the World is a cheerleading game where you play as the coach of an All-Star team of cheerleaders. Magical Merge-3 Puzzle Adventure in an Enchanted Forest Forest Fusion is a Unity-powered merge-3 game where players restore forests, unlock mystical creatures, and conquer magical quests. Blockchain-Based Dominoes Mobile Gaming App Domino Earning World (DEW) is a blockchain-based mobile game where users can play dominoes and earn real rewards. Trusted by reputable global enterprises & smbs Delivering indie Games across various genres Adventure Games Strategy Games Escape Room Games Zombie Survival Games PvP Games Open-World Games Multiplayer Online Games Casino games Hyper Casual Games Frequently Asked Questions"
+    },
+    {
+     "q": "How much does it cost to develop an Indie Game with Cubix?",
+     "a": "Opting for Cubix’s Indie Game development services can cost around $10,000-$50,000, depending on your game's overall scale, scope, complexity, and features. Connect with our consultants to get an exact estimate of your Indie Game project."
+    },
+    {
+     "q": "How long does it typically take to develop an Indie Game?",
+     "a": "It depends. After you connect with our consultants and discuss your Indie Game project’s scale, complexity, and scope, we not only provide you with an estimated cost but also mention the estimated project timelines we plan on meeting. Our agile development process enables us to deliver high-adrenaline Indie Games at pace and ensure on-time delivery."
+    },
+    {
+     "q": "Do I retain full ownership of my Indie Game?",
+     "a": "Yes! You retain full ownership of your game and all associated intellectual property. At Cubix, we help enterprises and aspiring brands bring their game vision to life, not claim ownership of their digital products."
+    },
+    {
+     "q": "Can you work with my existing team or assets?",
+     "a": "Certainly! We're happy to collaborate with your in-house team members or integrate assets you've already created. Our flexible, agile approach allows us to integrate seamlessly into your current development setup."
+    },
+    {
+     "q": "What are the top game engines Indie Game development companies use?",
+     "a": "Indie Game development studios opt for the following game engines for building 2D and 3D games: Unity Unreal Engine Cocos2D Godot Cryengine Game Services Case Studies Game Art"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "news",
+ "source": "https://www.cubix.co/news/",
+ "label": "News & Updates",
+ "metaTitle": "News & Updates | Cubix",
+ "description": "News Cubix -",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "News & Updates",
+   "text": [
+    "Recognition, rankings and company news from Cubix."
+   ]
+  },
+  {
+   "type": "links",
+   "label": "News & Updates",
+   "heading": "Latest News",
+   "items": [
+    {
+     "title": "Cubix Featured Among the Best Mobile App Development Companies in Washington, DC, 2026 by IBTimes",
+     "text": "October 7, 2026",
+     "href": "https://www.cubix.co/news/cubix-featured-best-mobile-app-development-companies-washington-dc/"
+    },
+    {
+     "title": "Cubix Named Industry Leader in Mobile App Development Across UAE and Dubai, Backed by a Perfect 5.0 Rating",
+     "text": "October 1, 2026",
+     "href": "https://www.cubix.co/news/cubix-mobile-app-development-leader-uae-dubai/"
+    },
+    {
+     "title": "Perfect Score, Zero Surprises: Cubix Tops Florida’s Mobile App Development Leaderboard",
+     "text": "October 1, 2026",
+     "href": "https://www.cubix.co/news/cubix-mobile-app-development-leader-florida/"
+    },
+    {
+     "title": "Cubix Sweeps Four GoodFirms Leaders Matrix Rankings for , Cementing Its Place Among the InGame Development Industry’s Elite",
+     "text": "October 1, 2026",
+     "href": "https://www.cubix.co/news/cubix-ranked-leading-game-development-company-goodfirms/"
+    },
+    {
+     "title": "Natfluence shines its spotlight on Cubix CEO Salman Lakhani",
+     "text": "April 13, 2021",
+     "href": "https://www.cubix.co/news/natfluence-shines-its-spotlight-on-cubix-ceo-salman-lakhani/"
+    },
+    {
+     "title": "Cubix ranked as a top mobile app development company for march, 2021",
+     "text": "March 31, 2021",
+     "href": "https://www.cubix.co/news/cubix-ranked-as-a-top-mobile-app-development-company-for-march-2021/"
+    },
+    {
+     "title": "Cubix honored among top 1000 service providers for 2020",
+     "text": "December 7, 2020",
+     "href": "https://www.cubix.co/news/cubix-honored-among-top-1000-service-providers-2020/"
+    },
+    {
+     "title": "Cubix named among the best mobile app development companies in Washington, DC in 2020",
+     "text": "October 26, 2020",
+     "href": "https://www.cubix.co/news/cubix-named-among-best-mobile-app-development-companies-washington-dc-2020/"
+    },
+    {
+     "title": "Cubix ranks among October’s top mobile app development companies",
+     "text": "October 15, 2020",
+     "href": "https://www.cubix.co/news/cubix-ranks-among-octobers-top-mobile-app-development-companies/"
+    },
+    {
+     "title": "Yet another feat! Cubix becomes a top hybrid app development company of 2020!",
+     "text": "August 20, 2020",
+     "href": "https://www.cubix.co/news/yet-another-feat-cubix-becomes-top-hybrid-app-development-company-2020/"
+    }
+   ]
+  }
+ ]
+}

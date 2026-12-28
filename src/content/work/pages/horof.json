@@ -1,0 +1,121 @@
+{
+ "slug": "horof",
+ "source": "https://www.cubix.co/work/horof/",
+ "label": "Horof",
+ "metaTitle": "Horof - E-learning Platform - Cubix",
+ "description": "Cubix has developed the online learning space for the students and tutors making everything accessible by providing live courses on various topics.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Global E-Learning App Bridging Learners & Tutors",
+   "text": [
+    "Education, E-learning"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Horof is a revolutionary online learning platform that brings together talented tutors and motivated learners globally. The app transforms education by facilitating access to live online courses on diverse subjects ranging from core academics to vocational skills."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "World-Class education at Your fingertips",
+   "text": [
+    "Acknowledging varied lifestyles and schedules, Horof connects individuals to informative courses delivered by experienced educators through versatile online learning features. Users can download lesson materials, clarify doubts through the interactive classroom forums, and track their progress on-the-go.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "JavaScript",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Creating a global platform for learners and tutors with accessible learning experiences, a user-friendly interface, secure payments, and a diverse course catalog."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis",
+     "text": "Comprehensive user surveys explored aspirations, pain-points and technical requirements of students and educators",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization",
+     "text": "Cross-functional brainstorming generated innovative ideas for an intuitive learning platform",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "UX specialists developed smooth interfaces focused on simplified course exploration",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "Iterative user testing optimized features and identified bugs before public release",
+     "num": "04"
+    },
+    {
+     "title": "Deployment",
+     "text": "A successful beta launch in key global markets marked Horof's debut, with strategic worldwide expansion underway",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Enabling self-paced, e-learning for Everyone",
+   "text": [
+    "Horof's user-centric design approach focuses on crafting an interactive experience optimized for collaboration and convenience.Key features include:",
+    "Intuitive Interface: Simplified navigation, virtual classrooms, tools.",
+    "Personalized Assistance: Recommends relevant resources on your needs.",
+    "Global Discovery: Leverages location data, connects peers worldwide."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empowering lifelong learning on the go",
+   "text": [
+    "Horof's extensive course catalog, 24/7 classroom access, affordable pricing and personalized recommendations empower convenient skill development anytime, anywhere through one's mobile device."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Ultimate App for lifelong learning and skill",
+   "text": [
+    "Horof is reimagining the way global communities access valuable knowledge resources. The platform strives to fulfill each individual's potential through on-demand virtual courses delivered by distinguished tutors worldwide.",
+    "Our team designed a user-centric platform, enhancing virtual learning experiences worldwide. Through ongoing innovation, we introduced advanced features like interactive forums and personalized study paths, elevating educational standards globally. Cubix's dedication to product evolution ensures Horof empowers learners everywhere with cutting-edge solutions."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Project results",
+   "text": [
+    "Expanded catalog covering trending fields through new tutor partnerships"
+   ],
+   "items": [
+    {
+     "title": "Streamlined course discovery and simplified enrollment",
+     "text": "Enhanced classroom tools facilitating student-teacher interaction"
+    },
+    {
+     "title": "Secured more 5-star app reviews highlighting ease of use",
+     "text": "Successfully piloted volume-based tuition models for accessibility"
+    }
+   ]
+  }
+ ]
+}

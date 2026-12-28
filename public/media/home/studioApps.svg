@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="v1wp47i7b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050a1e"/><stop offset="0.55" stop-color="#0e1f4d"/><stop offset="1" stop-color="#1a3a8a"/></linearGradient>
+    <radialGradient id="v1wp47i7g1" cx="0.5" cy="0.52" r="0.5"><stop offset="0" stop-color="rgb(120 160 255 / 0.55)"/><stop offset="1" stop-color="rgb(120 160 255 / 0.55)" stop-opacity="0"/></radialGradient>
+    <radialGradient id="v1wp47i7g2" cx="0.6" cy="0.8" r="0.45"><stop offset="0" stop-color="rgb(43 101 245 / 0.5)"/><stop offset="1" stop-color="rgb(43 101 245 / 0.5)" stop-opacity="0"/></radialGradient>
+    <radialGradient id="v1wp47i7g3" cx="0.8" cy="0.1" r="0.4"><stop offset="0" stop-color="rgb(200 220 255 / 0.35)"/><stop offset="1" stop-color="rgb(200 220 255 / 0.35)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="v1wp47i7f" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#020309" stop-opacity="0.7"/><stop offset="0.5" stop-color="#020309" stop-opacity="0.15"/><stop offset="1" stop-color="#020309" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#v1wp47i7b)"/>
+  <rect width="1600" height="900" fill="url(#v1wp47i7g1)" opacity="0.55"/>
+  <rect width="1600" height="900" fill="url(#v1wp47i7g2)" opacity="0.6"/>
+  <rect width="1600" height="900" fill="url(#v1wp47i7g3)" opacity="0.6"/>
+  <path d="M173 0V900M273 0V900M373 0V900M473 0V900M573 0V900M673 0V900M773 0V900M873 0V900M973 0V900M1073 0V900M1173 0V900M1273 0V900M1373 0V900M1473 0V900M1573 0V900M0 169H1600M0 269H1600M0 369H1600M0 469H1600M0 569H1600M0 669H1600M0 769H1600M0 869H1600" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <g transform="translate(800 468)" fill="none" stroke="#ffffff">
+    <circle r="330" stroke-opacity="0.12" stroke-width="2"/>
+    <circle r="420" stroke-opacity="0.08" stroke-width="2" stroke-dasharray="4 14" transform="rotate(-18)"/>
+    <path d="M-330 0 H-470" stroke="#2b65f5" stroke-width="3"/>
+  </g>
+  <rect x="1179" y="307" width="10" height="10" fill="#2b65f5" fill-opacity="0.8"/><rect x="923" y="576" width="10" height="10" fill="#78a0ff" fill-opacity="0.5"/><rect x="1443" y="655" width="10" height="10" fill="#2b65f5" fill-opacity="0.8"/><rect x="1291" y="381" width="10" height="10" fill="#78a0ff" fill-opacity="0.4"/><rect x="1097" y="779" width="10" height="10" fill="#78a0ff" fill-opacity="0.6"/><rect x="1491" y="293" width="10" height="10" fill="#2b65f5" fill-opacity="0.8"/><rect x="1279" y="509" width="10" height="10" fill="#2b65f5" fill-opacity="0.6"/>
+  <g transform="translate(800 468) rotate(-2) scale(1)" opacity="1">
+    <rect x="-140" y="-260" width="280" height="520" rx="44" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.82" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-40 -230 H40" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-100" y="-180" width="200" height="120" rx="18" fill="#2b65f5" fill-opacity="0.9"/>
+    <rect x="-100" y="-30" width="90" height="90" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="-30" width="90" height="90" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-100 100 H100 M-100 140 H40 M-100 180 H70" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="170" y="-120" width="150" height="90" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M195 -90 H290 M195 -60 H260" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect width="1600" height="900" fill="url(#v1wp47i7f)"/>
+</svg>

@@ -1,0 +1,38 @@
+{
+ "slug": "events",
+ "source": "https://www.cubix.co/events/",
+ "label": "Events",
+ "metaTitle": "Events | Cubix",
+ "description": "Events Cubix -",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Events",
+   "text": [
+    "Conferences, hackathons and tech events Cubix has joined."
+   ]
+  },
+  {
+   "type": "links",
+   "label": "Events",
+   "heading": "Past Events",
+   "items": [
+    {
+     "title": "Fintech Hackathon at Momentum Tech Conference 2018",
+     "text": "March 6, 2020",
+     "href": "https://www.cubix.co/events/fintech-hackathon-at-momentum-tech-conference-2018/"
+    },
+    {
+     "title": "Startup Grind Global Conference 2020 – February 11-12",
+     "text": "March 3, 2020",
+     "href": "https://www.cubix.co/events/startup-grind-global-conference/"
+    },
+    {
+     "title": "GITEX Technology Week this October",
+     "text": "January 15, 2020",
+     "href": "https://www.cubix.co/events/gitex-technology-week-this-october/"
+    }
+   ]
+  }
+ ]
+}

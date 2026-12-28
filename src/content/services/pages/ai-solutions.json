@@ -1,0 +1,246 @@
+{
+ "slug": "ai-solutions",
+ "source": "https://ai.cubix.co/",
+ "label": "AI Solutions",
+ "metaTitle": "AI Software Development Services | AI Software Company",
+ "description": "A leading AI software development services company delivering custom AI solutions for businesses. Transform your ideas into intelligent applications.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "AI Software Development Company",
+   "text": []
+  },
+  {
+   "type": "cards",
+   "heading": "Our AI software development services",
+   "text": [
+    "We offer a wide range of AI software development services to solve your business challenges and drive product innovation. Our solutions are customized to meet your needs."
+   ],
+   "items": [
+    {
+     "title": "Generative AI",
+     "text": "Tap into the enormous potential of generative AI by launching platforms that generate unique, original images, text, video, and audio."
+    },
+    {
+     "title": "Pre-Built AI Models",
+     "text": "License our pre-built models for common tasks instead of developing from scratch. Our custom AI models plug right into your environment."
+    },
+    {
+     "title": "AI Chatbots",
+     "text": "We create user-friendly AI chatbots that engage customers and end-users, addressing their queries and concerns promptly."
+    },
+    {
+     "title": "Predictive Analytics",
+     "text": "Our models forecast trends and events from data. They predict sales, demand, equipment failures, and other possibilities."
+    },
+    {
+     "title": "Drones",
+     "text": "As an AI software development company, we build intelligent drones and robots with computer vision, speech recognition, and autonomous capabilities."
+    },
+    {
+     "title": "LLM",
+     "text": "We offer LLMs that extract actionable insights from operations and automatically generate reports, dashboards, and analytics."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix’s core AI capabilities",
+   "text": [
+    "Our core capabilities as an artificial intelligence company involve using advanced techniques to build custom solutions."
+   ],
+   "items": [
+    {
+     "title": "Speech Recognition",
+     "text": "Convert spoken language into text for voice commands, transcription, and voice-activated assistants, enabling fast development and testing of speech-based features."
+    },
+    {
+     "title": "Rapid Prototyping",
+     "text": "Quickly create functional models of a product or solution to test concepts, gather feedback, and iterate on designs and reduce time-to-market."
+    },
+    {
+     "title": "Computer Vision",
+     "text": "We excel in integrating leading-edge computer vision capabilities into your digital assets, driving innovation across use cases, and delivering brilliance."
+    },
+    {
+     "title": "NLP Solutions",
+     "text": "Our experienced team of AI software developers harness the power of NLP to boost operational efficiency, sentiment analysis, and content moderation."
+    },
+    {
+     "title": "Machine Learning",
+     "text": "Reinvent your business and optimize the impact of artificial intelligence and machine learning on your processes with our tailored and refined solutions."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Leading AI software solution",
+   "text": [
+    "Cubix puts your ambitions at the heart of its innovations. Unlock hyper-productivity with our artificial intelligence software services today!"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "AI software solution company",
+   "text": [
+    "We build customized AI software optimized for your specific business needs and data. Some common use cases are."
+   ],
+   "items": [
+    {
+     "title": "Vehicle Detection",
+     "text": "Our artificial Iintelligence models accurately detect different vehicle types in images and video. This enables automated monitoring for traffic analytics, parking management."
+    },
+    {
+     "title": "Face Recognition",
+     "text": "Our facial recognition solutions help verify and identify users using advanced neural networks. Such AI models can prove beneficial for security access, surveillance, and more."
+    },
+    {
+     "title": "Apparel Detection",
+     "text": "We offer AI software development for fashion retailers to automatically detect clothing types, styles, colors, and brands. This enables better cataloging and inventory management."
+    },
+    {
+     "title": "License Plate Detection",
+     "text": "Our AI license detection models clearly read license plate numbers in real-time video and images. This helps law enforcement agencies identify and track stolen vehicles."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Technologies we've mastered",
+   "text": [],
+   "tags": [
+    "Mobile",
+    "Frontend",
+    "Database",
+    "Backend",
+    "CMS",
+    "Infra and Devops",
+    "IOS",
+    "Android",
+    "React Native",
+    "Flutter",
+    "Ionic",
+    "Swift",
+    "Kotlin",
+    "Objective-c"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our AI implementation approach",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery and Analysis",
+     "text": "First, we learn your goals, processes, and data landscape. We identify issues AI can address for maximum business value.",
+     "num": "1"
+    },
+    {
+     "title": "Data Engineering",
+     "text": "Next, our engineers prepare the selected data. This cleanses, structures, and labels it for model input. We only use relevant data to avoid bias.",
+     "num": "2"
+    },
+    {
+     "title": "Build & Optimize Models",
+     "text": "Our teams create custom architectures using leading AI techniques like deep learning and reinforcement learning. We rigorously fine-tune models for better accuracy.",
+     "num": "3"
+    },
+    {
+     "title": "Testing and Validation",
+     "text": "We thoroughly evaluate models using test datasets to validate real-world performance. This proves effectiveness before implementation.",
+     "num": "4"
+    },
+    {
+     "title": "Deployment & Integration",
+     "text": "After verifying the AI solution against client requirements and our usability, data security, and accuracy benchmarks, we integrate the AI via APIs into existing environments.",
+     "num": "5"
+    },
+    {
+     "title": "Maintenance & Support",
+     "text": "Our experts actively maintain deployed models to sustain peak performance with new data. We also offer ongoing optimization and feature upgrades.",
+     "num": "6"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "A word from our clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Karen Agresti",
+     "role": "Founder",
+     "title": "",
+     "quote": "The team stood out because of their swift response time and patience. Cubix provided one contact person, which helped streamline project management and coordination. Not only did Cubix follow the budget and timeline, the team even offered additional services at no extra charge.",
+     "project": "Nomidate",
+     "country": ""
+    },
+    {
+     "name": "Melissa Steward",
+     "role": "VP of Marketing",
+     "title": "",
+     "quote": "Willing to accommodate nonprofit budgets, Cubix brought their robust experience to the project. They checked in consistently, and were communicative, easy to reach, and responsive. The Android app shows over 500 downloads to date.",
+     "project": "National Fatherhood Initiative",
+     "country": ""
+    },
+    {
+     "name": "Stephen Bradley",
+     "role": "Advisor",
+     "title": "",
+     "quote": "I really do appreciate all your efforts and hard work to be responsive, creative and overall to make this a killer app. You've handled everything (including me) very gracefully. I appreciate it, and I'm here now because I've never had anything but great confidence that Social Cubix will deliver a fantastic end product - and that says a lot.",
+     "project": "Digital Entertainment Ventures",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Driving AI innovation across industries",
+   "text": [
+    "Our custom artificial intelligence solutions transform companies in every industry by automating processes, uncovering insights, boosting efficiency, and more."
+   ],
+   "items": [
+    {
+     "title": "Healthcare",
+     "text": "Our custom AI models streamline healthcare processes by semi-automating diagnosis and predicting disease risk."
+    },
+    {
+     "title": "Education",
+     "text": "We build recommendation engines and AI models that create customized learning plans for students."
+    },
+    {
+     "title": "Manufacturing",
+     "text": "With the help of predictive maintenance and automation, manufacturers can boost output and reduce operational downtime."
+    },
+    {
+     "title": "Retail",
+     "text": "We help retailers drive more sales with demand forecasting, inventory optimization, and customer behavior prediction systems."
+    },
+    {
+     "title": "Construction",
+     "text": "AI-driven tools enable builders to minimize delays through real-time project tracking, safety alerts, and automated material usage."
+    },
+    {
+     "title": "Fitness",
+     "text": "From personalized workout and diet plans to virtual coaching assistants, our AI solutions transform health and fitness."
+    },
+    {
+     "title": "Sports",
+     "text": "Our AI models help athletes enhance performance through real-time tracking, injury prediction, and service personalization features."
+    },
+    {
+     "title": "Travel",
+     "text": "Travelers can enjoy smoother journeys with the help of AI-powered fare prediction, itinerary planning, and personalized service tools."
+    },
+    {
+     "title": "Transportation",
+     "text": "We develop custom AI solutions for self-driving vehicles, route optimization, predictive maintenance, and traffic management."
+    },
+    {
+     "title": "AgTech",
+     "text": "We assist farmers in increasing crop yields with automated soil analysis, precision irrigation, and early disease detection."
+    }
+   ]
+  }
+ ]
+}

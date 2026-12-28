@@ -1,0 +1,112 @@
+{
+ "slug": "time-forge",
+ "source": "https://www.cubix.co/work/time-forge/",
+ "label": "Time Forge",
+ "metaTitle": "RPG Style Shooting Game for Strategy Fans | Cubix",
+ "description": "Cubix has developed an impressive RPG shooting game designed for strategy enthusiasts. It offers intense gameplay that challenges and thrills at every level.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "RPG Style Shooting Game for Strategy Fans",
+   "text": [
+    "Mobile Games & Shooter Adventures"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "In Time Forge, where every second is a battle for survival. This role-play shooter game entices gaming enthusiasts with its intense battles against fearsome monsters, coin collection, and superpower acquisitions. Built on the robust Hero Engine, this game combines a riveting multiplayer experience with brave challenges and an engaging environment."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Epic role-playing Gameplay in a World of monsters",
+   "text": [
+    "Time Forge is more than just a shooting game; it's a journey through time and conflict. Players navigate through intricate levels, collecting coins and superpowers to bolster their arsenal against the monstrous menaces. The game challenges players to adapt, strategize, and conquer, making it a battle world where only the bravest forge ahead.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Time-bending battles with Electrifying monsters",
+   "text": [
+    "InTime Forge, each level is a unique challenge. To face a battle transcending time, arm yourself with shotguns, machine guns, and rifles.",
+    "A multitude of Weapons to fight with mega monsters",
+    "Time Forge equips players with various weapons and powers. Collect coins, boost abilities, and battle mega monsters with guns, rockets, and grenades."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Elevate Your Gameplay With competitive elements",
+   "text": [
+    "Join multiplayer battles or global competitions with friends. Showcase skills on leaderboards to prove mastery."
+   ],
+   "tags": [
+    "Collaborative Vision with Time Forge",
+    "Crafting Immersive Gameplay",
+    "Dynamic Multi-level Gaming Experience",
+    "Global Competition, Community Engagement"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The intrigue and intensity of Time forge",
+   "text": [
+    "Time Forge stands out with its unique blend of time-bound challenges and strategic role-playing gameplay. Notable features include:"
+   ],
+   "tags": [
+    "Intense Battles Against a Range of Monsters",
+    "Strategic Collection of Coins and Superpowers",
+    "Multiplayer Mode to Team Up or Compete",
+    "Stimulating Gaming Environment on Hero Engine",
+    "Global Leaderboards to Showcase Your Prowess",
+    "Purchase and Upgrade Arsenal for Enhanced Gameplay"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game Assets",
+   "text": [
+    "Elevate your gaming experience with a stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

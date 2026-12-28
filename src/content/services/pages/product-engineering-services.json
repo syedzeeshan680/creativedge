@@ -1,0 +1,263 @@
+{
+ "slug": "product-engineering-services",
+ "source": "https://www.cubix.co/product-engineering-services/",
+ "label": "product-engineering-services",
+ "metaTitle": "Product Engineering Services Company | Cubix",
+ "description": "Our product engineering services enable you to digitize your ideas in the form of a successful product, built with Cubix’s engineering brilliance.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Product Engineering Services",
+   "text": [
+    "We are a product engineering company utilizing our development and integration brilliance to create products tailored for better process efficiency, productivity, market impact, and business growth."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Product engineering Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Product Strategy",
+     "text": "Our product strategists help you define your product vision and roadmap while analyzing the overall dynamics of your target market, audience, and competition."
+    },
+    {
+     "title": "Product Design",
+     "text": "Our visual designers conceptualize your product vision and create mockups with intuitive, visually appealing interfaces that demonstrate key user flows and test core functionality."
+    },
+    {
+     "title": "MVP Development",
+     "text": "We build minimum viable products (MVPs) to validate your product ideas quickly and cost-effectively. Our agile engineers deliver a functional MVP within a few weeks."
+    },
+    {
+     "title": "Full-cycle Development",
+     "text": "Once we manage to achieve the perfect product-market fit, our product engineering teams handle everything from architecture to development to deployment."
+    },
+    {
+     "title": "Product Validation",
+     "text": "We test your product with real users to gain that help us make significant improvements. Through A/B testing, user interviews, analytics reviews, and more, we identify opportunities to optimize conversions."
+    },
+    {
+     "title": "MVP Redesign",
+     "text": "If your existing MVP failed to make the impact you anticipated during development, our teams can help get it back on track. We dig into analytics to find weak points, strategize fixes, and add/remove features."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix’s Product engineering Services?",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Thinking",
+     "text": "Our unique design approach deeply understands end-user needs before writing a single line of code. We create intuitive products that seamlessly align with your customer’s pain points and frustrations."
+    },
+    {
+     "title": "Agile Development",
+     "text": "We build and test products through quick iterative cycles, enabling rapid validation of assumptions. Our agile approach catches bugs early, receives frequent user feedback, and pivots efficiently."
+    },
+    {
+     "title": "Skilled, Experienced Teams",
+     "text": "Our product teams blend strategic thinkers, creative designers, and tech talent. Veteran leadership guides every engagement, tapping into lessons from hundreds of launches."
+    },
+    {
+     "title": "Unmatched Speed-to-market",
+     "text": "Proven product engineering solutions, no management overhead, and agile teams allow us to take products from ideation to launch rapidly. We maintain alignment with product vision while avoiding common bottlenecks."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our Product engineering Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery",
+     "text": "Our discovery phase blends strategic planning, user research, market analysis, and requirements gathering to define the optimal product strategy and roadmap.",
+     "num": "01"
+    },
+    {
+     "title": "Design",
+     "text": "With a solid strategy in place, our creative designers mock up an exceptional user experience. We construct visually appealing designs, intuitive flows, and clickable prototypes based on your product vision.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "Our agile engineering teams build an MVP to test your ideas or a feature-rich product ready to support customers at scale. We utilize design patterns proven to solve product challenges and ensure quality throughout.",
+     "num": "03"
+    },
+    {
+     "title": "Launch",
+     "text": "As the product nears completion, we develop launch plans positioning you for user onboarding success. Launch activities range from final QA to user acceptance testing.",
+     "num": "04"
+    },
+    {
+     "title": "Growth",
+     "text": "After successfully launching your product, our teams continue to analyze adoption metrics and user feedback to optimize churn and retention rates while enabling sustained growth.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "items": [
+    {
+     "q": "Why Choose Cubix’s Product engineering Services?",
+     "a": "Design Thinking Our unique design approach deeply understands end-user needs before writing a single line of code. We create intuitive products that seamlessly align with your customer’s pain points and frustrations. Agile Development We build and test products through quick iterative cycles, enabling rapid validation of assumptions. Our agile approach catches bugs early, receives frequent user feedback, and pivots efficiently. Skilled, Experienced Teams Our product teams blend strategic thinkers, creative designers, and tech talent. Veteran leadership guides every engagement, tapping into lessons from hundreds of launches. Unmatched Speed-to-market Proven product engineering solutions, no management overhead, and agile teams allow us to take products from ideation to launch rapidly. We maintain alignment with product vision while avoiding common bottlenecks. Our Product engineering Process 01 Discovery Our discovery phase blends strategic planning, user research, market analysis, and requirements gathering to define the optimal product strategy and roadmap. 02 Design With a solid strategy in place, our creative designers mock up an exceptional user experience. We construct visually appealing designs, intuitive flows, and clickable prototypes based on your product vision. 03 Development Our agile engineering teams build an MVP to test your ideas or a feature-rich product ready to support customers at scale. We utilize design patterns proven to solve product challenges and ensure quality throughout. 04 Launch As the product nears completion, we develop launch plans positioning you for user onboarding success. Launch activities range from final QA to user acceptance testing. 05 Growth After successfully launching your product, our teams continue to analyze adoption metrics and user feedback to optimize churn and retention rates while enabling sustained growth. Industries We serve Automotive B2B Healthcare Education Ecommerce Food Manufacturing Fashion CRM Logistics Travel Legal Agriculture Finance Real Estate Our success stories Digitizing Pediatric Pre-Operative Workflows Intelligently PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience. AR-Powered Golf Training App for Improving Skills 4par is an AR-powered golf training app that helps players improve their skills and performance. Global E-Learning App Bridging Learners & Tutors Horof is an online learning platform that brings together talented tutors and motivated learners. Emergency Response & Safety Awareness Mobile App SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response. Our clients simply love What we do Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand. “Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.” CK Cleitn Kimberly A. Dalius, Founder \"Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.\" JD Jackie Dallas, Director “The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.” HA Hamed Al Zadjal, Digital Manager “Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.” GA Geoffrey Anderson, Co-Founder and CEO Frequently Asked Questions"
+    },
+    {
+     "q": "What is product engineering?",
+     "a": "Product engineering is the process of designing, building, and managing digital products like apps, software, and online services that provide value to users. It blends technology development with a deep focus on user needs."
+    },
+    {
+     "q": "How important is product engineering in a product development lifecycle (PDLC)?",
+     "a": "Extremely important! Product engineering transforms ideas into functional products users want. It’s the engine driving a PDLC from initial strategy to launch and post-release growth through activities like design, prototyping, coding, testing, and analytics."
+    },
+    {
+     "q": "What does a product engineer do?",
+     "a": "A product engineer strategizes, designs, develops, launches, and optimizes digital products. Their role may also involve requirement planning, UI/UX design, Agile coding, quality assurance, release management, user testing, and product improvements post-launch."
+    },
+    {
+     "q": "How much does it cost to recover an MVP?",
+     "a": "MVP recovery costs vary based on issues needing correction and new features required. But the cost is almost always less than building from scratch. This is because much of the engineering, design, and backend can be retained. Our team assesses your MVP and provides an accurate estimate for the right product engineering solution for your needs."
+    },
+    {
+     "q": "What skills should a product engineer have?",
+     "a": "The teams at Cubix, a leading product engineering company, blend strategic thinking, technological expertise, user empathy, creativity, project management, and communication abilities in order to deliver products that match user needs."
+    }
+   ]
+  }
+ ]
+}

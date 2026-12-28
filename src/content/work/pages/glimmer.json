@@ -1,0 +1,102 @@
+{
+ "slug": "glimmer",
+ "source": "https://www.cubix.co/work/glimmer/",
+ "label": "Glimmer",
+ "metaTitle": "Glimmer - Social Networking Application - Cubix",
+ "description": "Cubix has developed a social interacting application for the people with disabilities so that they can stay connected with the world.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Social Matchmaking App for Specially-Abled Users",
+   "text": [
+    "Social Networking, Lifestyle"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Glimmer is a groundbreaking social dating app designed to empower people with disabilities by facilitating meaningful connections. It offers a unique platform for users to grow their social circle, share interests, and foster relationships, turning disabilities into abilities and championing inclusivity."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Empower connections beyond disabilities",
+   "text": [
+    "Glimmer shines by providing a safe and welcoming environment for people with disabilities to connect based on shared interests. It champions the idea that true compatibility transcends physical abilities, offering features that encourage users to engage in conversations, share their stories, and build genuine connections.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Node.js",
+    "React Native"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Creating an inclusive social networking app that caters to the unique needs of individuals with disabilities, promoting privacy, and fostering genuine connections based on shared interests."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Understand the social needs and preferences of people with disabilities.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Design an app that breaks down barriers for people with disabilities in the dating scene.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Build an accessible, engaging platform with privacy and ease of use at its core.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Ensure the app is intuitive, secure, and meets the needs of its users.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch the app on major platforms to reach a wide audience.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Inclusive social networking made easy",
+   "text": [
+    "The app is a complete social networking platform and you just have to create a profile to join this amazing community of people with disabilities. Features include:",
+    "Privacy Control: Decide when and how to disclose your disability.",
+    "Interest-Based Matches: Connect with those who share your passions.",
+    "Engaging Social Feed: Like, comment, and share within your own circle."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Building bridges with glimmer",
+   "text": [
+    "Through an emphasis on privacy, interest-based connections, and a highly engaging UI, Glimmer provides a platform for people with disabilities to forge meaningful relationships and connect socially."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "A beacon of inclusivity and connection",
+   "text": [
+    "Glimmer redefines social interaction for the disabled community by offering a platform where limitations are transformed into opportunities for genuine connections. With its user-friendly design, privacy-first approach, and community-building features, Glimmer facilitates a supportive and engaging environment for users. It not only allows individuals to connect over shared interests but also promotes an inclusive social network where everyone is encouraged to be their authentic selves.",
+    "The success of Glimmer highlights Cubix's commitment to developing innovative solutions that foster inclusivity and empower users, establishing it as a vital tool for building relationships within the disabled community."
+   ]
+  }
+ ]
+}

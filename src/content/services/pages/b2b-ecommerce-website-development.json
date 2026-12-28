@@ -1,0 +1,233 @@
+{
+ "slug": "b2b-ecommerce-website-development",
+ "source": "https://www.cubix.co/b2b-ecommerce-website-development/",
+ "label": "B2B",
+ "metaTitle": "B2B eCommerce Website Development Services | Cubix",
+ "description": "Our B2B eCommerce web development services help you drive sales at scale by targeting owners looking for the right platform for their business needs.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "B2B eCommerce Website Development Services",
+   "text": [
+    "Cubix stands out as a leading B2B web development company, helping global brands meet their business goals, drive innovation, and proactively cater to changing customer expectations by building custom B2B platforms."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our B2B eCommerce Website Development Services",
+   "text": [],
+   "items": [
+    {
+     "title": "B2B Web Consulting & Strategy",
+     "text": "Before committing to your project, we first discuss your project vision and goals, analyze your current IT environments, and analyze gaps to provide you with an optimal project roadmap."
+    },
+    {
+     "title": "Custom B2B Web Development",
+     "text": "We enable you to effectively reach out and promote your solutions to businesses worldwide with an intuitive B2B eCommerce web platform."
+    },
+    {
+     "title": "B2B Mobile App Development",
+     "text": "Enable access anywhere with custom mobile apps facilitating bulk orders, shipment tracking, catalog browsing, AI chatbots, and seamless checkouts, boosting sales and engagement."
+    },
+    {
+     "title": "B2B Web Design",
+     "text": "As a creative B2B web design agency, we blend minimalist aesthetics, easy navigation, and smart UX reinforced through key insights, allowing teams to demonstrate new concepts faster with real-time user feedback."
+    },
+    {
+     "title": "B2B Implementation",
+     "text": "Our experts seamlessly migrate your current workflows to newer platforms like SAP Commerce Cloud, Insite, NetSuite, and Salesforce Commerce Cloud, lowering risks and future-proofing your business."
+    },
+    {
+     "title": "B2B Theme Development",
+     "text": "We customize themes for your B2B eCommerce website with tools like Magento and Shopify Plus, creating bespoke user experiences and journeys that drive better business outcomes."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What Makes Cubix a Leading B2B Development Company?",
+   "text": [],
+   "items": [
+    {
+     "title": "Tailored B2B Platforms",
+     "text": "Our teams specialize in creating B2B platforms that allow you to offer products and services that solve critical business challenges."
+    },
+    {
+     "title": "Stand-out B2B Expertise",
+     "text": "With multiple successful B2B solutions launched spanning different industries and use cases, our teams launch proven platforms with niche-specific, tested capabilities."
+    },
+    {
+     "title": "Increased Sales & ROI",
+     "text": "Our B2B solutions consistently increase key revenue metrics around larger deals and higher retention rates, leading to multiplied sales and ROI growth."
+    },
+    {
+     "title": "Better Online Presence",
+     "text": "We make sure your B2B platform is visible to your target audience and converts traffic into qualified leads consistently and efficiently."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our B2B eCommerce Web Development Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Planning",
+     "text": "We start by aligning goals, auditing workflows, shaping requirements, and charting an optimal technology roadmap spanning capabilities, integrations, architecture, and platforms.",
+     "num": "01"
+    },
+    {
+     "title": "B2B Web Design",
+     "text": "The teams at our UX website design agency craft intuitive B2B buyer journeys optimized for conversion and user engagement, driving better business profitability and growth.",
+     "num": "02"
+    },
+    {
+     "title": "Agile Development",
+     "text": "With finalized information architecture and wireframes, our agile development teams iterate working web platforms and applications every 2-3 weeks, utilizing feedback from clients and users.",
+     "num": "03"
+    },
+    {
+     "title": "Deployment & Launch",
+     "text": "The finalized B2B website is then further refined through extensive QA and security testing. After getting the go-ahead from our QA teams and clients, we deploy and launch your B2B web platform.",
+     "num": "04"
+    },
+    {
+     "title": "Support & Maintenance",
+     "text": "Our dedicated DevOps and support teams monitor your platforms, run diagnostics, offer remote assistance, implement patches, and add new features.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "slug": "game-studio",
+ "source": "https://games.cubix.co/",
+ "label": "Game Studio",
+ "metaTitle": "Game Development Studio for PC, Console & Mobile | Cubix Games",
+ "description": "Cubix is a full-cycle game development studio building immersive experiences for PC, console, and mobile. From concept to launch, we make games that players remember.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Game Development Studio",
+   "text": [
+    "We build games players love to play and replay. Our artists collaborate with you from day one."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "More Than a Studio.A Team That's All In.",
+   "text": [],
+   "stats": [
+    {
+     "value": "100",
+     "label": "Games"
+    },
+    {
+     "value": "18",
+     "label": "Years in Market"
+    },
+    {
+     "value": "350",
+     "label": "Game Designers & Developers"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Platforms We Engineer Games for",
+   "text": [],
+   "items": [
+    {
+     "title": "Mobile",
+     "text": "Game engineering for iOS and Android platforms, from concept to launch."
+    },
+    {
+     "title": "Desktop",
+     "text": "We create fast, precise desktop games for Windows and Mac using Unity and Unreal Engine."
+    },
+    {
+     "title": "Console",
+     "text": "We build high-performance console games for platforms like PlayStation and Xbox."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Our Recent Projects",
+   "text": [],
+   "items": [
+    {
+     "title": "Unity-Based Merge-3 Puzzle Adventure Game",
+     "text": "Resources: Game Designers, Unity Developers, Concept Artists, 3D Modelers, Animators, QA Engineers & Project Managers · Platforms: Mobile (iOS/Android) · Location: United States · Project Duration: 8 Months",
+     "category": "Mobile Games & Entertainment"
+    },
+    {
+     "title": "Tower Defense P2E Multiplayer RPG Game",
+     "text": "Resources: Game Designers, Developers, Concepts Artists, 3D Modelers, Animators, QA Engineers & Project Managers · Platforms: Mobile (iOS/Android) & Desktop · Location: United Kingdom · Project Duration: 3 Years",
+     "category": "Video Games & Entertainment"
+    },
+    {
+     "title": "Blockchain Based Dominoes Mobile Gaming App",
+     "text": "Resources: Game Designers, Developers, Concepts Artists, 3D Modelers, Animators, QA Engineers & Project Managers · Platforms: Mobile (iOS/Android) & Web · Location: Florida, United States · Project Duration: 3.5 Months",
+     "category": "Mobile Games & Entertainment"
+    },
+    {
+     "title": "Boss of the World 3D Realistic Simulation",
+     "text": "Resources: Game Designers, Developers, Concepts Artists, 3D Modelers, Animators, QA Engineers & Project Managers · Platforms: Mobile (iOS/Android) · Location: United States · Project Duration: 4 Months",
+     "category": "Video Games & Entertainment"
+    },
+    {
+     "title": "Play-to-Earn Dog Racing Game with Crypto Assets",
+     "text": "Resources: Game Designers, Developers, Concepts Artists, 3D Modelers, Animators, QA Engineers & Project Managers · Platforms: Mobile (iOS/Android) · Location: California, United States · Project Duration: 5 Months",
+     "category": "Video Games & Entertainment"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Have a Game Idea? Let's Talk",
+   "text": [
+    "Turn your concept into a playable game. Get guidance from experienced game designers and developers. Let's create something players will keep coming back to. We will help you shape it, build it, and ready to launch."
+   ],
+   "items": [
+    {
+     "title": "Casual Games",
+     "text": "Tap-to-Play / One-Tap Games Idle Clicker / Incremental Games"
+    },
+    {
+     "title": "Hyper-Casual Games",
+     "text": "Quick Reaction/Reflex Games Balancing & Physics-Based Games"
+    },
+    {
+     "title": "Puzzle Games",
+     "text": ""
+    },
+    {
+     "title": "Action Games",
+     "text": ""
+    },
+    {
+     "title": "Sports & Racing",
+     "text": ""
+    },
+    {
+     "title": "Strategy Games",
+     "text": ""
+    },
+    {
+     "title": "Simulation Games",
+     "text": "Restaurant / Cooking Games"
+    },
+    {
+     "title": "Arcade Games",
+     "text": "Shooting Gallery / Aim & Shoot"
+    },
+    {
+     "title": "Adventure Games",
+     "text": ""
+    },
+    {
+     "title": "Educational Games",
+     "text": ""
+    },
+    {
+     "title": "Tower Defense Games",
+     "text": "Classic Wave-Based Defense Path-Based Enemy Navigation Upgradeable Towers & Units Resource Management Mechanics Strategic Map Layout Design"
+    },
+    {
+     "title": "AI-Powered Games",
+     "text": "Procedural Content Generation Personalized Player Experiences AI for Game Testing & Balancing Smart Difficulty Adjustment"
+    },
+    {
+     "title": "Blockchain Games",
+     "text": "Token-Based Reward Systems Decentralized Gaming Platforms Smart Contract Integration Web3 Wallet & Marketplace Integration"
+    },
+    {
+     "title": "NFT Games",
+     "text": "NFT Collectibles & Characters Ownership & Rarity Mechanics"
+    },
+    {
+     "title": "Metaverse Games",
+     "text": "Persistent 3D Virtual Worlds Social Interaction & Avatars Real-Time Multiplayer Experiences Integration with VR/AR and Web3"
+    },
+    {
+     "title": "Core Game Development Services",
+     "text": ""
+    },
+    {
+     "title": "Art & Design Services",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Game Engineered and Designed with Best Engines",
+   "text": [
+    "Strengths: AAA graphics, powerful Blueprints (no-code), free for indies"
+   ],
+   "items": [
+    {
+     "title": "Unity Engine",
+     "text": "Best for: 2D & 3D games (mobile, PC, console, VR/AR) Strengths: Cross-platform, large asset store, huge community Used for: Monument Valley, Among Us, Call of Duty: Mobile"
+    },
+    {
+     "title": "Unreal Engine",
+     "text": "Best for: High-end AAA 3D games (PC, console, VR) Strengths: AAA graphics, powerful Blueprints (no-code), free for indies Used for: Fortnite, Street Fighter V, Ark: Survival Evolved"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Additional game engines we use",
+   "text": [],
+   "items": [
+    {
+     "title": "Godot",
+     "text": "Used for: The Garden Path, Lumencraft"
+    },
+    {
+     "title": "GameMaker",
+     "text": "Used for: Undertale, Hyper Light Drifter, Katana zero"
+    },
+    {
+     "title": "Cocos Creator",
+     "text": "Used for: Clash of Kings, Badland"
+    },
+    {
+     "title": "CryEngine",
+     "text": "Used for: Far Cry, Hunt, Showdown"
+    },
+    {
+     "title": "Buildbox",
+     "text": "Used for: Color Switch, The Line Zen"
+    },
+    {
+     "title": "Defold",
+     "text": "Used for: Family Island, Pet Rescue Puzzle"
+    },
+    {
+     "title": "Phaser",
+     "text": "Used for: Many browser-based indie games"
+    },
+    {
+     "title": "Roblox Studio",
+     "text": "Used for: Brookhaven, Adopt Me!"
+    },
+    {
+     "title": "Let's build with Cubix",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "What It Takes to Build a Great Game",
+   "text": [
+    "Pretty visuals and solid code are just the starting point. The real challenge is tying them together with a great strategy and an actual soul. As a game design company, we partner with you through the entire Cubix game development and design process, handling the heavy lifting so we can bring your exact vision to life."
+   ],
+   "items": [
+    {
+     "title": "First, We Get to Know Your Game",
+     "text": "Every project starts by figuring out what makes your game actually worth playing. We don't just talk about creative ideas; we look at your business goals, your target audience, and the market. By the time we finish this stage, we'll have a rock-solid roadmap.",
+     "num": "1"
+    },
+    {
+     "title": "What Will Keep Players Coming Back?",
+     "text": "This is where our professional game designers figure out the core loop, what the player actually does every second they are in the game. We map out the mechanics, how players progress, and how the game will make money without ruining the experience.",
+     "num": "2"
+    },
+    {
+     "title": "Making it Feel Right",
+     "text": "A game can look amazing, but if the menus are confusing or the buttons feel sluggish, players will quit. Our team focuses heavily on UX design and UI design to make sure the game feels intuitive, responsive, and satisfying to navigate on any device.",
+     "num": "3"
+    },
+    {
+     "title": "Defining the Look and Feel",
+     "text": "We don't just draw pretty pictures; we build cohesive worlds. From initial character sketches to full environment concepts, we establish a distinct visual identity. As a dedicated game design studio, we make sure the art always serves the gameplay.",
+     "num": "4"
+    },
+    {
+     "title": "Turning Ideas Into Gameplay",
+     "text": "This is where the heavy lifting happens. Our engineering team builds the core systems, integrates multiplayer functionality, and handles platform-specific setups. We build your game with future growth in mind, making it easier to add new experiences as your audience grows.",
+     "num": "5"
+    },
+    {
+     "title": "Breaking, Fixing, and Balancing",
+     "text": "Great games are made in the edit. We watch how real players interact with the game, refine what isn't working, and double down on what keeps them engaged. We iterate until the game isn't just functional, but genuinely fun and rewarding to play.",
+     "num": "6"
+    },
+    {
+     "title": "Crossing the Finish Line",
+     "text": "Getting a game live involves a lot of red tape. We handle the final quality checks, submission guidelines for different platforms, and launch day logistics so your release goes as smoothly as possible.",
+     "num": "7"
+    },
+    {
+     "title": "The Long Game",
+     "text": "Launch day isn't the end. To keep players hooked, a game needs to evolve. We stay on as your games company partner to push out updates, fix unexpected live bugs, add new content, and help your game grow alongside its community.",
+     "num": "8"
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Technologies We Work with",
+   "text": [
+    "We have just the right skills and technology expertise required to power your game vision."
+   ],
+   "tags": [
+    "C-Sharp",
+    "Unity",
+    "Unreal",
+    "Spine",
+    "Blender",
+    "Zbrush",
+    "Nakama",
+    "AWS",
+    "3D Max",
+    "Adobe Photoshop",
+    "Figma",
+    "Maya",
+    "After Effect",
+    "Cinema4d",
+    "Cryengine",
+    "Godot",
+    "Houdini",
+    "Illustrator",
+    "Jenkins",
+    "Marmoset",
+    "Photon",
+    "Substance Painter",
+    "Toonboom"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Core Expertise",
+   "text": [],
+   "items": [
+    {
+     "title": "Full Cycle Game Development",
+     "text": "As a full-cycle game development company, we take your vision from concept to post-launch, delivering high-quality results at every stage. Our comprehensive services ensure a smooth development process."
+    },
+    {
+     "title": "Joint Game Co-development",
+     "text": "Expand your team with Cubix's elite talent for skilled programming, design, and artistic support. Collaborate seamlessly with our experts to bring your game to life with creativity and performance."
+    },
+    {
+     "title": "Innovative Game Porting",
+     "text": "Maximize your game's reach with flawless porting across mobile, PC, console, and VR/AR platforms. We ensure smooth transitions and cross-platform compatibility to extend your game's audience worldwide."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Game Creators Choose Cubix",
+   "text": [
+    "Finding a team to build your game isn't difficult. You've got the idea. We help you figure out what comes next. Finding one that understands your vision, challenges your ideas when needed, and genuinely cares about the final product is much harder. That's where Cubix stands apart."
+   ],
+   "items": [
+    {
+     "title": "We Think Like Players",
+     "text": "A game can have stunning visuals and advanced features, but if it isn't enjoyable to play, players won't stay. Our professional game designers focus on creating experiences that feel intuitive, rewarding, and engaging from the first tap to the final level."
+    },
+    {
+     "title": "From Idea to Launch, Everything Stays in One Place",
+     "text": "Managing multiple vendors can slow projects down and create unnecessary challenges. Our game design services cover everything from concept development and art direction to development, testing, and post-launch support."
+    },
+    {
+     "title": "Every Game Is Built Around Your Vision",
+     "text": "No two projects are the same. We take the time to understand your goals, audience, and business objectives before creating custom game design solutions that align with your unique vision."
+    },
+    {
+     "title": "Creative Minds Meet Technical Expertise",
+     "text": "The best games are created when creativity and technology work together. Our team brings together artists, designers, developers, and strategists who collaborate closely to deliver game development and design experiences."
+    },
+    {
+     "title": "Experience Across Genres and Platforms",
+     "text": "A multiplayer experience, or an ambitious video game, our team has the knowledge and flexibility to adapt to different genres, audiences, and platforms."
+    },
+    {
+     "title": "A Partner Beyond Launch",
+     "text": "Launching your game is only the beginning. As a dedicated game design agency, we continue to support your growth with updates, optimizations and ongoing improvements."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "The Next Big Game Could Be Yours",
+   "text": [
+    "Every successful game starts with a simple idea. The difference lies in having the right team to bring that idea to life. Whether you're planning a new title, improving an existing product, or exploring a fresh concept, our game design experts are ready to help you take the next step with confidence."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Our Augmentation Services for Your Game",
+   "text": [
+    "We have a proven track record of providing exceptional talent to enhance your capabilities. Our expertise in staff augmentation is:",
+    "Our fixed cost model is ideal for games having well-defined requirements and specifications; accordingly, we can offer a fixed time and cost estimation. It is perfect for small to mid-size game projects."
+   ],
+   "tags": [
+    "Unity Developers",
+    "Unreal Engine Developers",
+    "2D Artists",
+    "3D Artists",
+    "2D Animators",
+    "3D Animators",
+    "Concept Artists",
+    "Character Designers",
+    "UX/UI Designers",
+    "3D Modelers",
+    "Audio Artists",
+    "QA Engineers",
+    "Level Designers",
+    "Systems Designers",
+    "AI Programmers"
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "TESTIMONIALS",
+   "text": [],
+   "items": [
+    {
+     "quote": "Cubix has been one of the rare, truly HONEST development partners that consistently deliver ON TIME, at great value, and with a positive, solution-oriented approach every single day.",
+     "name": "Kostas Kroustaloudis",
+     "role": "CO-Founder and COO WAGMI Games"
+    },
+    {
+     "quote": "With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC"
+    },
+    {
+     "quote": "Cubix delivered the requirements and managed the project effectively. Their team members were calm, honest, respectful, and highly responsive, which further impressed the client. Overall, the project was highly successful.",
+     "name": "Reiaan Hobson",
+     "role": "CEO at Bull Markets Network"
+    },
+    {
+     "quote": "Cubix was very passionate, professional and organized. SocialCubix designed and developed a basketball game app for Swatch Group on iOS and Android.",
+     "name": "Carole Bardasano",
+     "role": "Head of Marketing at Swatch Group"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "What game design and game development services do you offer?",
+     "a": "We help turn game ideas into real products. Our team handles everything from game design and artwork to development, testing, launch, and ongoing support. Whether you're starting from scratch or improving an existing game, we're here to help."
+    },
+    {
+     "q": "How much does it cost to develop a game?",
+     "a": "A simple mobile game will have a very different budget than a multiplayer game with custom artwork, backend systems, and live features. Once we understand your requirements, we'll provide a clear estimate based on the scope of the project."
+    },
+    {
+     "q": "How long does it take to build a game?",
+     "a": "The timeline depends on the size of the project. Some games can be completed in a few months, while larger projects take longer. We'll share a realistic timeline before development begins so there are no surprises."
+    },
+    {
+     "q": "Can you develop games for mobile, PC, and consoles?",
+     "a": "Yes. We build games for mobile devices, desktop platforms, and consoles. Our team will help you choose the best platform based on your audience and business goals."
+    },
+    {
+     "q": "Which game engine is best for my project?",
+     "a": "That depends on the type of game you're building. Unity and Unreal Engine are both excellent choices, and our game design experts will recommend the option that best fits your vision, budget, and goals."
+    },
+    {
+     "q": "Do you provide game design, UX design, and UI design services?",
+     "a": "Absolutely. As a full-service game design studio, we create intuitive user experiences, engaging interfaces, and gameplay systems that keep players interested and coming back for more."
+    },
+    {
+     "q": "Do you provide support after launch?",
+     "a": "Yes. Launching your game is just the beginning. We continue to support our clients with updates, improvements, bug fixes, and new features whenever needed."
+    },
+    {
+     "q": "Why choose Cubix over other game design companies?",
+     "a": "Because we care about more than just building games. We work closely with our clients, understand their vision, and create experiences players enjoy. From planning to launch and beyond, we're committed to helping your game succeed."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "testimonials",
+ "source": "https://www.cubix.co/about/testimonial/",
+ "label": "Testimonials",
+ "metaTitle": "Client testimonial | Cubix",
+ "description": "We have delivered 600+ software and app projects for clients globally. Here are some of the leading client projects we are proud of.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "We settle for a 100% client satisfaction only!",
+   "text": [
+    "Our client love working with us because we treat their projects like our own."
+   ]
+  },
+  {
+   "type": "quotes",
+   "label": "Featured",
+   "heading": "What our clients say",
+   "text": [],
+   "items": [
+    {
+     "quote": "Cubix took the time to truly understand our needs and built custom solutions around our workflows. For over 5 years, they have listened, understood, and delivered every time.",
+     "name": "Andres Posada",
+     "role": "LMCC, Executive Director"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Trusted Worldwide",
+   "text": [],
+   "stats": [
+    {
+     "value": "400+",
+     "label": "Satisfied Clients"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "label": "Testimonials",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Jackie Dallas",
+     "role": "CEO at Hotset",
+     "title": "They have also been easily accessible and responsive with my questions and concerns along the way.",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "Cubix developed a mobile application for a startup entrepreneur.",
+     "country": "China"
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Andres Posada",
+     "role": "Executive Director at Labor Management Compliance Council",
+     "title": "Overall I am really satisfied with Cubix.",
+     "quote": "Although the app has not been launched yet, the client is confident that Cubix delivered a solution that will increase the system's reliability. They communicated seamlessly and provided updates regularly. Customers can expect an efficient and professional team.",
+     "project": "A nonprofit hired Cubix to build an app for capturing site visit data and a portal to manage it.",
+     "country": "Los Angeles, California"
+    }
+   ]
+  }
+ ]
+}

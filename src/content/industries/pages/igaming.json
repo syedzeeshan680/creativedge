@@ -1,0 +1,255 @@
+{
+ "slug": "igaming",
+ "source": "https://www.cubix.co/industries/igaming-software-development/",
+ "label": "igaming",
+ "metaTitle": "iGaming Software Development Services | Cubix",
+ "description": "Cubix provides iGaming software development services: custom player account management, wallet, back office, casino and sportsbook platforms.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "iGaming Software Development Services",
+   "text": [
+    "Cubix builds custom iGaming software for operators with specific products, workflows, and growth plans."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Proven Software Development Expertise",
+   "text": [],
+   "stats": [
+    {
+     "value": "350+",
+     "label": "Team Members"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "94%",
+     "label": "Conversion Rate"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Process for iGaming",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery and Planning",
+     "text": "We review the platform's purpose, target markets, model, and operational needs. This includes identifying modules and reporting requirements.",
+     "num": "01"
+    },
+    {
+     "title": "Architecture and Design",
+     "text": "We define the platform architecture and user experience, covering player interfaces, back-office workflows and access permissions.",
+     "num": "02"
+    },
+    {
+     "title": "Development and Integration",
+     "text": "Our team develops core modules and connects external services, including PAM, wallets, ledgers, cashier, odds feeds, and reporting systems.",
+     "num": "03"
+    },
+    {
+     "title": "Testing Preparation",
+     "text": "We conduct functional, integration, security, and performance testing. Our team reviews key workflows and system behavior before deployment.",
+     "num": "04"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Custom iGaming Platform Development Services",
+   "text": [
+    "We build custom iGaming platform components around each operator's business model."
+   ],
+   "items": [
+    {
+     "title": "Online Casino Platform Development",
+     "text": "We build casino platforms with account management and back-office features, including integrations with services. Player account and wallet functionality Game aggregation and content integration Bonus, reporting, and back-office features"
+    },
+    {
+     "title": "Sportsbook Platform Development",
+     "text": "We develop sportsbook systems for managing markets, odds data, player accounts, transactions, and operator workflows. Sportsbook interfaces and market workflows Odds feed and data service integration Player, wallet, and reporting functionality"
+    },
+    {
+     "title": "Player Account Management Software",
+     "text": "We develop player account management software for handling profiles, activity, access, and verification workflows. Player profiles and account records KYC status and account workflows Role-based access and activity history"
+    },
+    {
+     "title": "iGaming Wallet and Payment Systems",
+     "text": "We develop wallet, ledger, cashier, and payment functionality around the operator's selected providers and transaction requirements. Wallet balances and transaction ledgers Deposit and withdrawal workflows Payment status and reconciliation records"
+    },
+    {
+     "title": "Lottery Platform Development",
+     "text": "We build lottery platform functionality for ticket purchases, draw information, player accounts, and result management. Player registration and account management Ticket, draw, and result workflows Transaction records and operator reporting"
+    },
+    {
+     "title": "Crypto Casino Platform Development",
+     "text": "We develop crypto casino components around digital asset transactions, wallet services, and the operator's selected blockchain requirements. Crypto wallet and transaction integration Back-office and operator reporting"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "A Development Partner for Complex iGaming Platforms",
+   "text": [
+    "Building an iGaming platform requires connected systems for operations."
+   ],
+   "items": [
+    {
+     "title": "Custom Development",
+     "text": "We build platform modules around your business model, specifications, and workflows."
+    },
+    {
+     "title": "Connected Architecture",
+     "text": "We connect accounts, wallets, CRM, reporting, and integrations through a planned architecture."
+    },
+    {
+     "title": "Operational Control",
+     "text": "We build back-office tools to manage activity, transactions, bonuses, and settings."
+    },
+    {
+     "title": "Seamless Integration",
+     "text": "We connect platform components with external services using available APIs and documentation."
+    },
+    {
+     "title": "Workflow Testing",
+     "text": "We test user journeys, transactions, access controls, integrations, and system behavior."
+    },
+    {
+     "title": "Future Expansion",
+     "text": "We plan for new modules, integrations, products, and workflows as your platform grows."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Software Solutions for Different iGaming Models",
+   "text": [
+    "Casino, sportsbook, lottery, and crypto-focused businesses have different workflows and integration needs."
+   ],
+   "items": [
+    {
+     "title": "Casino Platform Solutions",
+     "text": "We develop casino infrastructure connecting player accounts, wallets, game services, promotional rules, and operator tools. Wallet and ledger functionality Game aggregation integration Bonus engine and promotional rules Back-office and operator reporting"
+    },
+    {
+     "title": "Sportsbook Solutions",
+     "text": "We develop sportsbook systems that connect event information, odds data, markets, player accounts, and transactions. Sportsbook market management Player account functionality Wallet and cashier workflows Risk management and reporting features"
+    },
+    {
+     "title": "Lottery Platform Solutions",
+     "text": "We build lottery software for player registration, ticket purchases, draw information, and result management. Player registration and profiles Draw and result management Transaction and payment records Operator dashboards and reports"
+    },
+    {
+     "title": "Crypto iGaming Solutions",
+     "text": "We develop crypto-focused platform components around digital asset transactions, wallet services, and blockchain requirements. Crypto wallet connectivity Digital asset transaction records Wallet and ledger management Payment and API integrations Back-office monitoring and reporting"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Case Studies",
+   "text": [
+    "Cubix developed Domino Earning World, a blockchain-based domino game with customizable avatars, multiple game modes, and digital rewards."
+   ],
+   "items": [
+    {
+     "title": "Project Overview",
+     "text": "Built a blockchain domino game with custom avatars and multiple game modes."
+    },
+    {
+     "title": "Solution",
+     "text": "Extended the game to iOS and Android with wallet integration and in-game rewards."
+    },
+    {
+     "title": "Boss of the World - Cheerleading",
+     "text": "Cubix developed Boss of the World, a 3D simulation game where players coach cheerleading teams, choreograph routines, and compete in events."
+    },
+    {
+     "title": "HPL Bingo – Multiplayer Web3 Game",
+     "text": "Cubix developed a multiplayer Web3 game, combining interactive gaming experiences with Web3-related product development."
+    },
+    {
+     "title": "WAGMI DEFENSE - Tower Defense",
+     "text": "Cubix developed WAGMI DEFENSE, a multiplayer tower defense game combining strategic battles, player-versus-player gameplay, and blockchain-based collectibles."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Let's Build Your iGaming Platform",
+   "text": [
+    "Tell us about your product, business model, and platform requirements. Our team can help define the scope and next steps."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Clients Say When the Project's Actually Over",
+   "text": [],
+   "items": [
+    {
+     "name": "Lauren Welsh",
+     "role": "Pediatric Anesthesiologist, PreOpApp",
+     "title": "",
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "What is custom iGaming software development?",
+     "a": "Custom iGaming software development means building a platform around an operator's business model and technical requirements. It can include player account management, wallets, cashier, back-office tools, reporting, and casino, sportsbook, or lottery functionality."
+    },
+    {
+     "q": "Custom iGaming software or white label?",
+     "a": "Custom iGaming software offers more control over architecture, features, integrations, and future development. White-label software provides a prebuilt platform with defined features and configuration options. The right choice depends on ownership, control, differentiation, and resources."
+    },
+    {
+     "q": "What does an iGaming platform include?",
+     "a": "An iGaming platform can include player account management, wallet and ledger, cashier, payment integrations, KYC workflows, responsible gaming controls, bonus engines, CRM, and back-office reporting. Casino, sportsbook, and lottery platforms also need product-specific systems."
+    },
+    {
+     "q": "Can you integrate game providers and payments?",
+     "a": "Yes. Integration depends on the selected providers, their technical documentation, and available APIs. Cubix can assess the requirements and develop the necessary connections. Provider approval and commercial agreements must be arranged by the operator."
+    },
+    {
+     "q": "How do you handle KYC, AML and compliance?",
+     "a": "KYC and AML requirements depend on the operator's markets, licence conditions, and selected providers. Software can support document submission, review queues, transaction alerts, account restrictions, and records. Operators must confirm their legal and regulatory obligations."
+    },
+    {
+     "q": "How long does iGaming software development take?",
+     "a": "The timeline depends on platform scope, modules, integrations, design, and testing requirements. A platform with PAM, wallet, cashier, and back-office systems takes a different approach from a smaller component. Cubix can estimate the timeline after discovery and technical assessment."
+    }
+   ]
+  }
+ ]
+}

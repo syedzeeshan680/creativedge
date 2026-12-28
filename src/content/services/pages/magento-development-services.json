@@ -1,0 +1,238 @@
+{
+ "slug": "magento-development-services",
+ "source": "https://www.cubix.co/magento-development-services/",
+ "label": "Magento",
+ "metaTitle": "Magento Development Services | Cubix",
+ "description": "Our Magento development services turn your brick-and-mortar business into a high-conversion online retail store.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Magento Development Services",
+   "text": [
+    "We’re Cubix, a result-driven Magento development company, helping business owners like you bring their brick-and-mortar stores online and drive high-value conversions by the second!"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Magento Development Services We Offer",
+   "text": [],
+   "items": [
+    {
+     "title": "Magento Consulting & Strategy",
+     "text": "We analyze your business goals, refine your ideas, create custom eCommerce strategies, and advise you on choosing the right platform."
+    },
+    {
+     "title": "Magento UI/UX Design & Prototype",
+     "text": "Our designers create intuitive, mobile-friendly shopping experiences optimized for easy navigation and high conversion rates."
+    },
+    {
+     "title": "Magento Website Development",
+     "text": "Our teams build expansive, feature-rich eCommerce websites, ensuring data security, privacy, and seamless load handling."
+    },
+    {
+     "title": "Magento App Development",
+     "text": "We build custom Magento plugins, extensions, and connected applications that integrate complex features like AI product recommendations into your online store environment."
+    },
+    {
+     "title": "Platform Migration & Optimization",
+     "text": "We migrate your current eCommerce store and data to Magento while optimizing it for better speed and security."
+    },
+    {
+     "title": "Deployment & Maintenance",
+     "text": "Our DevOps teams drive the risk-free launch of your online store and offer continuous maintenance to keep it up and running, always!"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix’s magento eCommerce Development Services?",
+   "text": [],
+   "items": [
+    {
+     "title": "Unmatched Magento Expertise",
+     "text": "Having built 200+ successful eCommerce stores, our development teams have the Magento expertise required to bring your vision to life."
+    },
+    {
+     "title": "Agile Development Teams",
+     "text": "We equip you with Magento eCommerce development teams with specialized skills in design, frontend, backend, DevOps, and testing."
+    },
+    {
+     "title": "Intuitive Online Stores",
+     "text": "Our designers craft minimalistic, mobile-friendly shopping experiences that are easy to navigate and communicate your brand message effectively."
+    },
+    {
+     "title": "Secure Payment Gateways",
+     "text": "Our teams drive better data security and integrate the latest preventive protocols for safer payments and transactions."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our magento Development Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Planning",
+     "text": "We start by evaluating your business objectives, analyzing competition, and finalizing the technical specifications of your Magento store.",
+     "num": "01"
+    },
+    {
+     "title": "Design & Prototyping",
+     "text": "Our UX experts create intuitive customer journeys and create responsive, minimalistic designs and interactive prototypes aligned with your vision.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "Then, we build a high-performance Magento store, implementing new features and security protocols while leaving room for scaling.",
+     "num": "03"
+    },
+    {
+     "title": "Third-party Integrations",
+     "text": "We seamlessly integrate diverse services like ERP, AI, loyalty programs, sales analytics, email marketing, chatbots, etc.",
+     "num": "04"
+    },
+    {
+     "title": "Testing & Launch",
+     "text": "Your Magento store then goes through extensive testing across different devices, browsers, platforms, and user segments.",
+     "num": "05"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "After launching your eCommerce store, we provide you with continuous support to eliminate bugs and optimize performance in real time.",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

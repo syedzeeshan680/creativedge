@@ -1,0 +1,149 @@
+.button {
+  --btn-bg: var(--color-accent);
+  --btn-fg: var(--color-on-accent);
+  --btn-bg-hover: var(--color-accent-hover);
+  --btn-border: transparent;
+  --btn-icon-bg: rgb(255 255 255 / 0.18);
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  height: 52px;
+  padding: 0 var(--space-2) 0 var(--space-5);
+  border-radius: var(--radius-button);
+  border: var(--border-width) solid var(--btn-border);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-body);
+  white-space: nowrap;
+  transition:
+    background var(--motion-duration-base) var(--motion-ease-standard),
+    color var(--motion-duration-base) var(--motion-ease-standard),
+    transform var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+.button:hover {
+  background: var(--btn-bg-hover);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.noIcon {
+  padding-right: var(--space-5);
+}
+
+/* Text roll: the label slides up and a copy slides in from below */
+.label {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  line-height: var(--lh-snug);
+}
+
+.labelInner {
+  display: block;
+  transition: transform var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.labelInner + .labelInner {
+  position: absolute;
+  inset: 0;
+  transform: translateY(110%);
+}
+
+.button:hover .labelInner {
+  transform: translateY(-110%);
+}
+
+.button:hover .labelInner + .labelInner {
+  transform: translateY(0);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--btn-radius);
+  background: var(--btn-icon-bg);
+  transition: transform var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.button:hover .icon {
+  transform: rotate(-45deg);
+}
+
+/* ---------- Variants */
+.dark {
+  --btn-bg: var(--color-invert-bg);
+  --btn-fg: var(--color-invert-text);
+  --btn-bg-hover: var(--color-accent);
+  --btn-icon-bg: var(--color-accent);
+}
+
+.dark:hover {
+  --btn-fg: var(--color-on-accent);
+  --btn-icon-bg: rgb(255 255 255 / 0.18);
+}
+
+.outline {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-text);
+  --btn-bg-hover: var(--color-hover);
+  --btn-border: var(--color-border-strong);
+  --btn-icon-bg: var(--color-hover);
+}
+
+.small {
+  height: 42px;
+  font-size: var(--fs-small);
+  padding-left: var(--space-4);
+}
+
+.small .icon {
+  width: 30px;
+  height: 30px;
+}
+
+.small.noIcon {
+  padding-right: var(--space-4);
+}
+
+.block {
+  width: 100%;
+  justify-content: space-between;
+}
+
+/* ---------- Text link with underline sweep */
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-ui);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 2px;
+  transition: background-size var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.link:hover {
+  background-size: 100% 1px;
+}
+
+.link svg {
+  transition: transform var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.link:hover svg {
+  transform: translate(2px, -2px);
+}

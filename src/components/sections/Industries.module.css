@@ -1,0 +1,155 @@
+.head {
+  row-gap: var(--space-6);
+  align-items: end;
+  margin-bottom: var(--space-8);
+}
+
+.headLabel {
+  align-self: start;
+}
+
+.headRight {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: var(--space-5);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.all {
+  margin-right: var(--space-4);
+}
+
+.ctrl {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: var(--border-width) solid var(--color-border);
+  background: var(--color-surface);
+  transition: background var(--motion-duration-fast) var(--motion-ease-standard), color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+.ctrl:hover:not(:disabled) {
+  background: var(--color-invert-bg);
+  color: var(--color-invert-text);
+}
+
+.ctrl:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.flip {
+  transform: scaleX(-1);
+}
+
+/* Horizontal scroller: each card is exactly one grid column wide */
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  align-items: start;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  scroll-snap-align: start;
+  background: var(--color-surface);
+  border-right: var(--border-width) solid var(--color-border);
+}
+
+.cardMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4) var(--space-4);
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  background: var(--color-bg);
+}
+
+.media {
+  overflow: hidden;
+}
+
+.card:nth-child(even) .media {
+  aspect-ratio: 336 / 448;
+}
+
+.body {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-7) var(--space-6);
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.tag::before {
+  content: '';
+  width: var(--label-square);
+  height: var(--label-square);
+  background: var(--color-accent);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h5);
+  font-weight: var(--fw-medium);
+  margin-top: var(--space-3);
+}
+
+.text {
+  color: var(--color-text-muted);
+}
+
+.more {
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 810px) {
+  .track {
+    grid-auto-columns: 50%;
+  }
+  .headRight {
+    grid-column: 2 / 3;
+  }
+}
+
+@media (min-width: 1280px) {
+  .track {
+    grid-auto-columns: 25%;
+  }
+  .headLabel {
+    grid-column: 1 / 2;
+  }
+  /* The two-line title needs two columns: in one it was clipped by the mask reveal */
+  .headTitle {
+    grid-column: 2 / 4;
+  }
+  .headRight {
+    grid-column: 4 / 5;
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "slug": "clients",
+ "source": "https://www.cubix.co/about/clients/",
+ "label": "Clients",
+ "metaTitle": "Clients | Cubix",
+ "description": "Cubix has a rich portfolio of serving industry-leading clients while making their visions an interactive reality with cutting-edge services.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Clients",
+   "text": [
+    "We take pride in our rich portfolio of working with global brands and turning hundreds of ideas to craft advanced solutions. We have helped 600+ companies transform with world-class software solutions."
+   ]
+  },
+  {
+   "type": "quotes",
+   "label": "Testimonials",
+   "heading": "Our clients simply love what we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "name": "Kimberly A. Dalius",
+     "role": "Founder"
+    },
+    {
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "name": "Jackie Dallas",
+     "role": "Director"
+    },
+    {
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager"
+    },
+    {
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO"
+    },
+    {
+     "quote": "Cubix took the time to truly understand our needs and built custom solutions around our workflows. For over 5 years, they have listened, understood, and delivered every time.",
+     "name": "Andres Posada",
+     "role": "Executive Director"
+    },
+    {
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "name": "Dr. Lauren Welsh",
+     "role": "Pediatric Anesthesiologist"
+    },
+    {
+     "quote": "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI interface was outstanding, and the team was exceptionally easy to work with and communicate with.",
+     "name": "Vanessa Osbourne",
+     "role": "Founder, CEO"
+    }
+   ]
+  }
+ ]
+}

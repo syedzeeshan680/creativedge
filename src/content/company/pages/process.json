@@ -1,0 +1,64 @@
+{
+ "slug": "process",
+ "source": "https://www.cubix.co/about/process/",
+ "label": "Process",
+ "metaTitle": "Our Process | Cubix",
+ "description": "Cubix is a full-service provider company based on cutting-edge solutions. Our agile procedure allows us to provide the best of our services.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Our Process",
+   "text": [
+    "At Cubix, we deliver successful products by doing three things: being accountable for our projects, making our methods transparent, and building strong relationships with our clients."
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Process",
+   "heading": "We Start Here",
+   "text": [],
+   "items": [
+    {
+     "num": "01",
+     "title": "IP Protection",
+     "text": "Cubix prioritizes intellectual property protection, commencing every project with an NDA to safeguard crucial client information."
+    },
+    {
+     "num": "02",
+     "title": "Consultation & Project Discovery",
+     "text": "In-depth discussions refine the scope, timelines, and resource allocation to align with project requirements and objectives."
+    },
+    {
+     "num": "03",
+     "title": "Rapid Strategy Workshop",
+     "text": "Cubix identifies the optimal development approach, evaluates risks, and prepares a detailed (LOE) level of effort document."
+    },
+    {
+     "num": "04",
+     "title": "User Interfaces & Experiences",
+     "text": "Seasoned UI/UX architects craft visually captivating and user-centric designs that seamlessly integrate with your brand identity."
+    },
+    {
+     "num": "05",
+     "title": "Agile Development Approach",
+     "text": "The project is methodically broken down into sprints, enabling continuous feedback, rapid iteration, and efficient execution."
+    },
+    {
+     "num": "06",
+     "title": "Testing & Quality Assurance",
+     "text": "Dedicated quality assurance team conducts comprehensive testing to ensure high performance, reliability, and a flawless user experience."
+    },
+    {
+     "num": "07",
+     "title": "Support & Maintenance",
+     "text": "After deployment, Cubix provides comprehensive maintenance and responsive support to guarantee lasting project success."
+    },
+    {
+     "num": "08",
+     "title": "Deployment & Beyond",
+     "text": "The final solution is deployed with thorough documentation and monitoring, optimized for continuous improvement and long-term viability."
+    }
+   ]
+  }
+ ]
+}

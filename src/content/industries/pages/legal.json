@@ -1,0 +1,198 @@
+{
+ "slug": "legal",
+ "source": "https://www.cubix.co/industries/legal-software-development/",
+ "label": "Legal",
+ "metaTitle": "Custom Legal Software Development Services | Cubix",
+ "description": "A custom legal software development company to serve your law firm! Our legal software experts help you to enhance the efficiency of your legal operations.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Custom Legal Software Development Services",
+   "text": [
+    "We are a trusted legal software development company, providing custom-built solutions to improve operational efficiency for legal professionals."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Our industry expertise",
+   "text": [],
+   "stats": [
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "350+",
+     "label": "Software Professionals"
+    },
+    {
+     "value": "4+",
+     "label": "Ratings on Clutch"
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Legal software development solutions",
+   "text": [
+    "We offer software development services for case tracking, client data security, and ensuring compliance with industry regulations efficiently."
+   ],
+   "tags": [
+    "Smart Case Management",
+    "Legal Data Protection",
+    "Virtual Legal Support",
+    "Advanced Legal Tech Solutions",
+    "Real-Time Monitoring System",
+    "AI-Powered Legal Research",
+    "Legal Management Systems",
+    "Automated Billing",
+    "Forecasting Analytics"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why us for legal software solutions",
+   "text": [],
+   "items": [
+    {
+     "title": "Tech Advancements",
+     "text": "Our software professionals operate in the realm of legal tech, providing platforms that automate tasks, enhance collaboration, and spur innovation within legal practices."
+    },
+    {
+     "title": "Custom Development",
+     "text": "Our experts provide custom software solutions for legal services to maximize efficiency through workflow automation and optimized resource management within law firms."
+    },
+    {
+     "title": "Data Protection",
+     "text": "We secure sensitive legal data through large-scale security measures and guarantee compliance with the standards and regulations established within the legal industry."
+    },
+    {
+     "title": "Quality Assurance",
+     "text": "We follow a detailed testing process to ensure the security and efficiency of your legal services software."
+    },
+    {
+     "title": "Insights & Analytics",
+     "text": "We build smart dashboards that bring real-time analytics to track cases, manage resources, and make informed decisions."
+    },
+    {
+     "title": "Team Training",
+     "text": "Training programs for legal professionals and staff guarantee efficient adoption and use of legal software solutions."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our legal software development services",
+   "text": [
+    "We provide a variety of custom legal software development services to enhance productivity, protect data, and improve legal workflows."
+   ],
+   "items": [
+    {
+     "title": "Software Consultancy",
+     "text": "We provide expert advice to law firms in helping them choose legal software solutions that meet their specific needs."
+    },
+    {
+     "title": "End-to-end Development",
+     "text": "We handle all aspects of legal software development, from planning and design to launch and ongoing improvements."
+    },
+    {
+     "title": "Project Management",
+     "text": "Our experienced project managers ensure the timely execution of legal software projects with respect to their time, budget, or project scope."
+    },
+    {
+     "title": "Data Security",
+     "text": "We provide top security for sensitive legal data so that it is safe and secure against breaches."
+    },
+    {
+     "title": "Software Maintenance",
+     "text": "We maintain their software routine maintenance of legal applications, ensuring that updates, bug fixes, or any assistance are provided."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Services we offer",
+   "text": [],
+   "tags": [
+    "App Development",
+    "Software Development",
+    "Blockchain Development",
+    "Game Development",
+    "Product Development",
+    "Ecommerce Store"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Our staff augmentation services for legal software",
+   "text": [
+    "Legal software development company provide skilled developers for case management, legal research, document automation, and compliance solutions.",
+    "Add developers, legal analysts, and testers whenever the project requires",
+    "Integration of resources with the client's in-house tech team",
+    "Cut down on hiring costs without compromising quality and expertise"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Legal software tech stack",
+   "text": [
+    "Legal software development services involve a variety of tools to deliver effective, high-quality solutions for law firms, legal departments, and professionals."
+   ],
+   "tags": [
+    "Angular",
+    "React Native",
+    "java",
+    "React",
+    "PHP",
+    "Vue.js",
+    "Python",
+    "Node.js",
+    "Flutter",
+    "Golang",
+    "Scala",
+    ".Net"
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

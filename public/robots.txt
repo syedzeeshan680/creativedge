@@ -1,0 +1,5 @@
+# Creativedge: every page may be crawled, including by AI search and answer engines.
+User-agent: *
+Allow: /
+
+Sitemap: https://creativedge.digital/sitemap.xml

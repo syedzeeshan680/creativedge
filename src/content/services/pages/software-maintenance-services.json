@@ -1,0 +1,408 @@
+{
+ "slug": "software-maintenance-services",
+ "source": "https://www.cubix.co/software-maintenance-services/",
+ "label": "software-maintenance-services",
+ "metaTitle": "Software Maintenance and Support Services",
+ "description": "Cubix provides enterprise software maintenance services that fix issues fast, close security gaps, and keep your applications running without disruption.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Software Maintenance & Support Services",
+   "text": [
+    "Cubix delivers software maintenance and support that catches problems early, fixes them fast, and keeps your applications stable as your business grows. You get a team that treats your software like it matters, because it does."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "App Maintenance & Software Support Services",
+   "text": [
+    "Every application needs a different mix of support. We offer six core maintenance services you can combine into a plan that matches your software's age, complexity, and business risk, so nothing gets left unattended."
+   ],
+   "items": [
+    {
+     "title": "Corrective Maintenance",
+     "text": "Bugs don't wait for a convenient time to show up. We find the root cause and prevent recurring issues that disrupt software performance"
+    },
+    {
+     "title": "Preventive Maintenance",
+     "text": "We monitor your systems, detect risks early, and resolve weak points before they become costly outages or impact business operations"
+    },
+    {
+     "title": "Adaptive Maintenance",
+     "text": "Operating systems change. Browsers update. Third-party APIs get deprecated. We keep your software compatible with changing technologies"
+    },
+    {
+     "title": "Perfective Maintenance",
+     "text": "Your users provide valuable feedback, and your application generates useful insights. We use both to refine features and improve performance"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Trusted Software Maintenance Company",
+   "text": [
+    "Software doesn't stay stable on its own. It takes engineers who understand your systems, respond fast when something breaks, and stay ahead of problems before they reach your users. That's the standard Cubix has held for nearly two decades."
+   ],
+   "stats": [
+    {
+     "value": "18+",
+     "label": "Years Maintaining Software"
+    },
+    {
+     "value": "1,300+",
+     "label": "Software Supported"
+    },
+    {
+     "value": "600+",
+     "label": "Businesses Served"
+    },
+    {
+     "value": "350+",
+     "label": "Engineers, & Architects"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Technology Stack for App Maintenance & Software modernization",
+   "text": [
+    "We provide application maintenance and software support across the full technology stack. From cloud infrastructure to database performance, our engineers bring hands-on expertise to every layer of your application so nothing gets overlooked."
+   ],
+   "items": [
+    {
+     "title": "Cloud Infrastructure",
+     "text": "We provide cloud application maintenance for applications hosted on AWS, Microsoft Azure, and Google Cloud. Your team benefits from consistent uptime, efficient scaling, and infrastructure that remains reliable and affordable"
+    },
+    {
+     "title": "DevOps Automation",
+     "text": "We use CI/CD pipelines with Jenkins, GitHub Actions, and GitLab to deploy fixes and updates efficiently. Faster releases, fewer manual errors, and smoother deployments help reduce risk across your production environment."
+    },
+    {
+     "title": "Monitoring & Observability",
+     "text": "We implement Datadog, New Relic, and Grafana to monitor uptime, application errors, and performance in real time. This proactive approach helps identify and resolve issues before they impact users or business operations."
+    },
+    {
+     "title": "Performance Engineering",
+     "text": "We analyze your application under real-world workloads to identify performance bottlenecks. Our engineers optimize code, database queries, and server configurations to improve speed, scalability, and overall reliability."
+    },
+    {
+     "title": "Security & Compliancey",
+     "text": "We perform vulnerability scans, apply security patches, and follow secure coding practices with every update. Your applications stay protected and aligned with HIPAA, PCI DSS, GDPR, and SOC 2 compliance requirements from day one"
+    },
+    {
+     "title": "Database Optimization",
+     "text": "We optimize queries, indexes, and database schemas to support growing workloads and improve application performance. Faster response times and efficient resource usage help control infrastructure costs as your business scales."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Delivering long-term Software Success through",
+   "text": [
+    "Software needs ongoing care to stay secure, efficient, and ready for change. Explore how Cubix helps businesses extend the life of their applications through proactive software maintenance, performance optimization, security updates, and continuous enhancements that support long-term business growth."
+   ],
+   "items": [
+    {
+     "title": "Oomco: fuel management & Engagement platform",
+     "text": "Cubix provides ongoing software maintenance and support for OOMCO World, helping the platform remain secure, reliable, and responsive as customer needs evolve. Through continuous performance optimization, feature enhancements, bug fixes, and regular updates, we ensure the application delivers a seamless experience while supporting OOMCO's long-term digital growth and customer engagement strategy."
+    },
+    {
+     "title": "NPI shield: healthcare identity monitoring platform",
+     "text": "Cubix provides ongoing software maintenance and support for NPI Shield to keep the platform secure, reliable, and compliant with evolving healthcare requirements. Our team delivers regular security updates, performance enhancements, bug fixes, and feature improvements that help physicians monitor their NPI activity with confidence while ensuring the platform remains stable and responsive as user needs grow."
+    },
+    {
+     "title": "Pauseitive: employee Wellness & Productivity platform",
+     "text": "Cubix delivers ongoing software maintenance and support for Pauseitive to keep the platform secure, stable, and aligned with evolving workplace needs. Through regular feature enhancements, performance improvements, bug fixes, and system updates, we help ensure employees enjoy a seamless experience while supporting the platform's long-term reliability and growth."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Application Support Services beyond deployment",
+   "text": [
+    "Enterprise teams choose Cubix because we show up when something breaks, and we don't disappear once it's fixed. Our clients stay with us for years, not because of a contract, but because our software maintenance and support actually work.",
+    "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with."
+   ],
+   "tags": [
+    "Vanessa Osbourne",
+    "Founder, CEO of Smart Emergency Solutions",
+    "600+",
+    "SATISFIED CLIENTS"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our Software Maintenance & Application Support Process",
+   "text": [
+    "Effective software maintenance requires a structured approach that minimizes risk while keeping applications secure, stable, and aligned with changing business needs. Our process ensures every update, enhancement, and optimization delivers measurable value without disrupting your operations."
+   ],
+   "items": [
+    {
+     "title": "Application Audit",
+     "text": "We review your codebase, infrastructure, and existing documentation to understand what you're actually working with. You get an honest picture of your application's health before we touch anything.",
+     "num": "01"
+    },
+    {
+     "title": "Risk Assessment",
+     "text": "We identify the bugs, vulnerabilities, and performance issues most likely to cause problems. This tells us what needs attention now and what can wait, so your budget goes where it matters.",
+     "num": "02"
+    },
+    {
+     "title": "Maintenance Plan",
+     "text": "We build a maintenance schedule around your application's specific needs and your business's tolerance for risk. You know exactly what we're doing and when we're doing it.",
+     "num": "03"
+    },
+    {
+     "title": "Bug Fixes and Updates",
+     "text": "Our engineers resolve defects through incident management and lasting fixes, apply patch management updates, and update dependencies. Nothing reaches production without being tested against your actual use cases.",
+     "num": "04"
+    },
+    {
+     "title": "Maintenance & Support",
+     "text": "We monitor your application after deployment and stay available for the next issue, the next update, and the next question. Maintenance doesn't end at launch, and neither do we.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Software Maintenance across Industries",
+   "text": [
+    "Every industry runs on software that needs to keep working, and each one comes with its own risks, regulations, and expectations. Here's how we support software maintenance across the industries we work with most."
+   ],
+   "items": [
+    {
+     "title": "Healthcare",
+     "text": "We maintain EHR and patient management systems while protecting HIPAA compliance at every update."
+    },
+    {
+     "title": "Financial Services",
+     "text": "We support core banking and trading platforms where downtime and security gaps aren't an option."
+    },
+    {
+     "title": "Insurance",
+     "text": "We maintain policy administration and claims systems that need to stay accurate and available."
+    },
+    {
+     "title": "Retail & E-Commerce",
+     "text": "We keep storefronts, POS systems, and inventory platforms running through peak traffic."
+    },
+    {
+     "title": "Logistics & Supply Chain",
+     "text": "We support tracking, dispatch, and warehouse systems that operate around the clock."
+    },
+    {
+     "title": "Manufacturing",
+     "text": "We maintain ERP and production systems that can't afford unplanned downtime."
+    },
+    {
+     "title": "Real Estate",
+     "text": "We support property management and CRM platforms handling sensitive financial data."
+    },
+    {
+     "title": "Telecommunications",
+     "text": "We maintain billing and network management systems built for high transaction volume."
+    },
+    {
+     "title": "Government",
+     "text": "We support public sector applications under strict security and compliance standards."
+    },
+    {
+     "title": "Education",
+     "text": "We maintain student information and learning management systems used daily by thousands of users."
+    },
+    {
+     "title": "Hospitality",
+     "text": "We keep booking and reservation systems reliable during your highest demand periods."
+    },
+    {
+     "title": "Energy & Utilities",
+     "text": "We support monitoring and billing platforms that require constant, accurate uptime."
+    },
+    {
+     "title": "Legal Services",
+     "text": "We maintain case management and document systems handling confidential client information."
+    },
+    {
+     "title": "Nonprofit Organizations",
+     "text": "We support donor management and reporting tools that keep your mission funded."
+    },
+    {
+     "title": "Transportation",
+     "text": "We maintain fleet management and scheduling systems that your operations depend on daily."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Trust Cubix with Software Maintenance",
+   "text": [
+    "As a leading custom software development company, Cubix understands how enterprise applications are designed, deployed, and evolved over time. We don't just maintain software; we help you protect its performance, strengthen its security, and adapt it to changing business needs."
+   ],
+   "items": [
+    {
+     "title": "Technical Expertise",
+     "text": "Our team of 350+ engineers specializes in modern frameworks, cloud platforms, enterprise applications, and legacy systems. We solve complex challenges while improving your software's stability and performance."
+    },
+    {
+     "title": "Third-Party Support",
+     "text": "Your software doesn't need to be built by Cubix for us to maintain it. We seamlessly take over applications developed by in-house teams or third-party vendors, ensuring a smooth transition and reliable support."
+    },
+    {
+     "title": "Rapid Issue Resolution",
+     "text": "Application issues can affect productivity, customer experience, and revenue. Our engineers quickly identify root causes, implement lasting fixes, and minimize downtime to keep your business running without disruption."
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "Our maintenance plans include clearly defined deliverables, response times, and pricing, giving you complete visibility into every engagement. You'll always know exactly what you're paying for without hidden costs."
+    },
+    {
+     "title": "24/7 Technical Support",
+     "text": "Business doesn't stop after office hours, and neither do we. Our team provides around-the-clock monitoring and technical assistance to resolve critical issues quickly and keep your applications secure and available."
+    },
+    {
+     "title": "Long-Term Partnership",
+     "text": "Cubix is more than a maintenance provider; we're your long-term technology partner. We recommend continuous improvements and help your software evolve alongside your business goals and changing requirements."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "heading": "The Technology Behind continuous Software Success",
+   "text": [
+    "At Cubix, we combine modern frameworks, cloud platforms, automation, and monitoring solutions to keep your software secure, scalable, and ready to support your business every day"
+   ],
+   "items": [
+    {
+     "title": "Monitoring & Observability",
+     "list": [
+      "Grafana",
+      "Prometheus",
+      "Datadog",
+      "New Relic"
+     ]
+    },
+    {
+     "title": "Issue Tracking",
+     "list": [
+      "Jira",
+      "ServiceNow",
+      "Zendesk",
+      "Azure DevOps"
+     ]
+    },
+    {
+     "title": "Databases",
+     "list": [
+      "Firebase",
+      "SQLite",
+      "MongoDB",
+      "PostgreSQL"
+     ]
+    },
+    {
+     "title": "CI/CD & Automation",
+     "list": [
+      "GitHub Actions",
+      "Jenkins",
+      "GitLab CI/CD",
+      "CircleCI"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Benefits of Application Maintenance & Software Support Services",
+   "text": [
+    "Regular maintenance protects more than your uptime. It protects your budget, your security posture, and the return on every dollar you've already invested in your software."
+   ],
+   "items": [
+    {
+     "title": "Lower Total Cost of Ownership",
+     "text": "Fixing small issues early costs far less than emergency repairs or a full rebuild. A consistent maintenance plan spreads cost predictably instead of hitting you with expensive surprises down the road."
+    },
+    {
+     "title": "Stronger Security Posture",
+     "text": "Unpatched software is an open door. Ongoing maintenance closes known vulnerabilities before attackers find them, protecting your data, your customers, and your reputation in the process."
+    },
+    {
+     "title": "Longer Software Lifespan",
+     "text": "Well-maintained applications stay useful for years longer than neglected ones. You get more value from your original investment instead of budgeting for a premature replacement."
+    },
+    {
+     "title": "Better User Experience",
+     "text": "Software that runs fast and works reliably keeps your users and employees productive. Continuous improvements based on real feedback keep your application relevant instead of frustrating."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Jackie Dallas",
+     "role": "CEO at Hotset",
+     "title": "They have also been easily accessible and responsive with my questions and concerns along the way.",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "Cubix developed a mobile application for a startup entrepreneur.",
+     "country": "China"
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Everything You Need to Know About Software Maintenance"
+   ],
+   "items": [
+    {
+     "q": "How much do software maintenance services cost?",
+     "a": "Costs typically range from $5,000 to $150,000 or more per year, depending on your application's size, complexity, and support level. We'll give you a clear quote after reviewing your specific system."
+    },
+    {
+     "q": "What is software maintenance service?",
+     "a": "Software maintenance service is the process of keeping software secure, reliable, and up to date after deployment. It includes fixing bugs, applying security patches, improving performance, updating software for compatibility, and making enhancements that help applications continue meeting business and user requirements over time."
+    },
+    {
+     "q": "Do you maintain software built by another company?",
+     "a": "Yes. We regularly take over application support and maintenance for systems we didn't originally build, including undocumented legacy applications, after a thorough audit of the existing codebase."
+    },
+    {
+     "q": "What is support and maintenance in software?",
+     "a": "Support and maintenance in software refers to the ongoing activities required to ensure applications continue operating efficiently after launch. It includes technical support, issue resolution, performance monitoring, security updates, and regular improvements that minimize downtime and extend the software's lifespan."
+    },
+    {
+     "q": "Does Cubix modernize legacy software?",
+     "a": "As a software development company offering end-to-end software development services, we help businesses modernize legacy applications without disrupting daily operations. Our team upgrades outdated technologies, improves performance, strengthens security, and integrates modern platforms."
+    },
+    {
+     "q": "What do application support services include?",
+     "a": "Application support services include bug fixes, security patching, performance optimization, system monitoring, database maintenance, compatibility updates, incident resolution, and user support. These services help businesses keep their applications secure, stable, and optimized while reducing operational disruptions."
+    },
+    {
+     "q": "What are four types of software maintenance?",
+     "a": "The four types of software maintenance are: Corrective Maintenance:Fixes bugs, errors, and defects. Adaptive Maintenance: Updates software to remain compatible with changing operating systems, platforms, or technologies. Perfective Maintenance:Enhances features, usability, and overall performance based on user feedback and business needs. Preventive Maintenance:Identifies and resolves potential issues before they impact system reliability or security."
+    }
+   ]
+  }
+ ]
+}

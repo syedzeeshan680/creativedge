@@ -1,0 +1,213 @@
+{
+ "slug": "fitness",
+ "source": null,
+ "label": "Fitness",
+ "metaTitle": "Fitness App Development Solution | Cubix",
+ "description": "Build a fitness platform that keeps members active, with workout plans, class booking, progress tracking, wearables and subscriptions for gyms, studios and coaches.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Fitness App Solution",
+   "text": [
+    "Build a fitness platform that keeps members active, with workout plans, class booking, progress tracking, wearables and subscriptions for gyms, studios and coaches."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Fitness Brands",
+   "text": [
+    "Members drop off when progress feels invisible and booking feels hard."
+   ],
+   "items": [
+    {
+     "title": "Member Churn",
+     "text": "Personal plans, streaks and progress charts give members a reason to stay."
+    },
+    {
+     "title": "Manual Class Booking",
+     "text": "Self-service booking, waitlists and reminders fill classes without front-desk calls."
+    },
+    {
+     "title": "Revenue Stuck in the Gym",
+     "text": "On-demand workouts and online coaching earn revenue outside the studio."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Three Connected Apps",
+   "text": [
+    "Members, trainers and studio owners all stay in sync."
+   ],
+   "items": [
+    {
+     "title": "Member App",
+     "text": "Book classes, follow workout and meal plans, stream videos, log activity and track progress over time."
+    },
+    {
+     "title": "Trainer App",
+     "text": "Build programmes, manage clients, run live sessions, chat with members and review their progress."
+    },
+    {
+     "title": "Admin Panel",
+     "text": "Manage memberships, schedules, locations, trainers, payments and retention reports."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Fitness Features",
+   "text": [
+    "Everything needed to train, book and pay in one app."
+   ],
+   "items": [
+    {
+     "title": "Training",
+     "list": [
+      "Workout library with video",
+      "Personalised plans",
+      "Live and on-demand classes",
+      "Nutrition and meal plans"
+     ]
+    },
+    {
+     "title": "Tracking",
+     "list": [
+      "Activity and workout logs",
+      "Body metrics and photos",
+      "Goals, streaks and badges",
+      "Wearable sync"
+     ]
+    },
+    {
+     "title": "Booking",
+     "list": [
+      "Class schedules and booking",
+      "Waitlists and check-in",
+      "PT session scheduling",
+      "Reminders and cancellations"
+     ]
+    },
+    {
+     "title": "Business",
+     "list": [
+      "Memberships and subscriptions",
+      "Class packs and trials",
+      "Multi-location support",
+      "Retention analytics"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How Members Engage",
+   "text": [
+    "A loop that builds habits and keeps members paying."
+   ],
+   "items": [
+    {
+     "title": "Join",
+     "text": "A new member picks a plan, sets goals and pays in the app."
+    },
+    {
+     "title": "Plan",
+     "text": "A trainer or smart template assigns a personal programme."
+    },
+    {
+     "title": "Train",
+     "text": "Members book classes or follow workouts at home or in the gym."
+    },
+    {
+     "title": "Track",
+     "text": "Workouts, wearables and check-ins update progress automatically."
+    },
+    {
+     "title": "Stay",
+     "text": "Streaks, challenges and coach feedback keep motivation high."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Connected to the devices and services members already use."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "Apple HealthKit",
+    "Google Health Connect",
+    "Garmin",
+    "Fitbit",
+    "Stripe",
+    "Zoom SDK"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "What a fitness platform does for the bottom line."
+   ],
+   "items": [
+    {
+     "title": "Better Retention",
+     "text": "Visible progress and personal plans keep members subscribed longer."
+    },
+    {
+     "title": "Revenue Beyond the Gym",
+     "text": "Digital memberships and online coaching reach members anywhere."
+    },
+    {
+     "title": "Leaner Front Desk",
+     "text": "Self-service booking and payments reduce admin work."
+    },
+    {
+     "title": "Clear Member Insights",
+     "text": "Attendance and engagement data shows who needs attention before they leave."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Questions gym owners, studios and fitness founders ask."
+   ],
+   "items": [
+    {
+     "q": "Does it work for both gyms and online coaches?",
+     "a": "Yes. It supports physical locations with class booking as well as fully online coaching and content subscriptions."
+    },
+    {
+     "q": "Can it sync with wearables?",
+     "a": "Yes. We integrate with Apple Health, Google Health Connect and popular wearables such as Garmin and Fitbit."
+    },
+    {
+     "q": "Can we stream live classes?",
+     "a": "Yes. Live classes and on-demand video libraries are both supported."
+    },
+    {
+     "q": "Can we manage several locations?",
+     "a": "Yes. Each location has its own schedule, trainers and capacity under one admin panel."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "slug": "finding-frez",
+ "source": "https://www.cubix.co/work/finding-frez/",
+ "label": "Finding Frez",
+ "metaTitle": "Finding Frez - Trivia Based Game - Cubix",
+ "description": "Cubix has collaborated with Finding frez and developed an interactive gameplay that adds a learning curve in this entertainment filled game.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Puzzle Adventure Game with Endless Challenges",
+   "text": [
+    "Mobile Games & Entertainment"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "\"Finding Frez\" merges the thrill of aerial adventure with the challenge of trivia. Players join Pilot Friend in an action-packed quest to locate Frez, navigating a jet through breathtaking landscapes and overcoming clouds and stars.",
+    "This trivia-based game captivates with its engaging gameplay and educational twist, making every level a learning."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Navigate, learn, and discover",
+   "text": [
+    "\"Finding Frez\" is not just a game; it's an exploration of knowledge. Equipped with customized airplanes, players tackle each level with strategy and wit, inching closer to finding Frez with every correct answer and accomplished mission.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Stunning visuals and deeply engaging Gameplay",
+   "text": [
+    "Experience the thrill of piloting iconic aircraft through jaw dropping scenery of diverse destinations, nimbly dodging dark clouds and chasing intriguing hints in beautifully detailed 3D landscapes.",
+    "Personalize Your own educational aeronautical expedition",
+    "With \"Finding Frez,\" every flight is a unique adventure. Customize your signature plane, equip powerful boosters and special kits, then begin your quest to conquer immersive skies and unravel clues and mysteries."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Face compelling Challenges and manage energy",
+   "text": [
+    "Preserve stamina wisely as you explore lands, overcome puzzles testing your accumulated knowledge, answering trivia to build understanding and ensure Frez is safely guided home."
+   ],
+   "tags": [
+    "Collaborative Vision with Finding Frez",
+    "Artistic and Educational Design",
+    "Crafting Immersive Gameplay Elements",
+    "Testing and Enhancing Player Engagement"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The thrill and discovery of finding frez",
+   "text": [
+    "\"Finding Frez\" stands out with its blend of knowledge, strategy, and adventure. Notable features include:"
+   ],
+   "tags": [
+    "Diverse Global Landmarks and Trivia",
+    "Customizable Aircraft for Personalized Travel",
+    "Strategic, Fact-based Challenges",
+    "Engaging Graphics and Atmospheric Effects",
+    "Progressive Difficulty and Learning Curve",
+    "Diverse Challenges and Clue Hunting",
+    "Immersive Soundtracks and Effects",
+    "Intriguing Clue-Based Gameplay"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game assets",
+   "text": [
+    "Elevate your gaming experience with stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+.nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: var(--z-nav);
+  padding-top: var(--hero-pad-top);
+  padding-bottom: var(--space-3);
+  color: var(--color-text);
+  border-bottom: var(--border-width) solid transparent;
+  transition:
+    transform var(--motion-duration-slow) var(--motion-ease-out),
+    padding var(--motion-duration-base) var(--motion-ease-out),
+    background var(--motion-duration-base) var(--motion-ease-standard),
+    border-color var(--motion-duration-base) var(--motion-ease-standard);
+}
+
+.scrolled {
+  padding-top: var(--space-3);
+  background: var(--nav-bg-scrolled);
+  backdrop-filter: blur(12px);
+  border-bottom-color: var(--color-border);
+}
+
+.hidden {
+  transform: translateY(-100%);
+}
+
+/* Same 4-column grid as the hero, so items sit on the column lines */
+.inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  min-height: var(--nav-control-height);
+}
+
+/* ---------- Left: dots MENU — BRAND® */
+.left {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.menuBtn,
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-body);
+  text-transform: uppercase;
+}
+
+.menuBtn {
+  order: 2;
+}
+
+.brand {
+  order: 1;
+}
+
+.dash {
+  display: none;
+  width: 24px;
+  height: 1px;
+  background: var(--color-border-strong);
+}
+
+.dots {
+  display: grid;
+  grid-template-columns: repeat(2, 4px);
+  gap: 3px;
+}
+
+.dots span {
+  width: 4px;
+  height: 4px;
+  background: var(--color-text-subtle);
+  transition:
+    background var(--motion-duration-fast) var(--motion-ease-standard),
+    transform var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.menuBtn:hover .dots span {
+  background: var(--color-accent);
+}
+
+.menuBtn:hover .dots span:nth-child(1) { transform: translate(-1px, -1px); }
+.menuBtn:hover .dots span:nth-child(2) { transform: translate(1px, -1px); }
+.menuBtn:hover .dots span:nth-child(3) { transform: translate(-1px, 1px); }
+.menuBtn:hover .dots span:nth-child(4) { transform: translate(1px, 1px); }
+
+/* ---------- Inline menu links (desktop, column 2) */
+.links {
+  display: none;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.link {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  transition: color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+.link:hover {
+  color: var(--color-text);
+}
+
+/* ---------- Right: [avatar][START PROJECT /BRAND][→] */
+/* Book-a-call button (SoftButton primary, no image); this wrapper only
+   places it in the grid */
+.cta {
+  display: none;
+  justify-self: end;
+  align-items: center;
+}
+
+/* ---------- Text roll on hover */
+.roll {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  line-height: var(--lh-snug);
+}
+
+.rollInner {
+  display: block;
+  transition: transform var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.rollInner + .rollInner {
+  position: absolute;
+  inset: 0;
+  transform: translateY(110%);
+}
+
+.menuBtn:hover .rollInner,
+.link:hover .rollInner {
+  transform: translateY(-110%);
+}
+
+.menuBtn:hover .rollInner + .rollInner,
+.link:hover .rollInner + .rollInner {
+  transform: translateY(0);
+}
+
+/* ---------- Tablet & desktop: line items up with the 4 hero columns */
+@media (min-width: 810px) {
+  .inner {
+    grid-template-columns: repeat(var(--hero-columns), 1fr);
+  }
+  .left {
+    grid-column: 1 / 3;
+    justify-content: flex-start;
+  }
+  .menuBtn {
+    order: 0;
+  }
+  .dash {
+    display: block;
+  }
+  .cta {
+    display: inline-flex;
+    grid-column: 3 / 5;
+  }
+}
+
+@media (min-width: 1280px) {
+  .left {
+    grid-column: 1 / 2;
+  }
+  /* 6 menu links across columns 2–3 (local time lives in the menu) */
+  .links {
+    display: flex;
+    grid-column: 2 / 4;
+    justify-content: space-between;
+    padding-right: var(--space-8);
+  }
+  .cta {
+    grid-column: 4 / 5;
+  }
+}

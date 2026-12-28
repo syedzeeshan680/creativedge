@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="vpexppcb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04121a"/><stop offset="0.55" stop-color="#0a2a38"/><stop offset="1" stop-color="#0f4a5c"/></linearGradient>
+    <radialGradient id="vpexppcg1" cx="0.76" cy="0.52" r="0.5"><stop offset="0" stop-color="rgb(109 255 255 / 0.45)"/><stop offset="1" stop-color="rgb(109 255 255 / 0.45)" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vpexppcg2" cx="0.7" cy="0.9" r="0.45"><stop offset="0" stop-color="rgb(61 220 151 / 0.35)"/><stop offset="1" stop-color="rgb(61 220 151 / 0.35)" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vpexppcg3" cx="0.7" cy="0" r="0.4"><stop offset="0" stop-color="rgb(200 230 255 / 0.3)"/><stop offset="1" stop-color="rgb(200 230 255 / 0.3)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="vpexppcf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#020309" stop-opacity="0.7"/><stop offset="0.5" stop-color="#020309" stop-opacity="0.15"/><stop offset="1" stop-color="#020309" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#vpexppcb)"/>
+  <rect width="1200" height="630" fill="url(#vpexppcg1)" opacity="0.55"/>
+  <rect width="1200" height="630" fill="url(#vpexppcg2)" opacity="0.6"/>
+  <rect width="1200" height="630" fill="url(#vpexppcg3)" opacity="0.6"/>
+  <path d="M62 0V630M132 0V630M202 0V630M272 0V630M342 0V630M412 0V630M482 0V630M552 0V630M622 0V630M692 0V630M762 0V630M832 0V630M902 0V630M972 0V630M1042 0V630M1112 0V630M1182 0V630M0 33H1200M0 103H1200M0 173H1200M0 243H1200M0 313H1200M0 383H1200M0 453H1200M0 523H1200M0 593H1200" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <g transform="translate(912 328)" fill="none" stroke="#ffffff">
+    <circle r="243" stroke-opacity="0.12" stroke-width="2"/>
+    <circle r="309" stroke-opacity="0.08" stroke-width="2" stroke-dasharray="4 14" transform="rotate(18)"/>
+    <path d="M-243 0 H-345" stroke="#2b65f5" stroke-width="3"/>
+  </g>
+  <rect x="1026" y="68" width="10" height="10" fill="#2b65f5" fill-opacity="0.8"/><rect x="964" y="551" width="10" height="10" fill="#78a0ff" fill-opacity="0.4"/><rect x="915" y="74" width="10" height="10" fill="#78a0ff" fill-opacity="0.5"/><rect x="1159" y="509" width="10" height="10" fill="#78a0ff" fill-opacity="0.8"/><rect x="1069" y="212" width="10" height="10" fill="#2b65f5" fill-opacity="0.5"/><rect x="1057" y="456" width="10" height="10" fill="#78a0ff" fill-opacity="0.8"/><rect x="745" y="296" width="10" height="10" fill="#2b65f5" fill-opacity="0.8"/>
+  <g transform="translate(912 328) rotate(2) scale(0.735)" opacity="1">
+    <rect x="-150" y="-230" width="300" height="400" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-10) translate(-60 20)"/>
+    <path d="M-170 -250 H90 L170 -170 V230 H-170 Z" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.82" stroke-width="5" stroke-linejoin="round"/><path d="M90 -250 V-170 H170" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-120" y="-190" width="160" height="22" rx="8" fill="#2b65f5"/>
+    <path d="M-120 -120 H120 M-120 -70 H120 M-120 -20 H80 M-120 30 H120 M-120 80 H40" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="100" cy="160" r="30" fill="#2b65f5"/></g>
+  <rect width="1200" height="630" fill="url(#vpexppcf)"/>
+  <g font-family="Zalando Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#ffffff">
+        <rect x="72" y="380" width="12" height="12" fill="#2b65f5"/>
+        <text x="96" y="392" font-size="24" letter-spacing="2" fill-opacity="0.75">CREATIVEDGE · WORK</text>
+        <text x="72" y="480" font-size="72" font-weight="600" letter-spacing="-1.5">Case Studies</text>
+        <text x="72" y="546" font-size="30" fill-opacity="0.7">creativedge.digital</text>
+      </g>
+</svg>

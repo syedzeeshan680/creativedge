@@ -1,0 +1,242 @@
+{
+ "slug": "cloud-migration-consulting-and-services",
+ "source": "https://www.cubix.co/cloud-migration-consulting-and-services/",
+ "label": "Cloud Migration",
+ "metaTitle": "Cloud Migration Services for Secure and Scalable Growth",
+ "description": "Secure, seamless cloud migration services by Cubix. Migrate workloads faster, reduce costs, and scale confidently with expert-led execution.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Cloud Migration Consulting and Services",
+   "text": [
+    "Move your business to the cloud effortlessly with Cubix. Our expert cloud migration services deliver reliable and efficient transitions tailored to your success."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our smart cloud migration Services",
+   "text": [],
+   "items": [
+    {
+     "title": "AWS Cloud Migration Consulting",
+     "text": "We guide businesses in migrating workloads to AWS efficiently, optimizing costs, improving performance, and leveraging AWS tools for long-term growth."
+    },
+    {
+     "title": "Google Cloud Migration Consulting",
+     "text": "We support businesses moving to Google Cloud, enhancing security, controlling costs, ensuring consistent performance, and providing reliable post-migration support."
+    },
+    {
+     "title": "Microsoft Azure Cloud Migration Consulting",
+     "text": "At Cubix, we enable seamless migration to Azure, improving operational efficiency, reducing risk, and utilizing Azure SQL and Synapse Analytics effectively."
+    },
+    {
+     "title": "Oracle Cloud Migration Consulting",
+     "text": "Migrating on-premise Oracle databases to OCI or Exadata Cloud, we improve performance, reduce operational costs, and support digital transformation."
+    },
+    {
+     "title": "Lift and Shift Migration",
+     "text": "Our experts provide rapid lift-and-shift migration services, moving applications and data securely with minimal disruption, accelerating cloud adoption, and enabling scalable infrastructure."
+    },
+    {
+     "title": "Cloud Strategy & Advisory",
+     "text": "We evaluate existing infrastructure, develop tailored migration roadmaps, ensure risk mitigation, minimize business disruption, and maximize long-term value from cloud adoption."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix for Your cloud migration",
+   "text": [],
+   "items": [
+    {
+     "title": "15+ Years of Experience",
+     "text": "With over 15+ years of experience, we’ve perfected our approach, identifying potential challenges early and ensuring your projects run smoothly from start to finish."
+    },
+    {
+     "title": "Complete End-to-end Support",
+     "text": "From initial assessment to post-migration optimization, our team manages the entire cloud migration lifecycle for a seamless experience."
+    },
+    {
+     "title": "No-downtime Magic",
+     "text": "We execute migrations in carefully planned stages, with continuous monitoring and backup safeguards, ensuring your business keeps running smoothly without interruption."
+    },
+    {
+     "title": "Tailored Cloud Strategies",
+     "text": "Cubix designs migration plans that fit your infrastructure, goals, and growth needs, ensuring an efficient and optimized cloud environment."
+    },
+    {
+     "title": "Security and Compliance First",
+     "text": "We embed top-tier security and regulatory compliance into every migration stage, keeping your data safe and protected."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Cubix’s method for flawless cloud migration",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Assessment",
+     "text": "We evaluate your infrastructure, applications, and workflows, identifying risks, dependencies, and bottlenecks to create a clear, actionable migration roadmap aligned with your business goals.",
+     "num": "01"
+    },
+    {
+     "title": "Planning & Strategy",
+     "text": "We craft a tailored migration plan prioritizing workloads, selecting the best cloud platforms, and defining timelines to ensure efficiency, minimal disruption, and long-term scalability.",
+     "num": "02"
+    },
+    {
+     "title": "Pilot & Testing",
+     "text": "Before full migration, pilot runs test applications and workloads to validate performance, security, and compatibility, ensuring a smooth transition without surprises.",
+     "num": "03"
+    },
+    {
+     "title": "Migration Execution",
+     "text": "We move data and applications in carefully staged phases, monitoring every step to prevent downtime, maintain operations, and deliver a seamless cloud migration experience.",
+     "num": "04"
+    },
+    {
+     "title": "Optimization & Validation",
+     "text": "Post-migration, we fine-tune your environment for performance, enforce security compliance, and validate functionality to ensure reliability, scalability, and operational efficiency.",
+     "num": "05"
+    },
+    {
+     "title": "Ongoing Support & Scaling",
+     "text": "We provide continuous monitoring, proactive maintenance, and scaling solutions to optimize performance, reduce costs, and keep your cloud environment future-ready.",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

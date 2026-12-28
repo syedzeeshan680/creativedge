@@ -1,0 +1,115 @@
+{
+ "slug": "relentless",
+ "source": "https://www.cubix.co/work/relentless/",
+ "label": "Relentless",
+ "metaTitle": "Relentless - Adventurous Game - Cubix",
+ "description": "Cubix has developed this game that reshaped the adventurous genre of game. It has an engaging storyline full of surprises and challenges.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Action Adventure Game for Intense Combat Fans",
+   "text": [
+    "Mobile Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "Relentless pulls players into a labyrinth of adventure, where each step is a race against time in mystic dungeons. This game redefines the adventure genre with an engaging storyline filled with surprises and challenges. Players' mission is to collect clues, navigate through action-packed stages, and unlock the secrets to finding a lost companion."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Master the maze, unlock the mystery",
+   "text": [
+    "\"Relentless\" invites players to a world of intrigue and challenge. Mastering the game means collecting essential resources, crafting tools, and deciphering plans to pinpoint a friend's location.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Exhilarating Gameplay With strategic Resources",
+   "text": [
+    "Navigate through treacherous terrain, avoid crashes, and battle foes while collecting vital resources to decode the whereabouts of our friend.",
+    "Unique interface with engaging User interaction",
+    "Relentless boasts an intuitive user interface with stunning visuals, special gadgets, enriching the gameplay experience and strategic combat."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Breath-taking Challenges And narratives",
+   "text": [
+    "With every mission, from Collector to Survivor, earn unique titles that reflect your journey and signifies specific skills and game's rich narrative"
+   ],
+   "tags": [
+    "Strategic Collaboration with Relentless",
+    "Crafting an Immersive Game of Challenges",
+    "Art and World Design & Development",
+    "Ensuring Engaging and Balanced Gameplay"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The essence of adventure in Relentless",
+   "text": [
+    "\"Relentless\" captivates with its blend of strategy, adventure, and storytelling. Highlights include:"
+   ],
+   "tags": [
+    "Varied and Challenging Missions",
+    "Strategic Resource and Tool Management",
+    "Engaging Combat and Strategic Planning",
+    "Rich Storyline and Character Development",
+    "Extensive Customization and Upgrade Options",
+    "Collection of Unique Titles and Achievements"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix: Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game Assets",
+   "text": [
+    "Elevate your gaming experience with a stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "slug": "cross-platform-app-development",
+ "source": "https://www.cubix.co/cross-platform-app-development/",
+ "label": "Cross-platform",
+ "metaTitle": "Cross-Platform App Development Services",
+ "description": "Our cross-platform app development services deliver scalable, cost-effective apps for iOS and Android using Flutter, React Native, and more.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Cross-Platform App Development Services",
+   "text": [
+    "With a single, unified codebase, Cubix delivers cross-platform applications that perform reliably at scale, giving your business the speed, efficiency, and reach it demands."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cross-platform mobile app development services cubix offers",
+   "text": [
+    "As a trusted cross-platform app development company, we deliver strategic consulting, seamless integrations, and ongoing support to help launch impactful applications faster and more efficiently."
+   ],
+   "items": [
+    {
+     "title": "Cross-Platform App Consulting",
+     "text": "Navigate technical decisions with confidence. Cubix evaluates your goals, architecture, and market needs to create a roadmap for efficient app development."
+    },
+    {
+     "title": "Cross-Platform App UI/UX Design",
+     "text": "Craft intuitive experiences that feel native across devices. Our designers create consistent interfaces that strengthen engagement and user satisfaction."
+    },
+    {
+     "title": "Cross-Platform App Integration",
+     "text": "Connect your application with APIs, cloud platforms, and enterprise systems to enable secure data flow, streamlined operations, and enhanced functionality."
+    },
+    {
+     "title": "Cross-Platform App Maintenance & Support",
+     "text": "Keep your application performing at its best with proactive monitoring, performance optimization, updates, and ongoing technical support from experts."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Building the future of cross-platform experiences",
+   "text": [
+    "At Cubix, we go beyond conventional cross-platform development to create applications that thrive across ecosystems. Our proven approach unifies development, accelerates innovation cycles, and enables businesses to deliver consistent, engaging experiences across iOS, Android, and emerging platforms."
+   ],
+   "stats": [
+    {
+     "value": "17+",
+     "label": "Years Shaping Digital Industry"
+    },
+    {
+     "value": "1,300+",
+     "label": "Projects Successfully Executed"
+    },
+    {
+     "value": "600+",
+     "label": "Trusted Client Partnerships"
+    },
+    {
+     "value": "350+",
+     "label": "Strategists, Designers & Engineers"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cross-platform app development technologies we leverage",
+   "text": [
+    "Behind every successful cross-platform app is a modern technology stack built for consistency, speed, and long-term growth. We use trusted frameworks and advanced development tools to create high-performing applications that run smoothly across iOS, Android, and other platforms."
+   ],
+   "items": [
+    {
+     "title": "React Native",
+     "text": "React Native enables us to build high-performing applications with a shared codebase while preserving a native-like experience. Cubix leverages its robust ecosystem, reusable components, and rapid development capabilities to help businesses accelerate launches, streamline updates, and maintain consistency."
+    },
+    {
+     "title": "Ionic",
+     "text": "Ionic empowers Cubix to create versatile cross-platform applications using modern web technologies without compromising performance. Its extensive UI library and flexible architecture allow us to develop engaging digital experiences that reduce development complexity, improve efficiency, and support evolving business requirements."
+    },
+    {
+     "title": "Xamarin",
+     "text": "With Xamarin, Cubix develops applications that seamlessly integrate with the Microsoft ecosystem. Its strong code-sharing capabilities and native API access enable us to build secure, scalable, and feature-rich solutions that deliver consistent experiences across multiple platforms while optimizing development efforts."
+    },
+    {
+     "title": "Flutter",
+     "text": "Flutter allows Cubix to craft visually stunning applications with exceptional performance from a single codebase. Leveraging its customizable widgets and accelerated rendering engine, we create immersive user experiences that maintain design consistency, enhance engagement, and support rapid product evolution."
+    },
+    {
+     "title": "Kotlin Multiplatform (KMP)",
+     "text": "Kotlin Multiplatform empowers Cubix to share core business logic across platforms while preserving native user experiences. This modern approach reduces duplication, improves maintainability, and accelerates development, enabling businesses to deliver reliable applications with greater efficiency."
+    },
+    {
+     "title": ".NET MAUI",
+     "text": "Using .NET MAUI, Cubix develops cross-platform applications from a unified development environment while maintaining platform-specific excellence. Its modern architecture enables faster delivery, streamlined maintenance, and seamless performance, making it an ideal choice for organizations."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Our cross-platform mobile success stories shaping modern industries",
+   "text": [
+    "Our success stories demonstrate Cubix's ability to develop scalable, feature-rich cross-platform applications that connect users, optimize workflows, and create measurable value across multiple industries."
+   ],
+   "items": [
+    {
+     "title": "Afia: healthcare Mobile App",
+     "text": "Afia is a cross-platform healthcare mobile application built with React Native, designed to simplify appointment scheduling and connect patients with nearby clinics and doctors. The app streamlines healthcare access through location-based search, secure records, and real-time communication, ensuring more convenient medical care experiences."
+    },
+    {
+     "title": "Oomco: digital fuel management App",
+     "text": "OOMCO World is a unified mobile solution for iOS and Android that redefines how users interact with fuel services. It brings station discovery, digital payments, and loyalty rewards into a single, intelligent experience, streamlining everyday fuel management while enhancing accessibility, engagement, and service efficiency across all touchpoints."
+    },
+    {
+     "title": "Emsa: digital emergency medical platform",
+     "text": "EMSA is a mobile-first emergency medical platform that equips first responders with instant access to critical treatment protocols, expert guidance, and real-time updates. Designed to support fast-paced emergency environments, the solution enhances collaboration, streamlines information delivery, and empowers medical professionals to make informed decisions when every second matters."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Our client experiences that reflect our commitment",
+   "text": [
+    "The success of our clients is the foundation of our reputation. Through strategic execution, transparent communication, and technical excellence, we help businesses transform ideas into impactful mobile experiences.",
+    "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with."
+   ],
+   "tags": [
+    "Vanessa Osbourne",
+    "Founder, CEO of Smart Emergency Solutions",
+    "600+",
+    "SATISFIED CLIENTS"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our cross-platform app development process",
+   "text": [
+    "Every cross-platform app we build follows a structured approach designed to accelerate development, reduce complexity, and maximize performance, scalability, and user satisfaction."
+   ],
+   "items": [
+    {
+     "title": "Discovery",
+     "text": "We learn about your goals and users to shape a plan covering features, timelines, costs, and technology choices. This keeps your project on track.",
+     "num": "01"
+    },
+    {
+     "title": "Design",
+     "text": "Our designers craft user flows and intuitive interfaces for each platform. We create interactive prototypes to demonstrate your app’s functionality.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "Our developers build a fast, reliable app using proven cross-platform frameworks like React Native or Flutter.",
+     "num": "03"
+    },
+    {
+     "title": "Testing",
+     "text": "We perform end-to-end QA of your apps, fix issues, patch system vulnerabilities, and then launch your app.",
+     "num": "04"
+    },
+    {
+     "title": "Maintenance",
+     "text": "Post-launch, we keep monitoring your app’s performance across iOS and Android, develop new features, and provide extensive support.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cross-platform development services across unique industries",
+   "text": [
+    "We build cross-platform applications that align with industry-specific requirements, helping businesses streamline operations, enhance customer engagement, and deliver consistent performance across all platforms."
+   ],
+   "items": [
+    {
+     "title": "Education",
+     "text": "Interactive learning applications that enhance student engagement."
+    },
+    {
+     "title": "Logistics",
+     "text": "Real-time logistics solutions improve visibility and efficiency."
+    },
+    {
+     "title": "Agritech",
+     "text": "Smart farming applications optimizing agricultural productivity."
+    },
+    {
+     "title": "Retail",
+     "text": "Omnichannel retail experiences that increase customer loyalty."
+    },
+    {
+     "title": "Healthtech",
+     "text": "Innovative healthcare solutions improving access and outcomes."
+    },
+    {
+     "title": "Fintech",
+     "text": "Secure financial applications enabling seamless digital transactions."
+    },
+    {
+     "title": "Food & Beverage",
+     "text": "Digital solutions streamlining ordering, delivery, and engagement."
+    },
+    {
+     "title": "Travel and Hospitality",
+     "text": "Mobile experiences enhancing bookings, travel, and stays."
+    },
+    {
+     "title": "Banking",
+     "text": "Customer-centric banking platforms delivering secure digital services."
+    },
+    {
+     "title": "Real Estate",
+     "text": "Property technology solutions connecting buyers and investors."
+    },
+    {
+     "title": "Fitness",
+     "text": "Engaging fitness applications supporting wellness and performance."
+    },
+    {
+     "title": "Automotive",
+     "text": "Connected mobility solutions enhancing modern driving experiences."
+    },
+    {
+     "title": "Manufacturing",
+     "text": "Digital platforms optimizing production workflows and operations."
+    },
+    {
+     "title": "Insurance",
+     "text": "Smart insurance apps simplify claims and policy management."
+    },
+    {
+     "title": "Entertainment",
+     "text": "Digital platforms enhancing content engagement and streaming."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What sets Cubix apart in cross-platform mobile app development",
+   "text": [
+    "Building a successful cross-platform application requires the right blend of strategy, innovation, and technical excellence. Cubix brings together experienced specialists, proven methodologies, and a results-driven mindset to deliver mobile solutions that scale efficiently, engage users, and support long-term business growth."
+   ],
+   "items": [
+    {
+     "title": "Agile Development Methodology",
+     "text": "Our iterative development process enables faster adaptation to changing requirements, ensuring continuous progress, improved flexibility, and efficient project execution."
+    },
+    {
+     "title": "24/7 Technical Support",
+     "text": "We provide round-the-clock assistance to maintain application stability, resolve issues promptly, and ensure uninterrupted performance across platforms."
+    },
+    {
+     "title": "Dedicated Development Team",
+     "text": "Work with a specialized team focused entirely on your project, bringing together technical expertise, strategic thinking, and execution excellence."
+    },
+    {
+     "title": "Transparent Communication",
+     "text": "Stay informed through consistent updates, milestone visibility, and collaborative decision-making that keeps every project aligned with business goals."
+    },
+    {
+     "title": "Rapid Time-to-Market",
+     "text": "Our streamlined workflows and proven development frameworks help accelerate product launches without compromising quality, performance, or scalability."
+    },
+    {
+     "title": "Long-Term Partnership",
+     "text": "Beyond deployment, we remain committed to your success through continuous improvements, strategic guidance, and ongoing product evolution."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "heading": "Technologies behind our cross-platform mobile solutions",
+   "text": [
+    "Our technology stack is carefully selected to accelerate development, maximize performance, and create seamless mobile experiences that scale alongside evolving business needs."
+   ],
+   "items": [
+    {
+     "title": "Cross-Platform Frameworks",
+     "list": [
+      "React Native",
+      "Flutter",
+      "Ionic",
+      "Xamarin",
+      "Kotlin Multiplatform",
+      ".NET MAUI"
+     ]
+    },
+    {
+     "title": "Languages",
+     "list": [
+      "JavaScript",
+      "TypeScript",
+      "Dart",
+      "C#",
+      "Kotlin",
+      "HTML5",
+      "CSS3"
+     ]
+    },
+    {
+     "title": "Backend",
+     "list": [
+      "Node.js",
+      "Python",
+      ".NET",
+      "Java",
+      "Express.js",
+      "NestJS"
+     ]
+    },
+    {
+     "title": "Database",
+     "list": [
+      "MongoDB",
+      "Firebase",
+      "SQLite",
+      "PostgreSQL",
+      "Realm",
+      "MySQL"
+     ]
+    },
+    {
+     "title": "Cloud",
+     "list": [
+      "AWS",
+      "Google Cloud",
+      "Microsoft Azure",
+      "Firebase Cloud Functions",
+      "Cloud Firestore"
+     ]
+    },
+    {
+     "title": "DevOps",
+     "list": [
+      "Jenkins",
+      "GitHub Actions",
+      "Bitrise",
+      "Fastlane",
+      "CI/CD Pipelines",
+      "Docker"
+     ]
+    },
+    {
+     "title": "APIs & Integrations",
+     "list": [
+      "REST APIs",
+      "GraphQL",
+      "SOAP",
+      "OAuth 2.0",
+      "WebSockets",
+      "Payment Gateways"
+     ]
+    },
+    {
+     "title": "Analytics",
+     "list": [
+      "Firebase Analytics",
+      "Mixpanel",
+      "BigQuery",
+      "Google Analytics",
+      "Crashlytics"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "The business value of our cross-platform app development services",
+   "text": [
+    "Our cross-platform app development services help businesses accelerate growth by reaching more users, optimizing development costs, and delivering consistent digital experiences across multiple platforms."
+   ],
+   "items": [
+    {
+     "title": "Unified User Experience Across Platforms",
+     "text": "Deliver a consistent brand experience across iOS and Android without maintaining separate applications. A unified product experience strengthens customer engagement, improves usability, and ensures every user benefits from the same features and performance standards."
+    },
+    {
+     "title": "Faster Development and Market Entry",
+     "text": "Launch your application sooner with a streamlined development approach that reduces duplication and accelerates delivery timelines. Faster releases help businesses capitalize on market opportunities, gather user feedback quickly, and stay ahead of competitors."
+    },
+    {
+     "title": "Reduced Development and Maintenance Costs",
+     "text": "Building and maintaining a single solution for multiple platforms significantly reduces development effort and ongoing maintenance expenses. This cost-efficient approach enables businesses to maximize ROI while investing resources into innovation and growth."
+    },
+    {
+     "title": "Greater Market Reach and User Acquisition",
+     "text": "Expand your digital presence by engaging users across multiple operating systems simultaneously. Broader accessibility increases brand visibility, strengthens customer acquisition efforts, and creates more opportunities for long-term business growth."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Matt COX",
+     "role": "Division Chief of Critical Care Analytics at EMSA",
+     "title": "You won't have any regrets working with them. They were fantastic always spot-on and responsive.",
+     "quote": "With the apps, the metropolitan could send out thousands of updates per year to over 4,000 EMTs and firefighters without issue. Cubix was efficient in their development process, prioritizing features that offered the most value to end users. They were organized, knowledgeable, and communicative.",
+     "project": "Cubix developed a pair of native iOS/Android apps that integrated with a metropolitan's EMS system.",
+     "country": "Tulsa, Oklahoma"
+    },
+    {
+     "name": "Omar Khaled",
+     "role": "CPO at Glamic Inc",
+     "title": "Highly Professional Team Delivering Quality at Speed with Clear Expectations",
+     "quote": "Team at Cubix are very professional. They are capable of developing anything and in high quality in a short amount of time. However, you need to be very clear with your expectations to avoid any delays.",
+     "project": "Social Networking App for Beauty Professionals",
+     "country": "Canada"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently asked questions",
+   "text": [],
+   "items": [
+    {
+     "q": "Need more information before starting your project?",
+     "a": "We're here to simplify the process. Our team can help you understand development approaches, project requirements, and the best path to launching a successful cross-platform application."
+    },
+    {
+     "q": "What is cross-platform app development?",
+     "a": "Cross-platform app development is the process of creating a single application that runs on multiple operating systems, including iOS and Android. By using a shared codebase, businesses can streamline development, reduce costs, and maintain a consistent user experience across platforms."
+    },
+    {
+     "q": "What are the benefits of cross-platform app development?",
+     "a": "Cross-platform development enables businesses to reach a wider audience while minimizing development and maintenance efforts. It accelerates time-to-market, ensures a consistent user experience, and provides a cost-effective approach to launching mobile applications across multiple platforms."
+    },
+    {
+     "q": "Which cross-platform frameworks does Cubix use?",
+     "a": "Cubix leverages industry-leading frameworks such as React Native, Flutter, Ionic, Xamarin, and Kotlin Multiplatform. Our team selects the most suitable technology stack based on your project requirements, scalability goals, and performance expectations."
+    },
+    {
+     "q": "Is cross-platform app development better than native development?",
+     "a": "The ideal approach depends on your business objectives, budget, and technical requirements. Cross-platform development is often preferred for faster delivery and broader reach, while native development may be suitable for applications requiring highly specialized platform-specific capabilities."
+    },
+    {
+     "q": "How much does cross-platform app development cost?",
+     "a": "Cross-platform app development costs typically vary based on complexity, features, and design requirements. On average, basic applications may start around $15,000-$40,000; mid-level apps range between $40,000-$100,000, while complex enterprise-grade solutions can exceed $100,000+. The final cost is determined after detailed project analysis and scope definition."
+    },
+    {
+     "q": "How long does it take to build a cross-platform mobile app?",
+     "a": "Development timelines vary based on complexity, features, and integrations required. On average, simple applications take around 8-12 weeks; mid-level apps require 3-5 months, while complex, enterprise-grade solutions may take 6-9+ months to complete, including testing and deployment."
+    },
+    {
+     "q": "Does Cubix provide post-launch support and maintenance?",
+     "a": "Yes. Cubix offers comprehensive post-launch support services, including performance monitoring, security updates, bug fixes, feature enhancements, and ongoing maintenance to ensure your application remains reliable, secure, and optimized for growth."
+    }
+   ]
+  }
+ ]
+}

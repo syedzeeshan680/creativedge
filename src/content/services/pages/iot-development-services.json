@@ -1,0 +1,415 @@
+{
+ "slug": "iot-development-services",
+ "source": "https://www.cubix.co/iot-development-services/",
+ "label": "IoT Development",
+ "metaTitle": "IoT Software Development Services Company | Cubix",
+ "description": "Cubix delivers custom IoT software development services for connected devices, cloud platforms, analytics, dashboards, and enterprise integrations. \n",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "IoT Software Development Services",
+   "text": [
+    "Since 2008, Cubix has engineered connected systems and become the IoT software development company businesses trust to turn sensor data into real business results."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "IoT development services built for real-world impact",
+   "text": [
+    "Cubix delivers custom IoT development services for startups and enterprises, connecting devices, data, and business systems to support smarter operations."
+   ],
+   "items": [
+    {
+     "title": "Custom IoT Software Development",
+     "text": "We build custom IoT software that connects devices, sensors, and systems for real-time operational visibility."
+    },
+    {
+     "title": "IoT Application and Dashboard Development",
+     "text": "Our IoT apps and dashboards turn device data into insights, alerts, controls, and performance tracking tools."
+    },
+    {
+     "title": "IoT Device Integration and Management",
+     "text": "We connect devices, legacy equipment, and cloud platforms with remote monitoring, updates, and security."
+    },
+    {
+     "title": "IoT Data Engineering and Analytics",
+     "text": "We transform device data into analytics, reports, predictive insights, and actionable business intelligence."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Years of expertise, a legacy built on connected systems",
+   "text": [
+    "Every strong IoT solution starts with the right development partner. Cubix brings strategic planning, hardware know-how, and software precision together to build IoT platforms that strengthen operations and drive measurable, lasting results."
+   ],
+   "stats": [
+    {
+     "value": "18+",
+     "label": "Years of Software Development Experience"
+    },
+    {
+     "value": "1,300+",
+     "label": "Digital Products Successfully Delivered"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients Across Multiple Industries"
+    },
+    {
+     "value": "350+",
+     "label": "Skilled Designers, Developers, and Strategists"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "The engine room behind every IoT solution we build",
+   "text": [
+    "The technology choices made on day one of an IoT project shape its future performance. Cubix evaluates every protocol, sensor, and cloud decision against your operating environment, so the IoT application development services we deliver perform under load, adapt as you grow, and create measurable business value."
+   ],
+   "items": [
+    {
+     "title": "Connectivity and Communication Protocols",
+     "text": "Not every IoT device should communicate the same way. Cubix selects the right protocol for each use case, including MQTT for lightweight messaging, Zigbee or LoRaWAN for long-range mesh networks, and Wi-Fi when range is not a concern. This keeps connected devices synchronized and critical data moving reliably."
+    },
+    {
+     "title": "Edge Computing and Real-time Processing",
+     "text": "Sending every reading to a distant server and waiting for a response does not work on a factory floor. Cubix brings processing closer to the sensor, allowing industrial IoT systems to respond to spikes, stalls, and changing conditions in milliseconds instead of minutes, before small issues become expensive operational problems."
+    },
+    {
+     "title": "Cloud Platforms and IoT Data Infrastructure",
+     "text": "An IoT platform depends on the infrastructure supporting it. We build secure cloud architectures using platforms such as AWS IoT Core and Azure IoT Hub, providing a reliable environment for continuous device data ingestion, processing, storage, and analysis across connected operations, applications, and business systems."
+    },
+    {
+     "title": "Sensor Networks and Device Engineering",
+     "text": "Every dashboard, alert, and operational decision depends on accurate sensor readings. Cubix applies the same rigor to the hardware layer as the software, selecting appropriate sensors, microcontrollers, and gateways so IoT devices deliver reliable data from the start across complex operating environments and connected system requirements."
+    },
+    {
+     "title": "Data Analytics and Predictive Intelligence",
+     "text": "A sensor network without analytics produces data without direction. Cubix develops analytics and machine learning capabilities that identify patterns, anticipate equipment failures, forecast demand, and provide teams with insights to make timely decisions, improve asset performance, and respond proactively to changing operational conditions."
+    },
+    {
+     "title": "Security and Device Authentication",
+     "text": "An unsecured IoT device can expose an entire network. We build security into every layer through encrypted authentication, network segmentation, signed firmware updates, and secure access controls, helping protect connected systems from common attack paths while maintaining trusted device communication, controlled access, and protected operational data."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Measurable outcomes through IoT solutions",
+   "text": [
+    "From smart mobility and airport services to delivery coordination, Cubix builds digital platforms that connect real-time information with day-to-day operations. Each solution is shaped around the workflows, data, and user needs that help organizations manage physical services more effectively."
+   ],
+   "items": [
+    {
+     "title": "SpotIT: smart parking availability platform",
+     "text": "Cubix developed SpotIT, a real-time parking platform that enables drivers to find, reserve, and pay for available spaces. For parking operators, the platform provides clearer insight into occupancy, bookings, and customer activity, helping them manage parking inventory with greater control."
+    },
+    {
+     "title": "Tulsa airport: Real-Time airport information platform",
+     "text": "Cubix created a unified digital platform for Tulsa Airport that brings flight updates, airport navigation, personalized notifications, and service information into one experience. The solution helps travelers access timely information while supporting a more informed and connected airport environment."
+    },
+    {
+     "title": "Foodly: delivery operations platform",
+     "text": "Cubix built Foodly to bring customers, restaurants, and delivery teams together through a streamlined ordering and fulfillment platform. With order updates, payment workflows, and delivery coordination all in one place, the solution simplifies daily operations and improves the customer ordering experience."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Straight from the people running these systems daily",
+   "text": [
+    "Case studies show the outcomes. Client feedback reveals what it is like to work with the people behind the solution. Hear from organizations across industries that partnered with Cubix to build connected systems aligned with their operational needs.",
+    "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with."
+   ],
+   "tags": [
+    "Vanessa Osbourne",
+    "Founder, CEO of Smart Emergency Solutions",
+    "600+",
+    "SATISFIED CLIENTS"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "The IoT development process that takes ideas into operation",
+   "text": [
+    "Bringing on an IoT development partner shouldn't feel like a leap of faith. Cubix runs every engagement through a structured process built to catch problems early and protect your investment."
+   ],
+   "items": [
+    {
+     "title": "Discovery & Strategy",
+     "text": "We define your IoT roadmap by mapping devices, data flows, goals, and success metrics before development begins.",
+     "num": "01"
+    },
+    {
+     "title": "Design & Prototyping",
+     "text": "We create system designs and working prototypes so you can validate functionality before full-scale development.",
+     "num": "02"
+    },
+    {
+     "title": "Agile Development",
+     "text": "We build your IoT solution in agile sprints with regular updates to keep development aligned with your goals.",
+     "num": "03"
+    },
+    {
+     "title": "QA & Testing",
+     "text": "We test devices, networks, and integrations under real conditions to identify issues before deployment.",
+     "num": "04"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "We provide updates, monitoring, and ongoing improvements to keep your IoT platform secure and performing reliably.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "IoT solutions tailored to industry-specific operational needs",
+   "text": [
+    "No two IoT projects face the same operational demands. Our Internet of Things development approach starts with the challenges specific to your industry, then builds connected solutions around your assets, data, workflows, and business priorities."
+   ],
+   "items": [
+    {
+     "title": "Fintech",
+     "text": "Track assets, transactions, and risks securely."
+    },
+    {
+     "title": "Healthcare",
+     "text": "Support remote patient monitoring and timely health data access."
+    },
+    {
+     "title": "Agriculture",
+     "text": "Water crops precisely based on real soil data."
+    },
+    {
+     "title": "Logistics",
+     "text": "Route fleets smarter using live vehicle telemetry."
+    },
+    {
+     "title": "Automotive",
+     "text": "Feed diagnostics and safety data back instantly."
+    },
+    {
+     "title": "Real Estate",
+     "text": "Trim building energy spend without sacrificing comfort."
+    },
+    {
+     "title": "Hospitality",
+     "text": "Let guests control their room, automatically."
+    },
+    {
+     "title": "Finance",
+     "text": "Track high-value assets with tamper-proof precision."
+    },
+    {
+     "title": "Education",
+     "text": "Keep campuses safer with connected monitoring systems."
+    },
+    {
+     "title": "Retail & E-commerce",
+     "text": "Maintain real-time visibility across inventory and stock movement."
+    },
+    {
+     "title": "Food & Beverages",
+     "text": "Monitor storage conditions, inventory movement, and product quality."
+    },
+    {
+     "title": "Travel",
+     "text": "Improve journeys with real-time travel updates."
+    },
+    {
+     "title": "Banking",
+     "text": "Monitor assets, transactions, and security events."
+    },
+    {
+     "title": "Fashion & Apparel",
+     "text": "Track inventory, stock movement, and product conditions."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why choose our IoT experts",
+   "text": [
+    "With nearly two decades of software engineering experience, Cubix develops IoT systems that align hardware, connectivity, cloud infrastructure, and applications around real operational requirements."
+   ],
+   "items": [
+    {
+     "title": "Experienced IoT Specialists",
+     "text": "Our IoT developers bring practical experience across connectivity protocols, cloud platforms, data architecture, and application development to address the technical requirements of each project."
+    },
+    {
+     "title": "Agile and Transparent Delivery",
+     "text": "We use focused development sprints, regular progress reviews, and clear communication to keep each IoT initiative aligned with business priorities, security requirements, and delivery expectations."
+    },
+    {
+     "title": "Ongoing Support and Optimization",
+     "text": "Our support extends beyond deployment through maintenance, performance monitoring, updates, and feature enhancements that help connected systems remain dependable as operational needs change."
+    },
+    {
+     "title": "Built for Future Growth",
+     "text": "We design IoT platforms to support additional devices, increasing data volumes, new integrations, and changing workflows without requiring a complete rebuild as your operations expand."
+    },
+    {
+     "title": "Rigorous Quality Assurance",
+     "text": "Our QA process evaluates application performance, data flows, integrations, security controls, and user journeys to identify issues before the solution reaches production environments."
+    },
+    {
+     "title": "Proven Software Delivery Experience",
+     "text": "With nearly two decades of software engineering experience, Cubix brings established delivery practices to IoT projects across industries with complex operational and technology requirements."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "heading": "The technology stack behind every IoT solution",
+   "text": [
+    "Every IoT solution depends on the right technology foundation. Cubix combines proven connectivity, cloud, analytics, and application technologies to deliver reliable, secure, and data-driven connected systems."
+   ],
+   "items": [
+    {
+     "title": "Languages",
+     "list": [
+      "C",
+      "C++",
+      "Python",
+      "JavaScript",
+      "Java"
+     ]
+    },
+    {
+     "title": "IoT Platforms",
+     "list": [
+      "AWS IoT Core",
+      "Microsoft Azure IoT",
+      "ThingsBoard",
+      "Eclipse IoT"
+     ]
+    },
+    {
+     "title": "Databases",
+     "list": [
+      "InfluxDB",
+      "MongoDB",
+      "PostgreSQL",
+      "Firebase"
+     ]
+    },
+    {
+     "title": "Communication Protocols",
+     "list": [
+      "MQTT",
+      "CoAP",
+      "HTTP/HTTPS",
+      "WebSockets"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "How a well-built IoT system supports business growth",
+   "text": [
+    "As an IoT software development services provider, Cubix helps businesses connect physical assets with reliable data infrastructure for clearer operational visibility and more informed everyday decisions."
+   ],
+   "items": [
+    {
+     "title": "Operational Efficiency and Cost Savings",
+     "text": "Operational inefficiencies are often difficult to identify until sensor data brings them into view. Idle equipment, unnecessary energy use, and inefficient routes become easier to address when teams have access to timely operational insights. A well-designed IoT solution helps businesses reduce waste and make better use of resources."
+    },
+    {
+     "title": "Security and Data Trust",
+     "text": "Security should be built into an IoT solution from the beginning. Cubix integrates authentication, encryption, and network segmentation to help protect sensitive operational data and support more secure communication across connected systems."
+    },
+    {
+     "title": "Predictive Maintenance and Uptime",
+     "text": "Continuous sensor data can help teams identify early signs of equipment issues before they lead to unexpected downtime. This allows businesses to plan maintenance more effectively, improve asset reliability, and extend the working life of critical equipment."
+    },
+    {
+     "title": "Scalable Data-Driven Growth",
+     "text": "Every connected device adds valuable operational data. Cubix develops IoT dashboards and analytics capabilities that help businesses organize, interpret, and use this information as device networks, data volumes, and operational requirements continue to grow."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Jackie Dallas",
+     "role": "CEO at Hotset",
+     "title": "They have also been easily accessible and responsive with my questions and concerns along the way.",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "Cubix developed a mobile application for a startup entrepreneur.",
+     "country": "China"
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently asked questions",
+   "text": [],
+   "items": [
+    {
+     "q": "Still weighing a few details?",
+     "a": "Bring your questions, technical requirements, and operational goals to our team. We will help you define the practical next steps for a connected solution built around your business."
+    },
+    {
+     "q": "What is included in IoT software development services?",
+     "a": "IoT software services include solution planning, device connectivity, cloud integration, data processing, dashboards, mobile applications, APIs, analytics, security controls, testing, and ongoing support. The exact scope depends on the devices, business systems, and operational goals involved."
+    },
+    {
+     "q": "How much does custom IoT development cost?",
+     "a": "Custom IoT development costs typically range from $25,000 to $75,000 for a proof of concept or smaller solution. More complex enterprise IoT solutions with multiple devices, cloud infrastructure, dashboards, analytics, integrations, and advanced security can range from $100,000 to $300,000 or more. Final costs depend on device requirements, connectivity methods, deployment scale, integrations, analytics, security, and testing. Cubix provides a detailed estimate after reviewing your technical requirements and business objectives."
+    },
+    {
+     "q": "How long does it take Cubix to develop an IoT solution?",
+     "a": "Cubix typically delivers IoT solutions within the following timeframes: Proof of concept: 6 to 10 weeks Standard IoT solution: 3 to 6 months Enterprise IoT deployment: 6 to 12 months The timeline depends on the number of devices, required integrations, dashboard and analytics features, security requirements, testing, and deployment across one or multiple locations."
+    },
+    {
+     "q": "What technologies does Cubix use in IoT development?",
+     "a": "Cubix’s development team selects IoT technologies based on each project’s connectivity, data, and operational requirements. Our technology stack can include MQTT, HTTP, Wi-Fi, Bluetooth Low Energy, Zigbee, LoRaWAN, AWS IoT Core, Azure IoT Hub, edge computing, cloud databases, APIs, analytics tools, web dashboards, and mobile applications."
+    },
+    {
+     "q": "How do IoT developers ensure security and scalability?",
+     "a": "IoT developers support security through encrypted data transmission, authentication, access controls, secure APIs, network segmentation, and regular testing. Scalability is addressed through cloud infrastructure, modular architecture, reliable data pipelines, and platform designs that can support more devices and larger data volumes over time."
+    },
+    {
+     "q": "Can an IoT solution integrate with mobile apps and dashboards?",
+     "a": "Yes. IoT solutions can integrate with mobile apps and dashboards to provide real-time device status, alerts, analytics, remote controls, operational reporting, and user management. These interfaces help teams access connected data and take action from one central place."
+    },
+    {
+     "q": "What industries benefit most from IoT software services?",
+     "a": "Manufacturing, logistics, healthcare, agriculture, energy, automotive, real estate, retail, hospitality, and food and beverage businesses can benefit from IoT software services. IoT is especially useful for organizations that manage equipment, facilities, inventory, vehicles, or field operations."
+    },
+    {
+     "q": "Why choose Cubix as your IoT software development company?",
+     "a": "Cubix is an IoT software development company with nearly two decades of software engineering experience. Our team helps businesses plan, build, integrate, test, and improve connected solutions that align with operational requirements, existing systems, and long-term business priorities."
+    },
+    {
+     "q": "How does Cubix deliver enterprise IoT solutions?",
+     "a": "Cubix delivers enterprise IoT solutions through a structured process that includes discovery, architecture planning, prototyping, agile development, quality assurance, deployment, and ongoing support. We focus on secure connectivity, reliable data workflows, system integrations, and user-friendly applications that support complex operations."
+    }
+   ]
+  }
+ ]
+}

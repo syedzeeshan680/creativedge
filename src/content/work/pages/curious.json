@@ -1,0 +1,115 @@
+{
+ "slug": "curious",
+ "source": "https://www.cubix.co/work/curious/",
+ "label": "Curious",
+ "metaTitle": "Curious - Anonymity-Focused Social Platform - Cubix",
+ "description": "Cubix introduced Curious, a social platform emphasizing anonymity, enabling users to freely express thoughts and connect globally.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Social Networking & Messaging App for Anonymity",
+   "text": [
+    "Entertainment, Social Networking"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Curious Highlights Curious is a social platform that offers users complete anonymity to express their thoughts freely. It is the embodiment of the statement, 'freedom of speech.'",
+    "The app offers multiple features for phenomenal user experience. From separate user logins to geotagging on posts, in-app chat, navigation, and more are integrated"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Embrace anonymity and freedom of expression",
+   "text": [
+    "Developed by Cubix, Curious connects diverse individuals globally with complete anonymity. The app displays usernames, not real names. Separate profiles allow signing up anonymously via social accounts or email to share media, audio/videos, and text across interests worldwide while exploring attractions or popular interest groups.",
+    "Project duration: 6 Months"
+   ],
+   "tags": [
+    "Swift",
+    "Kotlin",
+    "Node.js",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix faced creating an intuitive social app providing a seamless, secure user experience, enabling anonymous global connections while maintaining user privacy and confidentiality at all times."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis",
+     "text": "Conduct comprehensive user research to understand Curious app requirements and preferences",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization",
+     "text": "Brainstorm and generate innovative ideas for anonymous social media features",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Develop intuitive interfaces prioritizing privacy, ease of use, and seamless navigation",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "Perform thorough testing to ensure a smooth and secure user experience",
+     "num": "04"
+    },
+    {
+     "title": "Deployment",
+     "text": "Launch the Curious app on iOS and Android platforms, adhering to guidelines",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empowering User interaction with innovative design",
+   "text": [
+    "Cubix's approach to designing the Curious app focuses on creating an immersive and interactive experience that empowers users to connect and express themselves freely",
+    "Intuitive Interface: Intuitive design for seamless user experience",
+    "Personalized Recommends: Algorithm generates interest based content",
+    "Privacy & Settings: Users manage content privacy and visibility"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Anonymity for authentic connections",
+   "text": [
+    "Curious fosters genuine connections by allowing you to interact anonymously. Share your passions, engage in meaningful conversations, and build relationships without revealing your identity"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your place to express the ‘true’ You",
+   "text": [
+    "Curious is the ultimate platform for unlocking your true self and expressing your thoughts without inhibition. Developed by the pioneering team at Cubix, Curious has revolutionized the world of digital socializing by providing users with complete anonymity and freedom of expression.",
+    "At Cubix, we are committed to creating exceptional digital products, and Curious is no exception. Designed with a focus on intuitive user experience, Curious offers a seamless interface that encourages users to explore, connect, and share their unique perspectives. Our talented Product Designers have worked tirelessly to ensure that Curious remains a cutting-edge platform for authentic self-expression."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Expanded social circles through interest-based group participation",
+    "Successful implementation of freemium model for user satisfaction",
+    "Personalized and secure social interactions through user profiles"
+   ]
+  }
+ ]
+}

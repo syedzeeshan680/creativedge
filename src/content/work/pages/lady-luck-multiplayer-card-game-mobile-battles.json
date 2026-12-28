@@ -1,0 +1,107 @@
+{
+ "slug": "lady-luck-multiplayer-card-game-mobile-battles",
+ "source": "https://www.cubix.co/work/lady-luck-multiplayer-card-game-mobile-battles/",
+ "label": "Lady Luck",
+ "metaTitle": "Lady Luck Real-Time Multiplayer Card Game",
+ "description": "Explore how Cubix built Lady Luck into a real-time multiplayer card game with fast matches, social competition, and immersive casino-style gameplay.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Real-Time Card Battles Built for Interactive Gameplay",
+   "text": [
+    "Media & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the client",
+   "text": [
+    "The client envisioned Lady Luck as a fast, interactive online card game, bringing players together for quick, exciting, and socially engaging matches."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Competitive multiplayer lady luck experience",
+   "text": [
+    "We designed Lady Luck as a real-time multiplayer card experience supporting 2, 6, and 10-player tables. Each player receives a hidden card, followed by a synchronized reveal where all cards are shown at once. The highest card wins, delivering fast, competitive, and engaging gameplay across every match.",
+    "Project duration: 6 Months"
+   ],
+   "tags": [
+    "Unity",
+    "Node js",
+    "Spine",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Fast-paced Card duels with cinematic reveal design",
+   "text": [
+    "Lady Luck is built on sudden death mechanics with cinematic 2D animations, lighting effects, and synchronized sound design, creating high suspense and visually immersive match reveal moments.",
+    "Seamless match flow with Competitive Gameplay Mechanics",
+    "The game features instant matchmaking, smooth session flow, and structured competitive loops with rankings, enabling fast entry into matches and long-term progression-driven engagement."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Immersive lady luck experience for Mobile players",
+   "text": [
+    "Lady Luck blends fast multiplayer gameplay, casino style tables, custom card decks, social interaction, rewards, and competitive rankings into a polished mobile card game."
+   ],
+   "tags": [
+    "Sudden-death Card Reveal System",
+    "Leaderboards & Matchmaking System",
+    "Player Profiles & Progression",
+    "Social Interaction & Customization"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Exclusive Game enhancements Defining lady luck",
+   "text": [
+    "Lady Luck is designed with a layered experience approach that blends progression, identity, and engagement psychology to keep players invested in long-term gameplay journeys."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Level up Your Game vision With Cubix",
+   "text": [],
+   "items": [
+    {
+     "title": "Custom Mobile Game Development",
+     "text": "Cubix specializes in crafting unique mobile games like Lady Luck, transforming core concepts into engaging, user-friendly experiences tailored to your audience and business objectives."
+    },
+    {
+     "title": "Multiplayer Game Architecture",
+     "text": "Leveraging expertise from Lady Luck, Cubix builds robust real-time multiplayer systems, ensuring smooth gameplay, fair matchmaking, and seamless social interaction on mobile platforms."
+    },
+    {
+     "title": "Immersive UI/UX Game Design",
+     "text": "Drawing from Lady Luck’s polished casino visuals and intuitive interfaces, Cubix delivers immersive UI/UX designs that boost engagement and make gameplay accessible for all player levels."
+    },
+    {
+     "title": "Backend & Game Infrastructure",
+     "text": "Cubix architects scalable backends, as seen in Lady Luck, supporting high player loads, secure in-app transactions, and reliable, uninterrupted multiplayer experiences across devices."
+    },
+    {
+     "title": "Gamification & Player Retention",
+     "text": "Cubix integrates advanced gamification and retention features, like Lady Luck’s streak rewards and leaderboards, to keep players motivated, engaged, and returning for more."
+    },
+    {
+     "title": "Game Engineering & Synchronization",
+     "text": "With Lady Luck, Cubix demonstrated expertise in precise game engineering, ensuring animations, sound, and network events are perfectly synchronized for a cohesive player experience."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Unlock, Customize, and Stand out",
+   "text": [
+    "Lady Luck lets you unlock and customize exclusive card decks, themed tables, and rewards, empowering you to create a one-of-a-kind visual identity and enjoy a more engaging experience in every match.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

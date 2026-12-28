@@ -1,0 +1,92 @@
+{
+ "slug": "lmcc-mobile-app-compliance-monitoring-enforcement",
+ "source": "https://www.cubix.co/work/lmcc-mobile-app-compliance-monitoring-enforcement/",
+ "label": "LMCC",
+ "metaTitle": "LMCC Mobile App for Compliance Monitoring & Enforcement",
+ "description": "Discover how Cubix partnered with LMCC to develop a cutting-edge mobile app and web platform for real-time compliance monitoring, streamlined workflows, and enhanced collaboration.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Smart Compliance Monitoring for Construction With LMCC",
+   "text": [
+    "Finance"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "The Labor Management Compliance Council (LMCC), led by Executive Director Andres Posada, envisioned a solution to ensure compliance with prevailing wage laws, protect workers’ rights, and empower contractors through monitoring and enforcement across Southern California projects via a mobile app and web platform, streamlining compliance workflows."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Smarter Compliance monitoring in construction Projects",
+   "text": [
+    "The LMCC platform is a purpose-built app for monitoring and managing construction compliance. It helps teams document field observations, track non-compliance cases, and manage project data. By centralizing communication and operations, it enhances workflow consistency, team coordination, and decision-making, ensuring alignment with regulations.",
+    "Project duration: 6 months"
+   ],
+   "tags": [
+    "Node.js",
+    "MongoDB",
+    "JavaScript",
+    "Node js",
+    "React Native",
+    "PHP",
+    "Aws"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Challenges We Have faced",
+   "text": [
+    "Handling large volumes of real-time data while ensuring seamless coordination between field teams, contractors, and regulatory agencies made the process incredibly intricate and demanding. Our solution? We developed a dynamic, centralized platform that streamlined workflows, enhanced coordination, and improved data visibility."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "Building LMCC’s Mobile App and Web platform",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Requirement Gathering",
+     "text": "We began by collaborating with LMCC to understand their vision for a mobile solution. Through detailed discussions, we identified key challenges in compliance monitoring and enforcement, as well as the essential functionalities required to streamline field operations effectively.",
+     "num": "01"
+    },
+    {
+     "title": "Research & Ideation",
+     "text": "Our team conducted extensive research on industry trends, compliance tools, and user behavior. This groundwork enabled us to conceptualize a custom mobile application designed for use directly on job sites, complemented by a web-based platform that seamlessly connects field activity with office operations.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Prototyping",
+     "text": "We designed an intuitive mobile interface tailored to LMCC’s field operations. Prototypes were developed to visualize functionality, and iterative feedback was incorporated at every stage to ensure alignment with operational goals and user expectations.",
+     "num": "03"
+    },
+    {
+     "title": "Development & Testing",
+     "text": "Leveraging advanced technologies like React Native and AWS, we built a robust mobile application for both iOS and Android, along with a web-based platform. Rigorous testing ensured reliability, usability, and performance in real-world field conditions. The entire development process was completed within six months.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment & Ongoing Support",
+     "text": "Once the application was ready, we facilitated a seamless rollout with comprehensive training for LMCC teams. Post-launch, we provided continuous support, updates, and enhancements to ensure the system remains scalable and aligned with LMCC’s evolving needs.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Achieving Compliance excellence through the LMCC Mobile App",
+   "text": [
+    "The LMCC mobile app and web platform empower teams with tools to monitor, enforce, and educate on labor compliance, ensuring fairness and adherence to prevailing wage laws.",
+    "Real-Time Compliance Monitoring: Track construction projects and identify non-compliance issues instantly, ensuring swift action and resolution.",
+    "Streamlined Case Management: Simplify workflows for compliance investigators and officers, from site visits to payroll audits and formal complaint submissions.",
+    "Educational Resources: Provide contractors and agencies with access to seminars, guidance, and tools to understand and adhere to prevailing wage laws."
+   ]
+  }
+ ]
+}

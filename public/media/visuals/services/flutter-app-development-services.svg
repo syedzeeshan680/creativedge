@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="v1flxil0b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050a1e"/><stop offset="0.55" stop-color="#0e1f4d"/><stop offset="1" stop-color="#1a3a8a"/></linearGradient>
+    <radialGradient id="v1flxil0g1" cx="0.61" cy="0.34" r="0.5"><stop offset="0" stop-color="rgb(120 160 255 / 0.55)"/><stop offset="1" stop-color="rgb(120 160 255 / 0.55)" stop-opacity="0"/></radialGradient>
+    <radialGradient id="v1flxil0g2" cx="0.7" cy="0.9" r="0.45"><stop offset="0" stop-color="rgb(43 101 245 / 0.5)"/><stop offset="1" stop-color="rgb(43 101 245 / 0.5)" stop-opacity="0"/></radialGradient>
+    <radialGradient id="v1flxil0g3" cx="0.7" cy="0" r="0.4"><stop offset="0" stop-color="rgb(200 220 255 / 0.35)"/><stop offset="1" stop-color="rgb(200 220 255 / 0.35)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="v1flxil0f" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#020309" stop-opacity="0.7"/><stop offset="0.5" stop-color="#020309" stop-opacity="0.15"/><stop offset="1" stop-color="#020309" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#v1flxil0b)"/>
+  <rect width="1600" height="900" fill="url(#v1flxil0g1)" opacity="0.55"/>
+  <rect width="1600" height="900" fill="url(#v1flxil0g2)" opacity="0.6"/>
+  <rect width="1600" height="900" fill="url(#v1flxil0g3)" opacity="0.6"/>
+  <path d="M182 0V900M282 0V900M382 0V900M482 0V900M582 0V900M682 0V900M782 0V900M882 0V900M982 0V900M1082 0V900M1182 0V900M1282 0V900M1382 0V900M1482 0V900M1582 0V900M0 146H1600M0 246H1600M0 346H1600M0 446H1600M0 546H1600M0 646H1600M0 746H1600M0 846H1600" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <g transform="translate(976 306)" fill="none" stroke="#ffffff">
+    <circle r="198" stroke-opacity="0.12" stroke-width="2"/>
+    <circle r="252" stroke-opacity="0.08" stroke-width="2" stroke-dasharray="4 14" transform="rotate(-30)"/>
+    <path d="M-198 0 H-282" stroke="#2b65f5" stroke-width="3"/>
+  </g>
+  <rect x="977" y="749" width="10" height="10" fill="#78a0ff" fill-opacity="0.6"/><rect x="1353" y="615" width="10" height="10" fill="#2b65f5" fill-opacity="0.4"/><rect x="1144" y="383" width="10" height="10" fill="#2b65f5" fill-opacity="0.8"/><rect x="1402" y="706" width="10" height="10" fill="#2b65f5" fill-opacity="0.8"/><rect x="777" y="750" width="10" height="10" fill="#2b65f5" fill-opacity="0.5"/><rect x="733" y="85" width="10" height="10" fill="#78a0ff" fill-opacity="0.8"/><rect x="1173" y="741" width="10" height="10" fill="#2b65f5" fill-opacity="0.4"/>
+  <g transform="translate(976 306) rotate(-3.3333333333333335) scale(0.6)" opacity="0.75">
+    <rect x="-140" y="-260" width="280" height="520" rx="44" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.82" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-40 -230 H40" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-100" y="-180" width="200" height="120" rx="18" fill="#2b65f5" fill-opacity="0.9"/>
+    <rect x="-100" y="-30" width="90" height="90" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="-30" width="90" height="90" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-100 100 H100 M-100 140 H40 M-100 180 H70" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="170" y="-120" width="150" height="90" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M195 -90 H290 M195 -60 H260" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect width="1600" height="900" fill="url(#v1flxil0f)"/>
+</svg>

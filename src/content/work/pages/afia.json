@@ -1,0 +1,104 @@
+{
+ "slug": "afia",
+ "source": "https://www.cubix.co/work/afia/",
+ "label": "Afia",
+ "metaTitle": "Afia - Healthcare Appointment App - Cubix",
+ "description": "Cubix has developed a healthcare appointments mobile application that streamlines workflow and reduces overhead and infrastructure costs.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Healthcare Management App for Appointments",
+   "text": [
+    "Healthcare, Medical"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Afia aims to bridge the gap between patients and physicians through an innovative digital solution. The vision is to streamline appointment scheduling via an intuitive platform, harnessing geolocation capabilities and enabling users to seamlessly search and select nearby clinics or doctors available with ease."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Empowering timely healthcare access",
+   "text": [
+    "Acknowledging barriers that impede quality care access, Afia enables users to effortlessly explore and book medical appointments through a streamlined mobile solution. The app empowers patients to conveniently browse providers according to location, specialty, and availability, which matches their needs.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "JavaScript",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The Challenge was to develop an intuitive mobile app focused on facilitating convenient medical search and scheduling as per location and speciality, while protecting sensitive user info and data."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis",
+     "text": "Conducted user surveys to understand pain-points and preferences in healthcare booking.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization",
+     "text": "Brainstormed features to simplify finding & scheduling medical services via mobile app.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Crafted intuitive interfaces prioritizing usability, navigation and user experience.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "Extensive testing across devices and operating systems for app stability and functionality.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment",
+     "text": "Gradual launch in select regions to refine solution based on real-world usability feedback.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Simplifying Your healthcare Journey with Every tap",
+   "text": [
+    "Afia's interface design focuses on improving user experience through streamlined search and booking capabilities. Key features include:",
+    "Instant Provider Search: Locate Specialized doctors & clinics around.",
+    "One-Tap Communication: Message providers within the app for Bookings.",
+    "Health Records: Maintain medical records and access all on the go."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "On-demand healthcare at Your fingertips",
+   "text": [
+    "By streamlining the search and appointment scheduling, Afia ensures users can effortlessly access medical advice or treatment during times of requirement rather face delayed optimal care."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your ultimate healthcare companion",
+   "text": [
+    "Afia aims to become the go-to solution for the continual convenience of medical care, connecting patients to providers for reliable guidance seamlessly. Developed with a focus on real user requirements, Afia strives to simplify the process from search to scheduling appointments according to user needs and demands.",
+    "At Cubix, we recognized obstacles patients often face in their busy modern lives and envisioned Afia's design rooted in unhindered usability. Through meticulous planning and development, we crafted a secure platform focused on putting essential wellness resources firmly within easy reach from any location. Partnering closely with relevant associations, Cubix's constant support fuels Afia's capability to progressively foster improved healthcare standards."
+   ]
+  }
+ ]
+}

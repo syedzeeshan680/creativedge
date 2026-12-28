@@ -1,0 +1,245 @@
+{
+ "slug": "sharepoint-solutions",
+ "source": "https://www.cubix.co/sharepoint-solutions/",
+ "label": "sharepoint-solutions",
+ "metaTitle": "Custom SharePoint Development Services | Cubix",
+ "description": "Cubix's SharePoint development services encompass app solutions, integrations, implementation, and platform migration that facilitate business owners.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "SharePoint Development Services",
+   "text": [
+    "At Cubix, we provide expert SharePoint development services to help your business collaborate, share data, and manage content efficiently."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix for sharepoint Development?",
+   "text": [],
+   "items": [
+    {
+     "title": "Expert Sharepoint Developers",
+     "text": "Our team is highly skilled in all aspects of SharePoint, including development, customization, and integration."
+    },
+    {
+     "title": "Tailored Solutions",
+     "text": "We design solutions that fit your unique business requirements, ensuring optimal performance and functionality."
+    },
+    {
+     "title": "Seamless Integration",
+     "text": "We make sure your SharePoint solution integrates smoothly with your existing systems and tools."
+    },
+    {
+     "title": "Focus on Security",
+     "text": "We prioritize data security and ensure that your SharePoint environment is secure, compliant, and up to date with the latest best practices."
+    },
+    {
+     "title": "Enterprise-ready Solutions",
+     "text": "Whether you're a small business or an enterprise, we build solutions that grow with your needs."
+    },
+    {
+     "title": "Proven Track Record",
+     "text": "With 15 years of experience delivering 200+ successful SharePoint projects, we’ve built a reputation for delivering reliable, high-performance solutions on time and within budget."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Sharepoint Development Services We Offer",
+   "text": [
+    "At Cubix, we offer a full range of SharePoint development services, designed to enhance productivity and collaboration within your organization."
+   ],
+   "items": [
+    {
+     "title": "Sharepoint Customization & Configuration",
+     "text": "Tailored SharePoint configurations to meet your business requirements."
+    },
+    {
+     "title": "Sharepoint Integration Services",
+     "text": "Seamlessly integrate SharePoint with other enterprise systems like CRM, ERP, and more."
+    },
+    {
+     "title": "Sharepoint Migration Services",
+     "text": "Smooth migration from older versions of SharePoint to the latest version, with minimal disruption."
+    },
+    {
+     "title": "Sharepoint Workflow Automation",
+     "text": "Automate processes, approvals, and business workflows to save time and increase efficiency."
+    },
+    {
+     "title": "Sharepoint Cloud Solutions",
+     "text": "Leverage the power of SharePoint in the cloud for improved accessibility and scalability."
+    },
+    {
+     "title": "Sharepoint Support & Maintenance",
+     "text": "Ongoing support to ensure your SharePoint environment continues to run smoothly and securely."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our sharepoint Development Process",
+   "text": [
+    "We take a structured approach to SharePoint development to ensure that your solution is delivered on time and within budget."
+   ],
+   "items": [
+    {
+     "title": "Discovery & Planning",
+     "text": "We begin by understanding your business needs, current processes, and goals to define the scope of your SharePoint project.",
+     "num": "01"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Our team designs and develops your custom SharePoint solution with a focus on user experience and performance.",
+     "num": "02"
+    },
+    {
+     "title": "Integration & Testing",
+     "text": "We integrate your SharePoint solution with existing systems and rigorously test it to ensure seamless functionality.",
+     "num": "03"
+    },
+    {
+     "title": "Deployment & Training",
+     "text": "We deploy the solution and provide training to your team to ensure they can use the system efficiently.",
+     "num": "04"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "After deployment, we provide continuous support and maintenance to ensure your SharePoint environment remains up-to-date and secure.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

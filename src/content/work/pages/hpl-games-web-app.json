@@ -1,0 +1,72 @@
+{
+ "slug": "hpl-games-web-app",
+ "source": "https://www.cubix.co/work/hpl-games-web-app/",
+ "label": "HPL Games",
+ "metaTitle": "HPL Games - Blockchain-Based Token Purchasing Web App",
+ "description": "HPL Games lets players enjoy play-to-earn (P2E) games and trade HPL tokens, offering an entertaining blockchain-based experience for token purchases.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Pre-Sales Token Purchasing Web App",
+   "text": [
+    "Blockchain and Web3 Gaming"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the client",
+   "text": [
+    "HPL Games is reinventing regular mobile gaming experiences with blockchain technology. They are building play-to-earn gaming experiences while integrating their digital currency, the HPL Token. With their first game set to launch by the end of 2025, they aim to build a whole collection of games that will all use the HPL Token."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Building the perfect custom web app",
+   "text": [
+    "HPL Games reached out to Cubix to build a custom web app enabling users to buy pre-sales tokens seamlessly. Moreover, they wanted pre-sales contracts integrated within the web app, which should work flawlessly across all devices and platforms.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Next.js",
+    "Node js"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "The challenge",
+   "text": [
+    "Our teams had to build a blockchain web app to smoothly handle millions of token purchases while ensuring secure transactions. This app would have also powered HPL’s efforts to build more games."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "text",
+   "heading": "A Web3 gaming platform where everyone wins!",
+   "text": [
+    "HPL Games aims to create a blockchain gaming platform that engages users with play-to-earn games. Our web app enabled players to buy tokens quickly and safely before the games launch.",
+    "The web app enables easy handling of millions of token purchases.",
+    "The interface is easy to navigate, even for less tech-savvy users.",
+    "Advanced security features protect every transaction and trade."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Solution",
+   "text": [
+    "Cubix delivered a powerful yet easy-to-use web app that makes buying HPL tokens easy for everyone. We ensured the app works securely and provides the same rapid performance on all devices."
+   ],
+   "label": "Solution"
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Successfully launched a user-friendly pre-sales token-buying web app.",
+    "Ensured the web app effortlessly handled millions of token purchases."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+.section {
+  position: relative;
+  padding-block: var(--section-pad-y);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+}
+
+.compact {
+  padding-block: var(--section-pad-y-sm);
+}
+
+.flush {
+  padding-block: 0;
+}

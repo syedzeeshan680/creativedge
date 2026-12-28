@@ -1,0 +1,89 @@
+{
+ "slug": "dynamic-web-app-for-long-term-financial-forecasting",
+ "source": "https://www.cubix.co/work/dynamic-web-app-for-long-term-financial-forecasting/",
+ "label": "Financial Forecasting Web App",
+ "metaTitle": "Dynamic Web App for Long-Term Financial Forecasting | Cubix",
+ "description": "Discover a web app for accurate long-term financial forecasting. Streamline planning, eliminating Excel errors, and empowering informed decisions with Cubix’s SaaS solution.\n",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Dynamic Web App for Long-Term Financial Forecasting",
+   "text": [
+    "Industry: Finance"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Our client envisioned a web app to simplify complex financial forecasting, reduce errors from manual Excel calculations, and provide actionable insights. Designed for HOA managers, contractors, and financial planners, it enables informed decisions, streamlined planning, and reliable forecasts in a user-friendly platform."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Smarter and effortless long-term financial forecasting",
+   "text": [
+    "Telemetryx provides a web platform for accurate financial projections up to 30 years. It eliminates manual errors, streamlines complex calculations, and centralizes planning. Intuitive dashboards and detailed reports help stakeholders make confident, informed decisions.",
+    "Project duration: 4 months"
+   ],
+   "tags": [
+    "Node.js",
+    "MongoDB",
+    "Express js",
+    "Nest js"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "The Challenges We faced",
+   "text": [
+    "Working with complex Excel-based financial models was time-consuming and prone to errors. Missing formulas, inconsistencies, and manual mistakes made accurate forecasting difficult. Our solution? We carefully analyzed every spreadsheet, resolved all errors, and transformed the calculations into a simple, intuitive, and user-friendly web app that anyone can use confidently."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "Our Journey from excel to Web",
+   "text": [],
+   "items": [
+    {
+     "title": "Requirement Analysis & Planning",
+     "text": "We began by diving deep into the client’s existing Excel financial model. Our team analyzed the calculations, identified pain points, and planned how to translate them into a web-based solution. Understanding the workflow was key to designing an efficient system.",
+     "num": "01"
+    },
+    {
+     "title": "Competitor & Industry Research",
+     "text": "We studied other financial forecasting tools and web apps to understand best practices and gaps in the market. This helped us define features that not only eliminate errors but also provide clarity, usability, and collaboration for multiple stakeholders.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Architecture",
+     "text": "Our designers and developers created an intuitive web interface and structured the back-end architecture. The focus was on user-friendly dashboards, seamless navigation, and scalable data handling. Prototypes were iteratively refined based on client feedback.",
+     "num": "03"
+    },
+    {
+     "title": "Development & Testing",
+     "text": "We implemented the system using Node.js, Express.js, MongoDB, and Less.js, translating complex Excel formulas into accurate, automated calculations. Rigorous testing ensured the app was error-free, reliable, and easy to use, with real stakeholders validating the forecasts.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment, Launch & Support",
+     "text": "Once development was complete, we deployed the web app and ensured smooth access for homeowners, HOA managers, and contractors. Continuous support was provided for updates, refinements, and scaling, making sure the system remained dependable and user-friendly.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Level up Your forecasting with a financial Web App",
+   "text": [
+    "The web app’s user-focused design transforms complex financial forecasting into a simple, accessible, and collaborative experience for all stakeholders.",
+    "Intuitive Dashboards: Clear, easy-to-navigate interface with visualized forecasts.",
+    "Error-Free Calculations: Automates Excel logic to eliminate mistakes and inconsistencies.",
+    "Detailed Reporting: Provides in-depth insights for HOA (Homeowners Association) management, contractors, and financial experts."
+   ]
+  }
+ ]
+}

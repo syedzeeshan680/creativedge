@@ -1,0 +1,111 @@
+{
+ "slug": "today-today",
+ "source": "https://www.cubix.co/work/today-today/",
+ "label": "Today Today",
+ "metaTitle": "Today Today - Healthy Food E-Commerce Platform - Cubix",
+ "description": "Cubix helped Today Today realize their dream app by creating an intuitive e-commerce platform for easy access to healthy, organic food items. ",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Organic Food Delivery App Focused on Freshness",
+   "text": [
+    "E-Commerce, Food & Beverages"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Today Today partners with Cubix to revolutionize the way healthy and organic food is purchased and delivered. This collaboration has led to the creation of an e-commerce marketplace dedicated to providing fresh, nutritious food items, including meats, vegetables, fruits, and spices, directly to consumers' doors."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Innovative e-commerce solution for healthy eating",
+   "text": [
+    "The Today Today platform is ingeniously designed to offer an assortment of healthy food options accessible through a user-friendly interface. This app simplifies the shopping process, from selection to checkout, ensuring a seamless experience for users seeking nutritious eating options.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Swift",
+    "Kotlin",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Our mission was to craft an intuitive e-commerce solution that not only simplifies the purchasing of healthy food online but also enriches the customer's cooking and eating experiences."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Business Analysis:",
+     "text": "Understanding the dynamics of the e-commerce food sector.",
+     "num": "01"
+    },
+    {
+     "title": "Market Research:",
+     "text": "Identifying user preferences for healthy and organic food shopping.",
+     "num": "02"
+    },
+    {
+     "title": "Feature Identification:",
+     "text": "Determining key app functionalities for an optimal shopping experience.",
+     "num": "03"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Crafting a visually appealing and intuitive platform.",
+     "num": "04"
+    },
+    {
+     "title": "Implementation & Testing:",
+     "text": "Ensuring the app's robustness and user satisfaction before launch.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Revolutionizing healthy food shopping",
+   "text": [
+    "Cubix focused on marrying aesthetic appeal with practicality, providing users a platform not just to shop but to become part of a healthy eating community.",
+    "Customizable Shopping: Offers personalized food item selection.",
+    "Real-Time Order Tracking: Enhances buyer confidence and satisfaction."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "An easily accessible Source of nutrition",
+   "text": [
+    "Today Today makes cooking healthy meals simple with fresh ingredients delivered directly to your door. Browse options and order right from the app anytime, anywhere."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Access to Wellness made effortless",
+   "text": [
+    "The Cubix team worked closely with Today Today to understand user needs for convenient, healthy eating. They designed an intuitive mobile marketplace where choosing nutritious foods is a breeze. Customers can now discover new recipes and order ingredients for home-cooked meals with just a few taps, eliminating obstacles to well-balanced diets. Real-time order tracking also brings peace of mind, while the growing selection of organic products inspires continuous culinary exploration.",
+    "Through their expertise and creative solutions, Today Today has succeeded in providing an invaluable resource for optimized health. With Cubix's guidance and development acumen, individuals worldwide can now satisfyingly support their fitness and dietary goals through a streamlined, energizing experience."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Significant increase in user engagement with fresh food orders."
+   ]
+  }
+ ]
+}

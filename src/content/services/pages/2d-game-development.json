@@ -1,0 +1,366 @@
+{
+ "slug": "2d-game-development",
+ "source": "https://games.cubix.co/2d-game-development/",
+ "label": "2D Game Development",
+ "metaTitle": "2D Game Development Company | Custom 2D Games by Cubix",
+ "description": "Bring your game idea to life with Cubix's 2D game development services. We build engaging 2D games for mobile, PC, console, and web from concept to launch.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "2D Game Development Company",
+   "text": [
+    "Cubix is a 2D game development company that turns sharp ideas into polished, high-performing games, built to hook players from the first frame and keep them coming back."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Our Track Record in 2D Game Development",
+   "text": [],
+   "stats": [
+    {
+     "value": "200",
+     "label": "Designed Projects"
+    },
+    {
+     "value": "30",
+     "label": "Effective Redesign"
+    },
+    {
+     "value": "26",
+     "label": "Awards Won"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "We Build Worlds People Don't Want to Leave",
+   "text": [
+    "When done right, a 2D game development company can pull a player in deeper than any hyper-realistic 3D world ever could. A character with just 12 frames of animation can feel more alive than a thousand polygon models. A hand-crafted background can carry more mood than an entire cinematic engine."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our 2D Game Development Services",
+   "text": [
+    "We specialize in crafting high-quality games with our 2D game development services. We have a team of experienced developers who are experts. We use the latest technologies and tools to create high-quality 2D games."
+   ],
+   "items": [
+    {
+     "title": "2D Art",
+     "text": "Our artists craft every visual asset, characters, environments, props to hook your audience."
+    },
+    {
+     "title": "2D Animation",
+     "text": "We obsess over the details most studios rush past: the idle that makes a character feel alive."
+    },
+    {
+     "title": "Game UI/UX Design",
+     "text": "Players shouldn't notice the menus or the HUD, they should just feel completely in control."
+    },
+    {
+     "title": "Game QA Testing",
+     "text": "One crashy level or a broken save and a player is gone, leaving a one-star review on the way out."
+    },
+    {
+     "title": "Full-Cycle Development",
+     "text": "From concept and design to development, testing, and launch, one team, zero handoffs."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Platforms We Develop 2D Games for",
+   "text": [],
+   "items": [
+    {
+     "title": "Mobile",
+     "text": "We build 2D games that perform consistently across the full range of Mobile devices."
+    },
+    {
+     "title": "PC",
+     "text": "We build 2D PC games that deliver exactly that, with keyboard and controller support."
+    },
+    {
+     "title": "Console",
+     "text": "Getting a 2D game onto a console means meeting the highest bar in the industry."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Success Stories That Speak for Themselves",
+   "text": [
+    "We don't just promise results, we have receipts. Here's what happens when great 2D game development services meet the right team.",
+    "Your Game Deserves to Be the Next Success Story"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Fundamental Benefits in 2D Game Development",
+   "text": [
+    "We approach every 2D game with the same obsession, technical sharpness, creative vision, and an unwavering commitment to what players actually want."
+   ],
+   "items": [
+    {
+     "title": "Proven Player Retention",
+     "text": "We build 2D games that don't just get downloaded, they get played, replayed, and recommended."
+    },
+    {
+     "title": "Full-Cycle Development",
+     "text": "No two games are the same, and neither is our approach. We align with your vision, budget, and timeline from day one."
+    },
+    {
+     "title": "State-of-the-Art Technologies",
+     "text": "Cubix brings cutting-edge tech to every project, without the learning curve on your end."
+    },
+    {
+     "title": "Flexible Team Selection",
+     "text": "Need a full studio or just specialized firepower? We assemble the right team for your game."
+    },
+    {
+     "title": "Built for Performance",
+     "text": "We optimize every build for smooth performance, fast load times, and responsive controls."
+    },
+    {
+     "title": "Long Term Partnership",
+     "text": "Launching your game is only the beginning. We stay with you after launch for ease."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Technologies We Work with",
+   "text": [
+    "We use the tools that are best suited for your game, not the ones that are easiest for us. Our team has hands-on experience across the leading game engines."
+   ],
+   "tags": [
+    "C-Sharp",
+    "Unity",
+    "Unreal",
+    "Spine",
+    "Blender",
+    "Zbrush",
+    "Nakama",
+    "AWS",
+    "3D Max",
+    "Adobe Photoshop",
+    "Figma",
+    "Maya",
+    "After Effect",
+    "Cinema4d",
+    "Cryengine",
+    "Godot",
+    "Houdini",
+    "Illustrator",
+    "Jenkins",
+    "Marmoset",
+    "Photon",
+    "Substance Painter",
+    "Toonboom"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How We Bring Your 2D Game to Life",
+   "text": [
+    "Cubix follows a battle-tested development process that keeps your project on track, on budget, and on target, from the very first call to launch day and beyond."
+   ],
+   "items": [
+    {
+     "title": "Discovery & Concept",
+     "text": "We start by getting deep into your idea. Target audience, genre, platform, core mechanics, art style, we map it all out before a single pixel is drawn. This is where great games are won or lost, and we don't rush it.",
+     "num": "1"
+    },
+    {
+     "title": "Game Design & Prototyping",
+     "text": "Your concept becomes a playable skeleton. We build a working prototype that lets you see, feel, and test the core gameplay loop early, so we validate the fun before we invest in the full build.",
+     "num": "2"
+    },
+    {
+     "title": "Art, Animation & Development",
+     "text": "This is where the world comes alive. Our artists, animators, and developers work in sync to build every asset, mechanic, and system, iterating continuously and keeping you in the loop at every milestone.",
+     "num": "3"
+    },
+    {
+     "title": "QA Testing & Optimization",
+     "text": "We break it before your players can. Every mechanic, screen, and edge case gets stress-tested across devices and platforms until the game is tight, stable, and ready to impress from the very first session.",
+     "num": "4"
+    },
+    {
+     "title": "Launch & Post-Launch Support",
+     "text": "Shipping is just the beginning. We handle platform submission, monitor performance post-launch, and stay by your side for updates, fixes, and new content because a great game only gets better with time.",
+     "num": "5"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Your 2D Game Development Dream Team",
+   "text": [
+    "Every Cubix project is powered by a hand-picked squad of specialists, each one obsessed with their craft and aligned on one goal: shipping a game players love."
+   ],
+   "items": [
+    {
+     "title": "Project Manager",
+     "text": "Your game's command center. Our Project Managers keep every moving part in sync, timelines, milestones, budgets, and communication, so nothing slips through the cracks. You always know where your game stands, and it always moves forward."
+    },
+    {
+     "title": "Game Producer",
+     "text": "The person who turns chaos into a shipping schedule. Our Game Producers oversee the full production pipeline, align teams across disciplines, and make the tough calls that keep your project on track without sacrificing quality."
+    },
+    {
+     "title": "Game Designer",
+     "text": "Great games don't happen by accident, they're designed. Our Game Designers craft the mechanics, systems, and player loops that make your game feel rewarding, intuitive, and genuinely fun to play from minute one."
+    },
+    {
+     "title": "Art Lead",
+     "text": "Every visual decision runs through them. Our Art Leads define the visual language of your game, maintain style consistency across every asset, and make sure what players see is exactly what your vision demanded."
+    },
+    {
+     "title": "2D Artists",
+     "text": "These are the hands behind every character, environment, and prop your players will fall in love with. Our 2D Artists combine technical precision with genuine artistic instinct to craft visuals that stop players in their tracks."
+    },
+    {
+     "title": "Backend Developers",
+     "text": "The invisible force that makes everything work. Our Backend Developers build the robust systems and server architecture that keep your game fast, stable, and scalable even if you have a hundred players or a million."
+    },
+    {
+     "title": "Game Developers",
+     "text": "They turn design docs into playable reality. Our Game Developers write clean, optimized code that brings every mechanic, interaction, and system to life, smooth, responsive, and built to perform across every platform."
+    },
+    {
+     "title": "DevOps Engineers",
+     "text": "Launch day has no room for surprises. Our DevOps Engineers manage the infrastructure, deployment pipelines, and performance monitoring that keep your game live, stable, and ready to scale the moment it takes off."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Game Studios & Startups Choose Cubix",
+   "text": [],
+   "items": [
+    {
+     "title": "We've Been in the Game - For Real",
+     "text": "Cubix has shipped titles across mobile, PC, and console, not as experiments, but as market-ready games with real players, real reviews, and real retention numbers. We bring that track record to every new project we take on."
+    },
+    {
+     "title": "We Build for Players, Not Just Clients",
+     "text": "Anyone can build what's on a spec sheet. We build what players actually want because we understand game psychology, player behavior, and what keeps someone coming back for session after session."
+    },
+    {
+     "title": "Full-Cycle, Zero Handoffs",
+     "text": "From concept to post-launch support, one team owns your entire project. No outsourcing your art to one agency, your dev to another, and your QA to a third. Everything under one roof means tighter quality and faster decisions."
+    },
+    {
+     "title": "Cross-Platform From Day One",
+     "text": "We don't build for one platform and port later, we architect your game to perform natively across mobile, PC, and console from the ground up. Your players get the same great experience wherever they play."
+    },
+    {
+     "title": "Transparent All the Way Through",
+     "text": "No black boxes. No radio silence. You get regular updates, milestone reviews, and direct access to your team, so you're never left wondering what's happening with your game or your budget."
+    },
+    {
+     "title": "A Global Studio With Proven Reach",
+     "text": "We've built games for clients across North America, Europe, the Middle East, and beyond, navigating different markets, player expectations, and platform requirements with equal confidence every time."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "What We Need to Estimate Your 2D Game Project",
+   "text": [
+    "You don't need a finished brief or a 40-page GDD. A rough idea is more than enough to get started with the best 2D game development company.",
+    "Share what you can, we'll handle the rest and deliver a tailored estimate within 48 hours."
+   ],
+   "tags": [
+    "Get Your Free Estimate",
+    "Game genre and core gameplay loop",
+    "Art style references or visual examples",
+    "Number of characters and core game screens",
+    "Animation requirements - basic or advanced",
+    "Multiplayer or backend functionality needs",
+    "Approximate content scope - UI, VFX, audio",
+    "Target launch timeline or key milestones"
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Our Clients Say About Us",
+   "text": [],
+   "items": [
+    {
+     "quote": "Our clients consistently commend our talent for turning ideas into high-impact mobile apps. We've earned a reputation for technical excellence, reliability, and a steadfast commitment to quality at every stage of development.",
+     "name": "“",
+     "role": ""
+    },
+    {
+     "quote": "Cubix took the time to truly understand our needs and built custom solutions around our workflows. For over 5 years, they have listened, understood, and delivered every time.",
+     "name": "Andres Posada | LMCC, Executive Director",
+     "role": "“"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear From More of Our Valued Clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Kostas Kroustaloudis",
+     "role": "CO-Founder and COO at WAGMI Games",
+     "title": "One of the rare, truly honest development partners that consistently deliver on time.",
+     "quote": "Cubix has been one of the rare, truly HONEST development partners that consistently deliver ON TIME, at great value, and with a positive, solution-oriented approach every single day.",
+     "project": "Multiplayer P2E Tower Defense Strategy Game",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC",
+     "title": "DEW is a blockchain-powered global domino platform for playing, hosting tournaments, and earning real rewards, built with Cubix.",
+     "quote": "The Domino NFT Game, also known as \"Domino Earning World (DEW)\", is a decentralized blockchain-based gaming platform that will bring together millions of domino enthusiasts in a community where you can buy, make your own, host games and tournaments at domino centers, with rewards such as real cash prizes, and morCubix, With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "project": "Blockchain-Based Dominoes Mobile Gaming App",
+     "country": "Florida"
+    },
+    {
+     "name": "Carole Bardasano",
+     "role": "Head of Marketing at Swatch Group",
+     "title": "A passionate, professional, and organized team that brought our basketball game app to life on iOS and Android.",
+     "quote": "Cubix was very passionate, professional and organized. SocialCubix designed and developed a basketball game app for Swatch Group on iOS and Android.",
+     "project": "Basketball Skills and Performance App for Tissot",
+     "country": "Germany"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "How much does it cost to develop a 2D game?",
+     "a": "It depends on scope, and that's not a cop-out answer. A simple casual 2D game typically starts around $20,000–$50,000. A mid-scale title with deeper mechanics, original art, and multi-platform support can range from $50,000 to $300,000+. The biggest cost drivers are art complexity, number of levels, animation depth, and whether you need multiplayer or backend systems. Share your idea with us and we'll give you a tailored estimate within 48 hours, no commitment needed."
+    },
+    {
+     "q": "How long does 2D game development take?",
+     "a": "A straightforward casual game can be ready in 3–6 months. A more complex title with rich content, multiple platforms, and polished animations typically takes 6–12 months. Timeline is directly tied to scope, the clearer your brief, the faster we move. At Cubix, we set realistic milestones from day one and hit them."
+    },
+    {
+     "q": "What engines do you use for 2D game development?",
+     "a": "We primarily work with Unity and custom frameworks, depending on what suits your game best. Unity is our go-to for most 2D projects, it's powerful, flexible, and supports every major platform. For web-based games, we also work with Phaser and other HTML5 frameworks. We choose tools based on your game's needs, not our comfort zone."
+    },
+    {
+     "q": "Can you build a 2D game if I only have a rough idea?",
+     "a": "Absolutely, and honestly, that's our favorite starting point. You don't need a Game Design Document or a finished concept. Bring us your rough idea, a genre reference, or even just a feeling you want players to have. We'll help shape it into something buildable, then build it."
+    },
+    {
+     "q": "Do you offer post-launch support after the game ships?",
+     "a": "Yes, and we mean real support, not just a 30-day bug window. We offer ongoing post-launch services including performance monitoring, bug fixes, content updates, platform patches, and LiveOps support. A great game doesn't stop evolving at launch, and neither do we."
+    },
+    {
+     "q": "Can Cubix handle both the art and development, or just one?",
+     "a": "Both, fully. Cubix is a full-cycle 2D game studio, which means we handle everything in-house: concept art, character design, animation, UI/UX, development, QA, and launch. You work with one team, one point of contact, and one unified vision from start to finish. No fragmented outsourcing, no communication gaps."
+    }
+   ]
+  }
+ ]
+}

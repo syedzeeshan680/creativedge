@@ -1,0 +1,244 @@
+{
+ "slug": "automotive",
+ "source": "https://www.cubix.co/industries/automotive-software-development/",
+ "label": "Automotive",
+ "metaTitle": "Automotive Software Development Services & Solutions | Cubix",
+ "description": "Cubix offers automotive software development services and solutions: connected car and telematics, fleet management and dealership software.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Automotive Software Development Services",
+   "text": [
+    "Cubix provides automotive software development services for connected cars, fleet operations, dealerships, and mobility businesses."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Proven Automotive Development Experts",
+   "text": [],
+   "stats": [
+    {
+     "value": "350+",
+     "label": "Team Members"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "94%",
+     "label": "Conversion Rate"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Automotive Technology and Engineering",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive Software Architecture",
+     "text": "Our automotive software developers map business workflows, user requirements, data sources, and system connections.",
+     "num": "01"
+    },
+    {
+     "title": "AI-Assisted Automotive Discovery",
+     "text": "We use AI tools to support research, analyze requirements, and explore product concepts while keeping operations in focus.",
+     "num": "02"
+    },
+    {
+     "title": "Automotive Software Prototyping",
+     "text": "At Cubix, we create interactive prototypes to validate dashboards, driver workflows, and customer experiences.",
+     "num": "03"
+    },
+    {
+     "title": "Dedicated Automotive Developers",
+     "text": "Business analysts and developers work as one accountable team from discovery through development, testing, and delivery.",
+     "num": "04"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Automotive Software Development Services",
+   "text": [
+    "Automotive software development services for connected vehicles, fleet operations, and mobility platforms."
+   ],
+   "items": [
+    {
+     "title": "Connected Car Software Development",
+     "text": "Connected car applications that bring vehicle information and digital services into one experience. Connected car applications Vehicle data and status monitoring Driver-facing digital features"
+    },
+    {
+     "title": "Fleet Management Software",
+     "text": "Fleet management software that helps businesses monitor vehicles and manage daily operations. Driver and fleet dashboards"
+    },
+    {
+     "title": "Automotive Telematics Software",
+     "text": "Telematics applications that collect and present vehicle data to support monitoring and operational decisions. Vehicle diagnostics and alerts"
+    },
+    {
+     "title": "Dealership Software Development",
+     "text": "Dealership software that helps automotive businesses manage vehicle inventory and service operations. Vehicle inventory management Customer and lead management Sales and service workflows"
+    },
+    {
+     "title": "Mobility Platform Development",
+     "text": "Digital mobility platforms that connect users and service operators through coordinated applications. Booking and scheduling workflows User and service management"
+    },
+    {
+     "title": "Automotive API Integration",
+     "text": "Connected software systems that exchange vehicle and operational data across automotive applications. Vehicle data API integration CRM and business system connections Third-party service integration"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Cubix for Automotive Software Development?",
+   "text": [
+    "18+ years of engineering experience across complex digital products.",
+    "We develop software around vehicle data, fleet workflows and connected customer experiences."
+   ],
+   "items": [
+    {
+     "title": "Business Driven",
+     "text": "We understand operational requirements before defining the technology behind the software."
+    },
+    {
+     "title": "Proven Delivery",
+     "text": "1,300+ digital products delivered across complex industries and use cases."
+    },
+    {
+     "title": "Data Protection",
+     "text": "We design safeguards for vehicle information, customer records and connected applications."
+    },
+    {
+     "title": "Transparent Delivery",
+     "text": "Clear milestones and regular project updates throughout development."
+    },
+    {
+     "title": "Scalable Architecture",
+     "text": "Modular software systems designed to support vehicle connections and business workflows."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Automotive Software for Business Needs",
+   "text": [
+    "Our automotive software development solutions cover connected vehicle experiences, fleet operations, dealership workflows, and digital mobility services."
+   ],
+   "items": [
+    {
+     "title": "Connected Car Applications",
+     "text": "Digital applications that help drivers access vehicle information, monitor status, and interact with connected services. Vehicle status and health monitoring Remote vehicle information"
+    },
+    {
+     "title": "Fleet Management Systems",
+     "text": "Platforms that help transportation businesses coordinate vehicles, drivers, and daily fleet activities. Fleet management dashboards Driver activity monitoring"
+    },
+    {
+     "title": "Dealership Applications",
+     "text": "Software that helps dealerships organize vehicle inventory, manage customer relationships, and coordinate sales activities. Dealer management system (DMS) Vehicle inventory management Customer relationship management Service appointment management"
+    },
+    {
+     "title": "Mobility Platforms",
+     "text": "Digital platforms that connect passengers, drivers, transportation providers, and mobility service operators. Vehicle booking and reservations Driver and passenger management Trip tracking and notifications Mobility service dashboards"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Case Studies",
+   "text": [
+    "Cubix developed an automotive digital product designed to support connected experiences and address the needs of its intended users."
+   ],
+   "items": [
+    {
+     "title": "Project Overview",
+     "text": "An automotive project focused on creating digital experiences for the automotive industry."
+    },
+    {
+     "title": "Solution",
+     "text": "Developed a digital product around the project's requirements and intended user experience."
+    },
+    {
+     "title": "Spotit",
+     "text": "Cubix developed Spotit as a digital product, focusing on its intended functionality and the needs of its users."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Have an Automotive Software Project in Mind?",
+   "text": [
+    "From connected car applications to fleet management and dealership platforms, let's shape your next automotive software product."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Clients Say When the Project's Actually Over",
+   "text": [],
+   "items": [
+    {
+     "name": "Lauren Welsh",
+     "role": "Pediatric Anesthesiologist, PreOpApp",
+     "title": "",
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "What is automotive software development?",
+     "a": "Automotive software development involves building digital applications and systems for vehicles, dealerships, fleet operators, and mobility businesses. It can include connected car applications, telematics, vehicle tracking, diagnostics, dealership software, and fleet management platforms."
+    },
+    {
+     "q": "What does an automotive software development company do?",
+     "a": "An automotive software development company designs and builds software for automotive business operations and digital services. This can include vehicle monitoring applications, telematics dashboards, dealer management systems (DMS), fleet management software, and connected mobility platforms."
+    },
+    {
+     "q": "Can you build custom automotive software?",
+     "a": "Yes. Cubix develops custom automotive software based on business requirements, user workflows, and system needs. Projects can include connected car applications, vehicle tracking, dealership platforms, fleet management systems, and API integrations."
+    },
+    {
+     "q": "Do you build connected car, fleet and dealership software?",
+     "a": "Yes. We develop connected car applications, fleet management software, and dealership systems. These platforms can include vehicle data monitoring, live tracking, inventory management, customer records, and operational dashboards."
+    },
+    {
+     "q": "How long does automotive software development take?",
+     "a": "Automotive software development timelines depend on the project's scope, features, integrations, data requirements, and testing needs. A focused vehicle tracking application will have different requirements from a connected car platform or enterprise fleet management system. We define the timeline after reviewing the project."
+    },
+    {
+     "q": "How much does automotive software development cost?",
+     "a": "Automotive software development costs depend on the type of product, functionality, integrations, infrastructure, and development requirements. A basic tracking application and a complex connected car platform require different levels of engineering. Cubix estimates the cost after understanding the project's scope and technical requirements."
+    }
+   ]
+  }
+ ]
+}

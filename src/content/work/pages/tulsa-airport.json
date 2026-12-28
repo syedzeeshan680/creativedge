@@ -1,0 +1,110 @@
+{
+ "slug": "tulsa-airport",
+ "source": "https://www.cubix.co/work/tulsa-airport/",
+ "label": "Tulsa Airport",
+ "metaTitle": "Tulsa Airport - Digital Travel Enhancement - Cubix",
+ "description": "Cubix partnered with Tulsa Airport to create this digital platform for streamlined travel processes, real-time updates, and enhanced passenger experience.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Official Website and App for Tulsa Airport",
+   "text": [
+    "Industry: Aviation and Travel"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Tulsa Airport, a prominent name in aviation, sought Cubix’s expertise to enhance its digital presence. The collaboration aimed to develop an app/website to improve the travel experience, offering features like flight tracking, airport services information, and seamless navigation for travelers"
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Innovative airport App integration",
+   "text": [
+    "The project involved crafting a digital solution that offered real-time flight information, navigational assistance, and detailed airport services, all integrated into a user-friendly app/website. This initiative aimed to streamline the travel experience for Tulsa Airport's passengers",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Node.js",
+    "React"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Our challenge",
+     "text": "The challenge was to develop a digital platform for Tulsa Airport to streamline travel processes & enhance passenger experiences, integrating various functionalities into an intuitive user interface."
+    },
+    {
+     "title": "Enhanced User Engagement",
+     "text": "The Tulsa Airport digital platform includes tailored notifications, interactive maps, and straightforward access to airport amenities. This design focuses on improving passenger interaction and convenience, making navigation and utilization of airport facilities more efficient and user-friendly"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Business Analysis",
+     "text": "Evaluating Tulsa Airport's current digital ecosystem to identify areas for enhancement",
+     "num": "01"
+    },
+    {
+     "title": "Market Research",
+     "text": "Analyzing trends and opportunities in the aviation and travel industry.",
+     "num": "02"
+    },
+    {
+     "title": "Feature Identification",
+     "text": "Pinpointing essential functionalities for an optimal airport app/website",
+     "num": "03"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Creating a user-centric interface, incorporating real-time information and navigational aids",
+     "num": "04"
+    },
+    {
+     "title": "Implementation & Testing",
+     "text": "Rolling out the app/website and conducting thorough testing to ensure performance and reliability",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Enhancing travel experience through design",
+   "text": [
+    "Cubix's approach to the Tulsa Airport project was a blend of aesthetic design and practical functionality, aiming to provide an efficient and enjoyable travel experience",
+    "UX/UI Design: Crafting interfaces that are intuitive and visually appealing",
+    "Content Strategy: Developing clear, informative content to guide travelers",
+    "Alignment with Traveler Needs: Ensuring design elements meet the specific needs of airport users"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Solution",
+   "text": [
+    "Cubix delivered a unified digital platform for Tulsa Airport, incorporating flight tracking, navigational assistance, and airport service information. This integration not only digitized the airport's operations but also significantly elevated the passenger experience"
+   ],
+   "label": "Solution"
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Comprehensive Digital Platform for Travelers and Airport Operations"
+   ]
+  }
+ ]
+}

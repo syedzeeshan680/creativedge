@@ -1,0 +1,213 @@
+{
+ "slug": "car-rental",
+ "source": null,
+ "label": "Car Rental",
+ "metaTitle": "Car Rental App Development Solution | Cubix",
+ "description": "Run your rental fleet online with instant booking, digital KYC, keyless handover options, damage checks and fleet management in one platform for customers, staff and admins.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Car Rental App Solution",
+   "text": [
+    "Run your rental fleet online with instant booking, digital KYC, keyless handover options, damage checks and fleet management in one platform for customers, staff and admins."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Rental Businesses",
+   "text": [
+    "Paper contracts and phone bookings leave cars idle and revenue on the table."
+   ],
+   "items": [
+    {
+     "title": "Idle Vehicles",
+     "text": "Real-time availability and online booking keep more of your fleet on the road."
+    },
+    {
+     "title": "Slow Paperwork",
+     "text": "Digital KYC, e-contracts and deposits turn a long counter visit into minutes."
+    },
+    {
+     "title": "Damage Disputes",
+     "text": "Photo-based check-in and check-out create a clear record for every rental."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Three Connected Apps",
+   "text": [
+    "Customers, field staff and fleet managers work from one source of truth."
+   ],
+   "items": [
+    {
+     "title": "Customer App",
+     "text": "Search by location and dates, compare cars, upload licence, pay a deposit, unlock or collect the car and extend trips."
+    },
+    {
+     "title": "Staff App",
+     "text": "Handle handovers and returns, record mileage, fuel and damage photos, and update vehicle status."
+    },
+    {
+     "title": "Fleet Admin Panel",
+     "text": "Manage vehicles, branches, pricing, bookings, maintenance, deposits and utilisation reports."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Rental Features",
+   "text": [
+    "Tools that run the full rental cycle."
+   ],
+   "items": [
+    {
+     "title": "Booking",
+     "list": [
+      "Search by location, date and class",
+      "Dynamic and seasonal pricing",
+      "Add-ons and insurance",
+      "Extensions and early returns"
+     ]
+    },
+    {
+     "title": "Verification",
+     "list": [
+      "Driving licence and ID upload",
+      "Admin approval flow",
+      "Security deposits",
+      "Digital rental agreement"
+     ]
+    },
+    {
+     "title": "Fleet",
+     "list": [
+      "Vehicle availability calendar",
+      "Maintenance schedules",
+      "GPS and telematics",
+      "Damage and fuel logs"
+     ]
+    },
+    {
+     "title": "Payments",
+     "list": [
+      "Cards and wallets",
+      "Deposit holds and refunds",
+      "Late and damage charges",
+      "Invoices and receipts"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How a Rental Works",
+   "text": [
+    "A clear, digital rental from search to return."
+   ],
+   "items": [
+    {
+     "title": "Search and Book",
+     "text": "The customer picks dates, location and car and pays online."
+    },
+    {
+     "title": "Verify",
+     "text": "Licence and ID are checked and the agreement is signed in-app."
+    },
+    {
+     "title": "Handover",
+     "text": "Staff or a keyless option hands over the car with check-in photos."
+    },
+    {
+     "title": "On the Road",
+     "text": "The customer can extend the trip or get support from the app."
+    },
+    {
+     "title": "Return",
+     "text": "Check-out photos, mileage and fuel are logged and the deposit is settled."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Built to connect with telematics, payments and verification services."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "Google Maps",
+    "Telematics APIs",
+    "Smart Lock APIs",
+    "Stripe",
+    "ID Verification APIs",
+    "Twilio"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "What a digital rental platform changes."
+   ],
+   "items": [
+    {
+     "title": "Higher Fleet Utilisation",
+     "text": "Live availability and online booking reduce idle days."
+    },
+    {
+     "title": "Faster Turnarounds",
+     "text": "Digital checks shorten pickups and returns."
+    },
+    {
+     "title": "Fewer Disputes",
+     "text": "Photo records and digital contracts settle damage questions quickly."
+    },
+    {
+     "title": "Data-Driven Pricing",
+     "text": "Demand and utilisation reports guide seasonal pricing."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Questions rental companies and mobility startups ask."
+   ],
+   "items": [
+    {
+     "q": "Can it support multiple branches and cities?",
+     "a": "Yes. Each branch has its own fleet, pricing and staff, all managed from one admin panel."
+    },
+    {
+     "q": "Do you support keyless rentals?",
+     "a": "Yes. We can integrate smart-lock and telematics providers so customers unlock cars from the app."
+    },
+    {
+     "q": "Can it handle peer-to-peer car sharing?",
+     "a": "Yes. The platform can be configured as a marketplace where owners list cars and earn payouts."
+    },
+    {
+     "q": "How are deposits handled?",
+     "a": "Deposits are held through the payment gateway and released or adjusted automatically after return."
+    }
+   ]
+  }
+ ]
+}

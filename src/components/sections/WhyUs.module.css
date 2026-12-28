@@ -1,0 +1,184 @@
+.grid {
+  row-gap: var(--space-8);
+}
+
+.side {
+  display: grid;
+  gap: var(--space-8);
+  align-content: start;
+}
+
+.sticky {
+  position: sticky;
+  top: var(--sticky-top);
+  display: grid;
+  gap: var(--space-8);
+}
+
+.head {
+  display: grid;
+  gap: var(--space-6);
+  align-content: end;
+}
+
+.intro {
+  max-width: 30ch;
+  align-self: end;
+}
+
+/* ---------- Reason cards (staggered columns like the reference's steps) */
+.cards {
+  display: grid;
+  gap: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  min-height: 420px;
+  padding: var(--cell-pad);
+  background: var(--color-surface);
+  border-top: var(--card-accent-border) solid var(--color-accent);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.num {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-heading);
+}
+
+.cardBody {
+  margin-top: auto;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--fs-micro);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+}
+
+.tag::before {
+  content: '';
+  width: var(--label-square);
+  height: var(--label-square);
+  background: var(--color-accent);
+}
+
+.cardText {
+  color: var(--color-text-muted);
+}
+
+/* ---------- Orange "ready" card */
+.ready {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--cell-pad);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.readyHeading {
+  font-family: var(--font-display);
+  font-size: var(--fs-h4);
+  font-weight: var(--fw-medium);
+  line-height: 1.05;
+  letter-spacing: var(--ls-subheading);
+  text-transform: uppercase;
+}
+
+.readyHeading span:first-child {
+  opacity: 0.7;
+}
+
+.readyText {
+  opacity: 0.85;
+}
+
+.readyList {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.readyListLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.readyList li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.check {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  background: rgb(255 255 255 / 0.25);
+}
+
+@media (min-width: 810px) {
+  /* Tablet: the heading gets the full row (title | intro) — a single
+     column (~480px) is too narrow for the long brand word in
+     "Choose Creativedge?" and overflowed the viewport at 1024. */
+  .side {
+    grid-column: 1 / 2;
+    grid-row: 2;
+  }
+  .head {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    grid-template-columns: 2fr 1fr;
+    align-items: end;
+  }
+  .cards {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card:nth-child(even) {
+    transform: translateY(var(--space-10));
+  }
+}
+
+@media (min-width: 1280px) {
+  .side {
+    grid-column: 1 / 2;
+    grid-row: 1 / span 2;
+  }
+  .head {
+    grid-column: 2 / 5;
+    grid-template-columns: 2fr 1fr;
+    align-items: end;
+  }
+  .cards {
+    grid-column: 2 / 5;
+    grid-template-columns: repeat(3, 1fr);
+    padding-bottom: calc(var(--space-10) * 2);
+  }
+  .card:nth-child(even) {
+    transform: none;
+  }
+  .card:nth-child(3n + 2) {
+    transform: translateY(var(--space-10));
+  }
+  .card:nth-child(3n) {
+    transform: translateY(calc(var(--space-10) * 2));
+  }
+}

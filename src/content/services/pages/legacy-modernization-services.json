@@ -1,0 +1,267 @@
+{
+ "slug": "legacy-modernization-services",
+ "source": "https://www.cubix.co/legacy-modernization-services/",
+ "label": "legacy-modernization-services",
+ "metaTitle": "Legacy Software Modernization Services - Cubix",
+ "description": "Our legacy software modernization services enable you to drive continuous innovation for your business and make the most of your existing tech.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Legacy Software Modernization Services",
+   "text": [
+    "Re-imagine your outdated applications with Cubix, a trusted legacy software modernization partner. From platform migration to custom software development, our solutions help innovate your IT infrastructure while ensuring minimal downtime."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Legacy Software modernization Services We Offer",
+   "text": [],
+   "items": [
+    {
+     "title": "Technology Assessment",
+     "text": "We fully learn your older IT systems to suggest improvements aligned to goals like moving to the cloud or making apps mobile-friendly."
+    },
+    {
+     "title": "Legacy Application Migration",
+     "text": "We transition your legacy software to environments like cloud platforms, mobile operating systems and browser-based apps utilizing specialized tools."
+    },
+    {
+     "title": "Application Reengineering",
+     "text": "Our teams reimagine how your legacy apps are built and designed behind the scenes. By fixing system bottlenecks, we make your software flexible, faster, and cheaper to run."
+    },
+    {
+     "title": "Data Modernization",
+     "text": "We upgrade your aged databases and data storage to new formats, such as cloud data warehouses and NoSQL databases, allowing easier information access."
+    },
+    {
+     "title": "Software Design",
+     "text": "Our designers create unique, easy-to-navigate interfaces and dashboards for your software solutions."
+    },
+    {
+     "title": "Security Solutions",
+     "text": "We overhaul your legacy systems and add security features that upscale your software’s resilience against various threats and breaches."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "We are a Leading legacy Software modernization Company",
+   "text": [],
+   "items": [
+    {
+     "title": "Superior Technical Expertise",
+     "text": "With over 13+ years of experience helping businesses innovate their legacy infrastructure, we have what it takes to reimagine your IT environments."
+    },
+    {
+     "title": "Experienced Software Development Teams",
+     "text": "We equip you with software development teams with immense expertise in revamping legacy systems end-to-end."
+    },
+    {
+     "title": "Better Productivity and Efficiency",
+     "text": "We employ proven software engineering best practices around requirements planning, iterative delivery, and quality assurance."
+    },
+    {
+     "title": "Agile Development Approach",
+     "text": "Our approach towards software application modernization is based on key agile methodologies and principles, enabling us to drive rapid, high-quality delivery."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our legacy Software modernization Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Planning",
+     "text": "We learn everything about your current IT environment and goals. Then, we make a step-by-step plan to upgrade it.",
+     "num": "01"
+    },
+    {
+     "title": "Design & Prototyping",
+     "text": "Next, our experts will design cutting-edge software experiences and prototypes for you to test and provide feedback on.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "Then, we build a custom software solution based on the prototypes using agile development approaches to adapt to changing needs quickly.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Launch",
+     "text": "We test your software solution, drive adoption among your teams, and help you transition from your legacy systems without interrupting operations.",
+     "num": "04"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "After upgrading your legacy infrastructure, we continue to assist through application monitoring, upgrades, performance optimization, and technical support.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "items": [
+    {
+     "q": "What Features Should Hospital Management Software Include?",
+     "a": "Software . 14 Dec, 2026 How to Build Fleet Management Software in 2027: Features, Tech Stack, Cost and Build vs Buy Software . 11 Dec, 2026"
+    },
+    {
+     "q": "What Is the Difference Between EHR and EMR?",
+     "a": "Frequently Asked Questions"
+    },
+    {
+     "q": "What is legacy software modernization?",
+     "a": "Legacy software modernization refers to the process of updating, upgrading, or revamping your old, outdated software systems and applications. The elements within your IT infrastructure that may be considered legacy include outdated programming languages, frameworks, and other technologies."
+    },
+    {
+     "q": "How much does it cost to modernize legacy systems?",
+     "a": "There are no fixed cost estimates for application modernization software companies can keep as a benchmark. It depends on how many elements of your IT infrastructure need upgrading or migration. From thousands to millions of dollars, legacy system modernization processes can be rather expensive but will benefit your business in the long run."
+    },
+    {
+     "q": "What are the examples of legacy applications?",
+     "a": "Some of the most common legacy systems and applications include: Windows 8 and 10: While Windows 8’s support ended back in January 2023, the support for Windows 10 is expected to end in October 2025. Xamarin: The support for this cross-platform app development platform ended on May 2024, deeming it outdated."
+    },
+    {
+     "q": "Why is it important to upgrade legacy systems?",
+     "a": "To lead innovation and gain a competitive advantage, businesses must constantly upgrade their legacy systems. This not only improves productivity and efficiency but also helps mitigate security risks."
+    },
+    {
+     "q": "What are the major risks of legacy systems?",
+     "a": "Here are the consequences of avoiding legacy modernization software companies need to consider: Frequent system failures and downtime Security risks Poor user experiences Low application performance"
+    }
+   ]
+  }
+ ]
+}

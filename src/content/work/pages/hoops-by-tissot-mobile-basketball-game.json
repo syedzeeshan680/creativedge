@@ -1,0 +1,122 @@
+{
+ "slug": "hoops-by-tissot-mobile-basketball-game",
+ "source": "https://www.cubix.co/work/hoops-by-tissot-mobile-basketball-game/",
+ "label": "Hoops by Tissot",
+ "metaTitle": "Hoops by Tissot: Luxury Basketball Mobile Game | Cubix",
+ "description": "See how Cubix built Hoops by Tissot, a luxury-branded mobile basketball game with league rounds, four courts, and limited-edition Tissot watch rewards.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Where Swiss Luxury Meets Mobile Basketball",
+   "text": [
+    "Mobile Games & Entertainment"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Tissot is a Swiss watchmaking leader with over 160 years of history. We partnered with them to create Hoops by Tissot, a mobile basketball game.",
+    "Our approach built Tissot’s luxury branding into the gameplay itself, turning its sports watches into rewards players chase, collect, and proudly show off."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Luxury-Branded basketball experience",
+   "text": [
+    "Hoops by Tissot pairs challenging gameplay with exquisite luxury branding in a mobile basketball experience. Players explore varied game modes and graphics while unlocking Tissot watches as rewards, and the collaboration integrates the brand’s sports watch collection into play so the game works as entertainment and a marketing experience.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "PHP",
+    "MySQL",
+    "C#"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Luxury and sport rarely share a screen. We had to make a mobile basketball game feel authentic without diluting Tissot’s premium image. Every reward had to carry the brand."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Brand Discovery",
+     "text": "We aligned with Tissot on an authentic basketball simulation that showcases elite timepieces.",
+     "num": "01"
+    },
+    {
+     "title": "Gameplay Design",
+     "text": "We designed league rounds and tournaments that demand sharper shooting, passing, and defense.",
+     "num": "02"
+    },
+    {
+     "title": "Visual Design",
+     "text": "We rendered cinematic visuals and exceptional graphics that bring four unique courts to life.",
+     "num": "03"
+    },
+    {
+     "title": "Game Development",
+     "text": "We built the game in Unity, C#, PHP, and MySQL, adding Facebook challenges and watch sharing.",
+     "num": "04"
+    },
+    {
+     "title": "Launch Readiness",
+     "text": "We validated gameplay, performance, and rewards thoroughly, then launched the game worldwide.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Designing dynamic, skill-based basketball Gameplay",
+   "text": [
+    "We built league rounds and tournaments that demand sharper shooting, passing, and defense as players climb. Higher levels bring extreme weather and tougher competition, while easy finger swipes keep it intuitive.",
+    "Visual Design: crafting cinematic visuals across four unique court environments",
+    "Social Integration: connecting Facebook challenges and social media watch sharing",
+    "Reward System: unlocking limited-edition Tissot watches by hitting stats-defined milestones"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Tissot – a global leader in swiss luxury watchmaking",
+   "text": [
+    "Hoops by Tissot is a mobile basketball game where players compete in league rounds and tournaments, unlock limited-edition Tissot watches, and challenge their friends. Built by Cubix for Tissot, the game redefines what a basketball title can be.",
+    "Tissot’s timepieces are elite, and the brief was to showcase them inside an authentic mobile basketball simulation. Our studio was honored to partner with the brand on that shared vision, and together we gave luxury a lasting place on every court, reward and match.",
+    "The project ran for one year, with our team designing the gameplay, crafting the visuals and integrating the social features. Players can broadcast their watch collections on social media and challenge friends on Facebook, so wins travel beyond the app."
+   ]
+  },
+  {
+   "label": "Challenge",
+   "type": "text",
+   "heading": "Project Challenges",
+   "text": [
+    "Pairing a luxury watch brand with a sports game meant balancing two very different expectations. Players want fast, competitive basketball, while Tissot needs every screen to reflect elegance, so gameplay and branding had to support each other rather than compete.",
+    "Progression added another layer to the challenge. Tournaments had to demand sharper shooting, passing and defense as players advanced, with extreme weather and tougher competition at higher levels, all while swipe-based controls stayed simple enough for anyone to pick up and play.",
+    "The rewards needed to feel earned. Limited-edition Tissot watches are tied to stats-defined milestones and friend defeats, so the social features, watch collections and sharing tools had to work as smoothly as the game itself."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Project results",
+   "text": [],
+   "tags": [
+    "A luxury-branded basketball game for mobile.",
+    "Four unique courts for global competition",
+    "ARCADE and TIME SMASHER game modes",
+    "Easy finger-swipe controls for ball throws",
+    "Facebook challenges and social watch sharing",
+    "Exceptional graphics across diverse environments"
+   ]
+  }
+ ]
+}

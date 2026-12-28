@@ -1,0 +1,119 @@
+{
+ "slug": "npi-shield-real-time-npi-monitoring-system",
+ "source": "https://www.cubix.co/work/npi-shield-real-time-npi-monitoring-system/",
+ "label": "NPI Shield",
+ "metaTitle": "NPI Monitoring System for Healthcare Professionals",
+ "description": "NPI Shield helps physicians monitor credential activity, detect unauthorized NPI usage, and stay protected against billing misuse and compliance risks, all from one mobile platform",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Real-Time NPI Monitoring For Healthcare Professionals",
+   "text": [
+    "Media and Entertainment"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "The client, a surgeon, discovered his NPI credentials were being associated with healthcare entities without his knowledge. After months of trying to track where his NPI was registered and used, he identified a broader issue affecting physicians.",
+    "This led him to create NPI Shield to ensure transparency, monitoring, and control over healthcare identities"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Smarter NPI protection for physicians",
+   "text": [
+    "NPI Shield gives physicians real-time visibility into how their NPI is being used. It brings credential activity into one place so doctors can easily see what’s happening around their identity. The system sends instant alerts when something doesn’t look right, helping physicians catch potential misuse early before it becomes a legal issue.",
+    "Project duration: 1.5 months"
+   ],
+   "tags": [
+    "React Native",
+    "Node.js",
+    "Wordpress",
+    "PHP"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Challenges We faced",
+   "text": [
+    "The biggest challenge was meeting strict healthcare privacy requirements while complying with Apple App Store and Google Play review standards. The app underwent multiple review cycles to validate security controls, data handling, permissions, and compliance before approval."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "Our Development Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Strategy",
+     "text": "Defined physician pain points, compliance requirements, monitoring goals, and platform architecture.",
+     "num": "01"
+    },
+    {
+     "title": "Research & Planning",
+     "text": "Mapped NPI exposure risks, user workflows, alert mechanisms, and healthcare security standards.",
+     "num": "02"
+    },
+    {
+     "title": "UX/UI Design",
+     "text": "Designed a physician-friendly dashboard focused on visibility, alerts, simplicity, and accessibility.",
+     "num": "03"
+    },
+    {
+     "title": "Development & Integration",
+     "text": "Built monitoring systems, risk detection engines, secure authentication, and notification workflows.",
+     "num": "04"
+    },
+    {
+     "title": "Testing & Launch",
+     "text": "Conducted security testing, performance validation, compliance reviews, and production deployment.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Designed for a seamless NPI monitoring experience",
+   "text": [
+    "NPI Shield was designed to give healthcare professionals a clear, centralized view of their NPI activity. The goal was simple: make complex credential monitoring easy to understand and act on."
+   ],
+   "tags": [
+    "Centralized dashboard for NPI activity",
+    "Real-time alerts for suspicious behavior",
+    "Quick access to history and updates",
+    "Clear visibility across NPI associations"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "A simple Mobile experience for physicians",
+   "text": [
+    "The mobile app was designed to feel easy and natural for physicians. From checking NPI activity to getting alerts, everything flows smoothly, so users can understand and act without confusion or effort."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "NPI shield - a physician-centric NPI protection system",
+   "text": [
+    "NPI Shield is a mobile-first platform that brings fragmented NPI credential activity into one centralized dashboard, giving physicians real-time visibility into their professional identity footprint.",
+    "Despite being a complex healthcare application, the project was delivered in 1.5 months through parallel execution. Leveraging the CMS NPPES public registry removed data sourcing risk and ensured accurate physician data from day one. AWS with a signed BAA provided HIPAA-conscious security, encryption, and access controls at the infrastructure level.",
+    "The mobile application was developed in React Native with a Node.js backend for both iOS and Android. The system integrates with structured NPI datasets to track credential activity and generate alerts for unusual changes in real time."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Projects results",
+   "text": [
+    "Reduced unnoticed billing and credential discrepancies by 61%",
+    "Eliminated manual NPI monitoring through automated alert workflows",
+    "Consolidated 100% of monitored NPI activity into a single platform"
+   ]
+  }
+ ]
+}

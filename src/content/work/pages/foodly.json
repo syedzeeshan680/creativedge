@@ -1,0 +1,128 @@
+{
+ "slug": "foodly",
+ "source": "https://www.cubix.co/work/foodly/",
+ "label": "Foodly",
+ "metaTitle": "Foodly - Food Ordering and Delivery Services App - Cubix",
+ "description": "Cubix partnered with Foodly that is a food ordering and delivery platform that offers multiple cuisines from around the world.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "On-Demand Local Food & Restaurant Delivery App",
+   "text": [
+    "Food Ordering and Delivery Services"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Foodly, an innovative food ordering platform specializes in bringing a wide array of global cuisines right to the user’s doorstep. With Cubix's expertise, Foodly has transformed into a premier solution for users seeking diverse dining options and for restaurant owners looking to expand their reach through digital means"
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "A culinary hub for diverse tastes",
+   "text": [
+    "Foodly required a multifaceted solution to cater to the diverse culinary preferences of its users. This involved creating a comprehensive platform that lists various cuisines and provides functionalities like order tracking, restaurant discovery, and a reward system",
+    "Project duration: 2.5 Year"
+   ],
+   "tags": [
+    "Swift",
+    "Kotlin",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The challenge was to elevate Foodly to become a complete food ordering platform. The aim was to merge user-friendly features for customers and restaurant owners into a seamless application."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Business Analysis",
+     "text": "Understanding Foodly’s vision and user requirements",
+     "num": "01"
+    },
+    {
+     "title": "Market Sizing",
+     "text": "Assessing potential growth opportunities in the food ordering sector",
+     "num": "02"
+    },
+    {
+     "title": "Discovery",
+     "text": "Identifying key features and functionalities for a comprehensive food ordering experience",
+     "num": "03"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Crafting an intuitive app interface to enhance user engagement and restaurant management",
+     "num": "04"
+    },
+    {
+     "title": "Implementation & Testing",
+     "text": "Deploying the new system and rigorously testing for performance and reliability",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Enhancing Customer Engagement with design",
+   "text": [
+    "Cubix’s approach combined design with functionality, focusing on creating an engaging experience that effectively supports Foodly’s goals",
+    "UX/UI Design: Designing intuitive UI for seamless user experiences.",
+    "Content Strategy: Creating informative content for users and listings.",
+    "Objective Alignment: Aligning the app's design with business goals."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Designing culinary experiences",
+   "text": [
+    "Foodly redefines the culinary journey, blending Cubix's innovative design with a feast of global flavors, creating a seamless and delightful digital dining experience for every user"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your gateway to global Cuisines",
+   "text": [
+    "Foodly offers a comprehensive platform where users can explore a plethora of global cuisines, easily ordering from their favorite restaurants. Owned by the innovative Cubix, Foodly has become a leader in transforming the way people experience food delivery.",
+    "Cubix's high standards in digital product creation are evident in Foodly's interface. This platform reflects a commitment to exceptional user experience, driven by a team of skilled Product Designers. Together, we ensure Foodly remains at the forefront of culinary innovation."
+   ]
+  },
+  {
+   "label": "Challenge",
+   "type": "text",
+   "heading": "Project Challenges",
+   "text": [
+    "Foodly faced the challenge of creating an expansive and user-friendly food ordering platform, catering to a diverse range of culinary tastes. To overcome these challenges, our team at Cubix focused on integrating intuitive design with robust functionality. This approach enabled the development of features like real-time order tracking and a comprehensive restaurant listing, ensuring a smooth and enjoyable experience for Foodly users.",
+    "Cubix's expertise was instrumental in elevating Foodly to a top-tier food ordering platform. Their innovative design strategies and technical prowess ensured that Foodly not only met but exceeded user expectations, solidifying its position as a leader in the online culinary world."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Project results",
+   "text": [],
+   "tags": [
+    "Diverse Global Cuisine Listings",
+    "Streamlined Order Management System",
+    "Increased Satisfaction for Users and Restaurants",
+    "Integration of Advanced Culinary Technology",
+    "User-Friendly Interface for Easy Ordering",
+    "Real-Time Order Tracking Feature",
+    "Customizable Restaurant and Menu Profiles",
+    "Enhanced User Engagement with Reward Systems"
+   ]
+  }
+ ]
+}

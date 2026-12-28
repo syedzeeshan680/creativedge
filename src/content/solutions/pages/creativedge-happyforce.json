@@ -1,0 +1,98 @@
+{
+ "slug": "creativedge-happyforce",
+ "source": "https://www.cubix.co/solutions/cubix-happyforce/",
+ "label": "Cubix HappyForce",
+ "metaTitle": "Happyforce - Your Ultimate HR Solution - Cubix",
+ "description": "Take your HR processes to the next level with Happyforce, a data-driven SaaS HR software empowering people and optimizing performance.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "HappyForce - your Ultimate HR Solution",
+   "text": [
+    "A data-driven SaaS HR software focused on empowering people and measuring performance."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Comprehensive HR solution for your end-to-end HR needs",
+   "text": [
+    "A data-driven SaaS HR software focused on empowering people and optimizing processes."
+   ],
+   "items": [
+    {
+     "title": "Time-off",
+     "text": "Make time-off a thing of the past with Cubix HappyForce. The software tracks every employee in an organization individually."
+    },
+    {
+     "title": "Reports",
+     "text": "With Cubix HappyForce, your decisions would be data-driven, and you can generate detailed reports with a few clicks."
+    },
+    {
+     "title": "Recruitment",
+     "text": "Reach qualified and smart working professionals with our spot-on applicant tracking system."
+    },
+    {
+     "title": "Employees",
+     "text": "Get custom data reports of employees, and all of the core data can be managed within a single HRIS database."
+    },
+    {
+     "title": "Performance Management",
+     "text": "HappyForce lets you apply a better and instant review system based on which employees get what they deserve."
+    },
+    {
+     "title": "Announcements",
+     "text": "Cubix HappyForce lets you automate the process of announcements and helps you plan the desired announcements before time."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Platform Modules",
+   "text": [],
+   "items": [
+    {
+     "title": "Job portal",
+     "text": "Cubix HappyForce includes a job portal where you can enlist jobs, filter candidates, send invitations to potential candidates, screen in the finalized candidates, etc. Moreover, the portal lets you take suggestions from the people within the organization on whether the candidate should be hired or not."
+    },
+    {
+     "title": "Task management",
+     "text": "Every organization has its issues that need to be addressed and resolved. This HR software solution empowers the resources by providing them with a task management board that lets employees open an issue, discuss it, complete it, and close it after the task is completed or the issue is resolved."
+    },
+    {
+     "title": "Reward system",
+     "text": "To take your organization to the next level, you have to make your employees happy by rewarding them with monetary and fringe benefits. Cubix HappyForce includes a leaderboard that awards and rewards the company's top performers, as suggested by employees and higher management."
+    },
+    {
+     "title": "Integrated social media platform",
+     "text": "Cubix HappyForce is a comprehensive social media platform that empowers businesses with text, multimedia content posting, timeline management, polls, and messenger - all in one dynamic solution."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Transform Your HR with HappyForce",
+   "text": [],
+   "items": [
+    {
+     "title": "Win the War for Talent",
+     "text": "Attract and retain top performers with an optimized employee experience powered by HappyForce."
+    },
+    {
+     "title": "Boost Productivity 10-20%",
+     "text": "Real-time insights help administrators and managers maximize workforce output like never before."
+    },
+    {
+     "title": "Proven ROI",
+     "text": "Leading organizations report recouping their investment within 6 months through increased efficiency."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "With HappyForce, Business Success is a By-Product",
+   "text": [
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

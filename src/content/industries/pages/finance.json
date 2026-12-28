@@ -1,0 +1,328 @@
+{
+ "slug": "finance",
+ "source": "https://www.cubix.co/industries/finance-software-development/",
+ "label": "Finance",
+ "metaTitle": "Financial Software Development Company | Cubix",
+ "description": "Cubix delivers custom financial software development services for fintech apps, digital banking, payment gateways, lending, and secure API integration.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Financial Software Development Company",
+   "text": [
+    "Cubix is a financial software development company building secure, scalable platforms for banking, fintech, and digital payment operations."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Trusted Financial Software Development Partner",
+   "text": [],
+   "stats": [
+    {
+     "value": "350+",
+     "label": "Team Members"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "94%",
+     "label": "Conversion Rate"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Compliant Financial Software Development",
+   "text": [
+    "Our financial software developers build for privacy, transaction security, regulatory requirements, and reliable integrations from day one."
+   ],
+   "items": [
+    {
+     "title": "PCI DSS",
+     "text": "We design payment workflows with cardholder data protection, access restrictions, encryption, and secure transaction handling."
+    },
+    {
+     "title": "ISO 9001",
+     "text": "Our quality practices guide requirements, documentation, testing, and delivery, keeping financial software engineering consistent."
+    },
+    {
+     "title": "GLBA",
+     "text": "We account for financial privacy obligations, protecting customer information through controlled access, secure handling, and clear data practices."
+    },
+    {
+     "title": "ISO 27001",
+     "text": "We apply information security practices across development, managing risks to financial data, applications, and connected systems."
+    },
+    {
+     "title": "GDPR",
+     "text": "For products serving people in the EEA, we address lawful processing, consent, data rights, and retention and deletion requirements."
+    },
+    {
+     "title": "SOC 2",
+     "text": "We design enterprise platforms with security, availability, and confidentiality controls that support SOC 2 readiness."
+    },
+    {
+     "title": "CCPA/CPRA",
+     "text": "For California users, we address privacy requirements for personal data, consumer requests, disclosures, and data sharing."
+    },
+    {
+     "title": "PSD2",
+     "text": "We support open banking integrations using secure APIs and consent-based access to financial account data."
+    },
+    {
+     "title": "KYC/AML",
+     "text": "We build workflows for identity verification, customer due diligence, transaction monitoring, and suspicious activity reviews."
+    },
+    {
+     "title": "WCAG 2.1",
+     "text": "We apply accessibility practices so customers can use financial platforms with assistive technologies and varied abilities."
+    },
+    {
+     "title": "NIST Security",
+     "text": "We use NIST-based risk practices to identify, protect, detect, respond to, and recover from security threats."
+    },
+    {
+     "title": "OWASP API Security",
+     "text": "We address API risks such as broken access control, weak authentication, data exposure, and insecure integrations."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Financial Software, Built to Scale",
+   "text": [],
+   "items": [
+    {
+     "title": "Financial Systems Architecture",
+     "text": "We map transaction flows, data models, and API integrations to establish a reliable foundation for custom finance software development services.",
+     "num": "01"
+    },
+    {
+     "title": "AI-Driven Product Discovery",
+     "text": "Our finance developers use AI to analyze requirements, explore fintech use cases, and identify opportunities to improve financial workflows.",
+     "num": "02"
+    },
+    {
+     "title": "Rapid Product Prototyping",
+     "text": "We create interactive prototypes to test payment flows, assess usability, and refine requirements before finance software development begins.",
+     "num": "03"
+    },
+    {
+     "title": "Dedicated Fintech Developers",
+     "text": "No middleman. Analysts, designers, and finance software developers work as one accountable team from planning through product delivery.",
+     "num": "04"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Custom Financial Software Development",
+   "text": [
+    "Financial software development services for banking, payments, lending, and digital finance."
+   ],
+   "items": [
+    {
+     "title": "Fintech App Development",
+     "text": "Custom fintech apps for digital payments, banking, and personal finance services iOS and Android app architecture Secure account and payment flows KYC checks and API integration"
+    },
+    {
+     "title": "Banking Software",
+     "text": "Digital banking for accounts, transfers, cards, and core banking operations. Core banking system integration Mobile and online banking features Account, transfer, and card controls"
+    },
+    {
+     "title": "Payment Gateway Software",
+     "text": "Payment platforms linking merchants, banks, and card networks for transactions. Transaction reconciliation"
+    },
+    {
+     "title": "Digital Wallet Software",
+     "text": "Wallets for storing payment credentials, transferring funds, and tracking transactions. Wallet and account management P2P transfers and payment APIs Tokenized card and payment flows"
+    },
+    {
+     "title": "Loan Management",
+     "text": "Lending platforms supporting loan origination, underwriting, servicing, and repayment workflows. Loan applications and origination Credit checks and risk scoring Repayment schedules and tracking"
+    },
+    {
+     "title": "Trading Platforms",
+     "text": "Investment platforms for portfolio tracking, market data, and trade execution workflows. Loan applications and origination Credit checks and risk scoring Repayment schedules and tracking"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Cubix for Financial Software Development?",
+   "text": [
+    "A finance software development company with 18+ years of experience."
+   ],
+   "items": [
+    {
+     "title": "Fintech Engineering",
+     "text": "We engineer fintech products around transactions, financial data, and APIs."
+    },
+    {
+     "title": "Risk-Led Planning",
+     "text": "We assess financial workflows, business rules, and risks before design."
+    },
+    {
+     "title": "Delivery Experience",
+     "text": "1,300+ digital products delivered across complex industries and use cases."
+    },
+    {
+     "title": "Secure Transactions",
+     "text": "We protect financial data through access controls and secure payment flows."
+    },
+    {
+     "title": "Clear Communication",
+     "text": "Clear milestones, documented risks, and regular updates at every stage."
+    },
+    {
+     "title": "Scalable Systems",
+     "text": "We develop Modular systems support new products, integrations, and growth."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Financial Software for Banking and Business Needs",
+   "text": [
+    "Our financial software development services span digital banking, payments, lending, operations, and data exchange."
+   ],
+   "items": [
+    {
+     "title": "Banking Apps",
+     "text": "Digital tools customers use to manage accounts, make payments, and access financial services. KYC and customer onboarding"
+    },
+    {
+     "title": "Core Banking Systems",
+     "text": "Systems banks use to manage accounts, deposits, transactions, and customer records."
+    },
+    {
+     "title": "Lending & Operations",
+     "text": "Platforms that manage loan origination, underwriting, servicing, reconciliation, and reporting."
+    },
+    {
+     "title": "Data Integration",
+     "text": "Infrastructure connecting financial systems and supporting secure transaction and account data exchange."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Case Studies",
+   "text": [
+    "Cubix built a cryptocurrency exchange platform for users to manage digital assets, complete transactions, and monitor wallet activity securely."
+   ],
+   "items": [
+    {
+     "title": "Project Overview",
+     "text": "Built a crypto wallet app with multiple wallets, transaction alerts, and digital asset exchange features."
+    },
+    {
+     "title": "Solution",
+     "text": "Added two-factor authentication, multi-signature security, and instant transaction alerts."
+    },
+    {
+     "title": "OOMCO - Payment App",
+     "text": "Cubix developed OOMCO World, a mobile platform connecting fuel services, digital payments, station discovery, and customer loyalty."
+    },
+    {
+     "title": "Telemetryx - Finance",
+     "text": "Cubix built Telemetryx, custom financial software that replaces complex spreadsheets with centralized forecasting, automated calculations, and reporting."
+    },
+    {
+     "title": "LMCC - Compliance App",
+     "text": "Cubix built LMCC, a compliance platform for field reporting, case management, and regulatory oversight across construction projects."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Ready to Build Your Next Fintech Product?",
+   "text": [
+    "From digital banking to fintech platforms, let's build your next financial product."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Clients Say When the Project's Actually Over",
+   "text": [],
+   "items": [
+    {
+     "name": "Lauren Welsh",
+     "role": "Pediatric Anesthesiologist, PreOpApp",
+     "title": "",
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Financial Software Development FAQs",
+   "text": [],
+   "items": [
+    {
+     "q": "What is financial software development?",
+     "a": "Financial software development involves designing, building, and maintaining digital platforms for banking, payments, lending, investment management, and other financial operations. It includes custom applications, transaction systems, APIs, and tools built around specific business requirements."
+    },
+    {
+     "q": "What does a financial software company build?",
+     "a": "A financial software development company builds custom platforms such as digital banking applications, payment gateways, digital wallets, loan origination systems, trading platforms, and financial management solutions. These products reflect evolving fintech trends and the specific workflows of financial businesses."
+    },
+    {
+     "q": "How is custom financial software different?",
+     "a": "Custom financial software is built around an organization's specific workflows, business rules, and integration requirements. Unlike ready-made products, it gives businesses greater control over features, system architecture, data flows, and future development."
+    },
+    {
+     "q": "Can you build banking or lending software?",
+     "a": "Yes. We develop digital banking and lending platforms with account management, fund transfers, loan origination, credit assessment, underwriting workflows, repayment tracking, and customer onboarding. We also build lending applications with features commonly found in loan app development projects."
+    },
+    {
+     "q": "Do you integrate with our existing systems?",
+     "a": "Yes. We connect custom financial platforms with existing banking infrastructure, payment gateways, card processing systems, third-party APIs, and enterprise applications. Depending on the architecture, integrations can support account data exchange, transaction processing, and reconciliation across connected systems."
+    },
+    {
+     "q": "How long does a financial software project take?",
+     "a": "Timelines depend on the product's complexity, feature set, integrations, security requirements, and regulatory scope. A focused application may take a few months, while complex banking or enterprise platforms can require longer development cycles."
+    },
+    {
+     "q": "How do you protect sensitive financial data?",
+     "a": "We incorporate encryption, role-based access control, secure authentication, API protection, audit logging, and vulnerability testing. For customer-facing banking products, safeguards such as those covered in mobile banking security features help protect account access and payment activity."
+    },
+    {
+     "q": "How much does custom financial software development cost?",
+     "a": "The fintech app development cost depends on functionality, platform requirements, integrations, security controls, and development scope. A basic application generally costs less than a multi-module banking or lending platform. A detailed estimate starts with defining product requirements and technical architecture."
+    },
+    {
+     "q": "Can you develop AI-powered financial software?",
+     "a": "Yes. We can integrate AI capabilities for fraud detection, transaction monitoring, risk assessment, financial forecasting, and automated data analysis. Machine learning can also identify suspicious transaction patterns and support AI-driven fraud detection in fintech. Each use case requires appropriate data controls, model validation, and human oversight where decisions affect customers."
+    },
+    {
+     "q": "Do you provide ongoing maintenance and support?",
+     "a": "Yes. Post-launch support can include performance monitoring, security updates, bug fixes, API maintenance, infrastructure optimization, and feature enhancements. These services help financial platforms remain reliable as transaction volumes, integrations, and business requirements change."
+    }
+   ]
+  }
+ ]
+}

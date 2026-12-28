@@ -1,0 +1,267 @@
+{
+ "slug": "ux-design-services",
+ "source": "https://www.cubix.co/ux-design-services/",
+ "label": "ux-design-services",
+ "metaTitle": "UX Design Services | Cubix",
+ "description": "Our user experience design services aim to improve your product’s impact on its target audience, driving easier usability and navigability for them.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "User Experience Design Services",
+   "text": [
+    "As a top-tier user experience design company, Cubix utilizes an end-to-end approach towards UX design, intuitive wireframes, and clickable prototypes to create polished interfaces that enhance your product and business's presence."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our User experience Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Consulting",
+     "text": "We identify your biggest design challenges and opportunities for improving customer and employee experiences."
+    },
+    {
+     "title": "UX Audit",
+     "text": "Our teams analyze your existing user experiences and uncover technical issues and disruptions in the UX flow that may frustrate users and limit adoption."
+    },
+    {
+     "title": "Wireframe Design",
+     "text": "With rapid wireframing, our designers enable quick iteration at the structural level without getting bogged down in visuals and development."
+    },
+    {
+     "title": "UI/UX Design",
+     "text": "Our skilled UI/UX designers create intuitive, visually appealing interfaces that enable users to interact effortlessly with your digital products and services."
+    },
+    {
+     "title": "MVP Design",
+     "text": "To validate a new product idea before committing to development and design, our team builds minimal viable products (MVPs) to test key features and concepts."
+    },
+    {
+     "title": "UX Redesign",
+     "text": "Failed your MVP due to poor UX design? We reimagine user journeys and redesign interfaces to rescue your MVP right before you commit to full-cycle development."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What Makes Cubix a Leading User experience design Company?",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Thinking",
+     "text": "Our design thinking methodology deeply connects with users' needs by iteratively prototyping concepts based on insights from real people."
+    },
+    {
+     "title": "Collaborative Approach",
+     "text": "Our designers, researchers, developers, and strategists partner with product owners, engineers, and executives to align on a shared vision."
+    },
+    {
+     "title": "Unparalleled Creativity",
+     "text": "We utilize insights to tailor our creative process but do not let analytics hamper our out-of-box thinking. This helps us power user experiences that resonate."
+    },
+    {
+     "title": "Talented Design Teams",
+     "text": "With skills spanning digital product design, visual design, research, and business analytics, our teams cover all the UX competencies needed to deliver winning solutions."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our UX design Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery",
+     "text": "We implement various research methods, including stakeholder interviews, user surveys, personas, journey mapping, and competitive reviews, to create an effective UX strategy.",
+     "num": "01"
+    },
+    {
+     "title": "Ideation",
+     "text": "Our teams brainstorm concepts during collaborative sessions. They draw on proven UX principles and best practices and develop value-driven features to address pain points.",
+     "num": "02"
+    },
+    {
+     "title": "Design",
+     "text": "Our UX writers and designers shape customer experiences by wireframing and prototyping page layouts, flows, UI elements, micro-interactions, and content.",
+     "num": "03"
+    },
+    {
+     "title": "QA & Testing",
+     "text": "Rigorous quality assurance testing helps us evaluate design elements against client requirements. We also incorporate feedback obtained through user acceptance testing.",
+     "num": "04"
+    },
+    {
+     "title": "Delivery",
+     "text": "We support development teams during production by providing pixel-perfect visual assets, style guides, component libraries, instructions, and consulting.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "items": [
+    {
+     "q": "What Makes Cubix a Leading User experience design Company?",
+     "a": "Design Thinking Our design thinking methodology deeply connects with users' needs by iteratively prototyping concepts based on insights from real people. Collaborative Approach Our designers, researchers, developers, and strategists partner with product owners, engineers, and executives to align on a shared vision. Unparalleled Creativity We utilize insights to tailor our creative process but do not let analytics hamper our out-of-box thinking. This helps us power user experiences that resonate. Talented Design Teams With skills spanning digital product design, visual design, research, and business analytics, our teams cover all the UX competencies needed to deliver winning solutions. Related services Product Design MVP Development Wireframe and Prototype Product User Interface Design Web Design Our UX design Process 01 Discovery We implement various research methods, including stakeholder interviews, user surveys, personas, journey mapping, and competitive reviews, to create an effective UX strategy. 02 Ideation Our teams brainstorm concepts during collaborative sessions. They draw on proven UX principles and best practices and develop value-driven features to address pain points. 03 Design Our UX writers and designers shape customer experiences by wireframing and prototyping page layouts, flows, UI elements, micro-interactions, and content. 04 QA & Testing Rigorous quality assurance testing helps us evaluate design elements against client requirements. We also incorporate feedback obtained through user acceptance testing. 05 Delivery We support development teams during production by providing pixel-perfect visual assets, style guides, component libraries, instructions, and consulting. Industries We serve Automotive B2B Healthcare Education Ecommerce Food Manufacturing Fashion CRM Logistics Travel Legal Agriculture Finance Real Estate Our success stories Digitizing Pediatric Pre-Operative Workflows Intelligently PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience. AR-Powered Golf Training App for Improving Skills 4par is an AR-powered golf training app that helps players improve their skills and performance. Global E-Learning App Bridging Learners & Tutors Horof is an online learning platform that brings together talented tutors and motivated learners. Emergency Response & Safety Awareness Mobile App SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response. Our clients simply love What we do Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand. “Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.” CK Cleitn Kimberly A. Dalius, Founder \"Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.\" JD Jackie Dallas, Director “The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.” HA Hamed Al Zadjal, Digital Manager “Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.” GA Geoffrey Anderson, Co-Founder and CEO Frequently Asked Questions"
+    },
+    {
+     "q": "What is user experience (UX) design?",
+     "a": "User experience design shapes how people interact with digital products and services. More than just interfaces, UX considers the entire end-to-end customer journey across devices and channels. Excellent UX feels intuitive, flows logically, and delights users by meeting needs at every touch point."
+    },
+    {
+     "q": "What is the difference between UX and UI?",
+     "a": "User experience (UX) design focuses on the interactions, emotions, and values users obtain. On the other hand, user interface (UI) design renders visual elements, such as buttons, icons, typography, colors, and layouts, that enable user interactions."
+    },
+    {
+     "q": "How do UX design services differ from UI/UX design?",
+     "a": "At Cubix, our UX design services span strategy, research, information architecture, interaction behaviors, flows, wireframing, content, and user testing."
+    },
+    {
+     "q": "How much does it cost to partner with a user experience design firm for a project?",
+     "a": "The cost of partnering with a UX design company varies based on project scope, selected services, timelines, and business goals. Usually, project budgets range from $50,000 to $500,000+."
+    },
+    {
+     "q": "What does a UX designer do?",
+     "a": "UX designers empathize with users to deeply understand their frustrations and needs. They utilize design thinking and research to craft human-centric user experiences focused on engagement and conversion."
+    },
+    {
+     "q": "Why choose Cubix's user experience design services?",
+     "a": "By opting for Cubix’s UX design services, you’ll be able to leverage an award-winning blend of user insights, strategic vision, and our creative expertise. We have the teams, skills, resources, and capabilities to help you launch experiences that make an instant impact."
+    }
+   ]
+  }
+ ]
+}

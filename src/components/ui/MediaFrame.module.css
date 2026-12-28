@@ -1,0 +1,85 @@
+.frame {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: var(--media-ratio, 4 / 3);
+  border-radius: var(--media-radius, var(--radius-media));
+  background: var(--color-placeholder-a);
+  isolation: isolate;
+}
+
+.img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: var(--media-fit, cover);
+  object-position: var(--media-position, center);
+  transition:
+    transform var(--motion-duration-slow) var(--motion-ease-out),
+    opacity var(--motion-duration-base) var(--motion-ease-standard);
+}
+
+.loading .img {
+  opacity: 0;
+}
+
+/* Parent can opt in to zoom-on-hover with data-media-zoom on a hover target */
+[data-media-zoom]:hover .img,
+[data-media-zoom]:hover .placeholder {
+  transform: scale(1.04);
+}
+
+/* ---------- Generated placeholder */
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-4);
+  background:
+    radial-gradient(120% 80% at 20% 10%, var(--ph-1) 0%, transparent 60%),
+    radial-gradient(90% 90% at 90% 100%, var(--ph-2) 0%, transparent 55%),
+    linear-gradient(160deg, var(--color-placeholder-a), var(--color-placeholder-b));
+  transition: transform var(--motion-duration-slow) var(--motion-ease-out);
+}
+
+.placeholder::after {
+  /* faint grid gives a "designed" texture without an image */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--color-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-border) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+  pointer-events: none;
+}
+
+.warm {
+  --ph-1: rgb(43 101 245 / 0.28);
+  --ph-2: rgb(218 197 167 / 0.55);
+}
+.cool {
+  --ph-1: rgb(120 150 200 / 0.3);
+  --ph-2: rgb(200 210 220 / 0.4);
+}
+.accent {
+  --ph-1: rgb(47 107 255 / 0.55);
+  --ph-2: rgb(120 160 255 / 0.35);
+}
+.neutral {
+  --ph-1: rgb(255 255 255 / 0.25);
+  --ph-2: rgb(0 0 0 / 0.08);
+}
+
+.caption {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}

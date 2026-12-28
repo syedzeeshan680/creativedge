@@ -1,0 +1,42 @@
+.reveal {
+  opacity: 0;
+  transition:
+    opacity var(--motion-duration-reveal) var(--motion-ease-out),
+    transform var(--motion-duration-reveal) var(--motion-ease-out),
+    clip-path var(--motion-duration-reveal) var(--motion-ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.up {
+  transform: translateY(var(--motion-reveal-distance));
+}
+
+.fade {
+  transform: none;
+}
+
+.scale {
+  transform: scale(var(--motion-reveal-scale));
+}
+
+/* The clip lives on the children: a fully clipped target is never
+   reported as intersecting, so it would never reveal. */
+.mask {
+  opacity: 1;
+}
+
+.mask > * {
+  display: block;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path var(--motion-duration-reveal) var(--motion-ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.mask.visible > * {
+  clip-path: inset(0 0 0 0);
+}
+
+.visible {
+  opacity: 1;
+  transform: none;
+}

@@ -1,0 +1,116 @@
+{
+ "slug": "qoot",
+ "source": "https://www.cubix.co/work/qoot/",
+ "label": "Qoot",
+ "metaTitle": "Qoot - Food Delivery App - Cubic",
+ "description": "Cubix has developed an on-demand delivery app that hosts over 1000 restaurants in the neighborhood.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "On-Demand Food Delivery for Diverse Cuisines",
+   "text": [
+    "Food Delivery, Mobile Commerce"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Qoot is a leading food delivery mobile app developed by Cubix that facilitates ordering from over 1000 restaurants across multiple neighborhoods. With its intuitive interface, users can easily browse menus, track live order status, rate eateries and share food experiences.",
+    "The app allows convenient access to an extensive network of restaurants."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Quick food delivery at your fingertips",
+   "text": [
+    "Qoot revolutionizes food delivery with seamless ordering, live tracking, and quick payments. By simplifying food procurement, it saves time and brings delicious meals closer to users' fingertips, enhancing their dining experience.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Swift",
+    "Kotlin",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix faced the challenge of developing a sophisticated on-demand food delivery platform for Qoot, connecting users to over 1000 restaurants seamlessly, catering to modern food delivery needs."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Study current market trends, competitors and understand user pain points in food ordering and delivery.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Brainstorm innovative app features focusing on effortless navigation and interactions.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Craft intuitive interfaces and develop core functionalities as per agreed scope.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Validate features, performance, security and cross-platform compatibility.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Release initial version of Qoot app and continuously upgrade based on user feedback.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Seamless food ordering experience",
+   "text": [
+    "Qoot streamlined the food delivery process with an intuitive app interface for users to browse restaurants, view menus, and make secure payments within minutes. Key features:",
+    "Convenient Ordering: Quick search, detailed menus, favorites saving.",
+    "Real-time Tracking: Order status updates, accurate delivery times."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "A unique Approach to fulfilling cravings on the go",
+   "text": [
+    "Qoot revolutionized food delivery by allowing users to order mouthwatering meals from over 1000 restaurants within a city through a seamless mobile experience. Whether one wants to indulge in a late night craving or needs a quick meal between meetings, Qoot serves as the perfect solution."
+   ],
+   "label": "Solution"
+  },
+  {
+   "type": "text",
+   "heading": "Your ultimate App for food delivery on the run",
+   "text": [
+    "Qoot is a leading on-demand food delivery platform developed by Cubix that caters to the evolving needs of modern users. With just a few clicks, users can browse extensive menus, place food orders, track their deliveries and get delicious meals from favorite local eateries.",
+    "When Cubix partnered with Qoot, our team of experts worked seamlessly towards crafting an unparalleled platform for food delivery. We incorporated intuitive user interfaces enabling smooth search, menu navigation and live order tracking abilities on the app. Comprehensive testing was performed to ensure a streamlined experience for busy individuals to access delightful meals with ease."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Expanded restaurant partnerships with addition of 300+ new eateries",
+    "Swift and accurate delivery with an average time of under 30 minutes",
+    "Convenient and seamless experience encouraged repeat purchases",
+    "Improved service quality with 90% deliveries within estimated time"
+   ]
+  }
+ ]
+}

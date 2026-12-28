@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340" width="280" height="340" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="m1l8tc1u" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3a8a"/><stop offset="1" stop-color="#050a1e"/></linearGradient>
+  <radialGradient id="m1l8tc1ug" cx="0.75" cy="0.2" r="0.7"><stop offset="0" stop-color="rgb(120 160 255 / 0.55)"/><stop offset="1" stop-color="rgb(120 160 255 / 0.55)" stop-opacity="0"/></radialGradient></defs>
+  <rect width="280" height="340" fill="url(#m1l8tc1u)"/><rect width="280" height="340" fill="url(#m1l8tc1ug)" opacity="0.6"/>
+  <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="Zalando Sans, Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="101" font-weight="600" fill="#ffffff" letter-spacing="-1">KD</text>
+  <rect x="34" y="41" width="17" height="17" fill="#2b65f5"/>
+</svg>

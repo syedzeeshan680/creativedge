@@ -1,0 +1,42 @@
+{
+ "slug": "contact",
+ "source": "https://www.cubix.co/contact/",
+ "label": "Contact",
+ "metaTitle": "Contact Us | Cubix",
+ "description": "Get in touch with Cubix.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Our global office locations",
+   "text": [
+    "Find your team among 350 specialists in 4 offices from 3 countries."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Offices",
+   "heading": "Visit Our Offices",
+   "text": [
+    "Call 866-978-2220 or email info@cubix.co. We reply within one business day."
+   ],
+   "items": [
+    {
+     "title": "West Palm Beach",
+     "text": "560 Village Blvd., Suite 120 #3, West Palm Beach, FL-33409, United States"
+    },
+    {
+     "title": "Manchester",
+     "text": "73 Meadway, Bramhall Stockport, Manchester - SK7 1LX, United Kingdom"
+    },
+    {
+     "title": "Dubai",
+     "text": "IFZA Properties, DSO-IFZA, Dubai Silicon Oasis, DXB-75900, United Arab Emirates"
+    },
+    {
+     "title": "Karachi",
+     "text": "54C, Kashmir Road, Block 2, PECHS, Karachi, Sindh - 75400, Pakistan"
+    }
+   ]
+  }
+ ]
+}

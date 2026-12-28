@@ -1,0 +1,113 @@
+{
+ "slug": "micro-pets",
+ "source": "https://www.cubix.co/work/micro-pets/",
+ "label": "MicroPets",
+ "metaTitle": "MicroPets - NFT Based Game - Cubix",
+ "description": "Cubix partnered in game studies where, MicroPets is an NFT game based on a P2E model based on blockchain technology that brings immersive experiences.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Play-to-Earn Game with Pet NFTs Collections",
+   "text": [
+    "Video Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "MicroPets introduces an exhilarating play-to-earn adventure in the realm of NFTs. Set in a vibrant, 2D endless runner world, players engage with adorable pet characters, navigating through challenging obstacles and collecting rewards. Utilizing Unity and blockchain technology, MicroPets offers a compelling combination of engaging gameplay."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Engaging Gameplay in an NFT universe",
+   "text": [
+    "MicroPets brings an immersive gaming experience, blending the excitement of an endless runner with the innovation of NFTs. Players can collect, trade, and engage with a variety of NFT pets, each with unique characteristics and abilities.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "Node.js",
+    "JavaScript",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "A vibrant adventure with adorable NFT pets",
+   "text": [
+    "Step into the delightful world of MicroPets, where charming NFT pets lead you on a thrilling adventure. Navigate through vibrant landscapes, dodging obstacles and collecting tokens for rewards.",
+    "Interactive NFT ecosystem and engaging runner mechanics",
+    "More than just a runner game, MicroPets offers a rich NFT ecosystem. Breed, train, and evolve your pets while mastering challenging game mechanics."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Revolutionizing play-to-earn gaming with NFT integration",
+   "text": [
+    "MicroPets stands out as a pioneer in the play-to-earn genre, integrating NFTs seamlessly into gameplay. Dive into a world where gaming meets digital asset ownership and earnings.",
+    "MicroPets sets a new standard in the gaming industry by operating on a multi-chain platform, ensuring wider accessibility and player engagement."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Charm, challenge and cheer in the World of micropets",
+   "text": [
+    "MicroPets is a delightful fusion of fun and strategy. Key features include:"
+   ],
+   "tags": [
+    "Captivating 2D Endless Runner Gameplay",
+    "Diverse NFT Pet Collection and Trading",
+    "Rewarding Play-to-Earn Mechanics",
+    "Dynamic Obstacle Courses and Challenges",
+    "User-Friendly Interface for Broad Accessibility",
+    "Regular Updates and Community Events",
+    "In-Game Token Earnings and Economy",
+    "Expansion into the Metaverse and Beyond"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game assets",
+   "text": [
+    "Elevate your gaming experience with stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

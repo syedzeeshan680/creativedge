@@ -1,0 +1,154 @@
+/* [ LABEL /suffix ][▶]: the reference's signature button */
+.btn {
+  --bb-bg: var(--nav-cta-bg);
+  --bb-fg: var(--palette-paper-0);
+  --bb-suffix: rgb(255 255 255 / 0.6);
+  --bb-box-bg: var(--color-accent);
+  --bb-box-fg: var(--color-on-accent);
+
+  --bb-shadow: var(--btn-dark-shadow);
+  --bb-shadow-hover: var(--btn-dark-shadow), 0 0 0 1px rgb(120 160 255 / 0.25);
+
+  display: inline-flex;
+  align-items: stretch;
+  height: var(--block-btn-height);
+  text-align: left;
+  /* Soft-rounded with a rim highlight and glow (tokens "15b. Buttons") */
+  border-radius: var(--btn-radius);
+  overflow: hidden;
+  box-shadow: var(--bb-shadow);
+  transition:
+    transform var(--motion-duration-fast) var(--motion-ease-out),
+    box-shadow var(--motion-duration-base) var(--motion-ease-standard);
+}
+
+.btn:hover {
+  transform: translateY(var(--btn-lift));
+  box-shadow: var(--bb-shadow-hover);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.full {
+  display: flex;
+  width: 100%;
+}
+
+.label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-5);
+  background: var(--bb-bg);
+  color: var(--bb-fg);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    padding var(--motion-duration-base) var(--motion-ease-out),
+    background var(--motion-duration-base) var(--motion-ease-standard);
+}
+
+.suffix {
+  color: var(--bb-suffix);
+  font-weight: var(--fw-regular);
+}
+
+.box {
+  display: grid;
+  place-items: center;
+  width: var(--block-btn-height);
+  flex-shrink: 0;
+  background: var(--bb-box-bg);
+  color: var(--bb-box-fg);
+  transition: background var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+.box svg {
+  transition: transform var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.btn:hover .label {
+  padding-left: calc(var(--space-5) + var(--space-2));
+}
+
+.btn:hover .box svg {
+  transform: translateX(3px);
+}
+
+/* Variants */
+.light {
+  --bb-shadow: var(--btn-light-shadow);
+  --bb-shadow-hover: var(--btn-light-shadow), 0 0 0 1px rgb(43 101 245 / 0.2);
+  --bb-bg: var(--palette-paper-200);
+  --bb-fg: var(--palette-ink-900);
+  --bb-suffix: rgb(10 15 31 / 0.5);
+  --bb-box-bg: var(--palette-ink-900);
+  --bb-box-fg: var(--palette-paper-0);
+}
+
+.accent {
+  --bb-shadow: var(--btn-primary-shadow);
+  --bb-shadow-hover: var(--btn-primary-shadow-hover);
+  --bb-bg: var(--color-accent);
+  --bb-fg: var(--color-on-accent);
+  --bb-suffix: rgb(255 255 255 / 0.75);
+  --bb-box-bg: var(--palette-paper-0);
+  --bb-box-fg: var(--palette-ink-900);
+}
+
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+.btn:disabled .label {
+  opacity: 0.85;
+}
+
+/* Roll text */
+.roll {
+  position: relative;
+  display: inline-block;
+  min-width: 0;
+  /* One line tall: when the /suffix doesn't fit (narrow cards, phones)
+     it wraps onto a clipped second line instead of stretching the parent. */
+  height: calc(1em * var(--lh-snug));
+  overflow: hidden;
+  line-height: var(--lh-snug);
+}
+
+.rollInner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  transition: transform var(--motion-duration-base) var(--motion-ease-out);
+}
+
+.rollInner + .rollInner {
+  position: absolute;
+  inset: 0;
+  transform: translateY(110%);
+}
+
+.btn:hover .rollInner {
+  transform: translateY(-110%);
+}
+
+.btn:hover .rollInner + .rollInner {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .btn:hover,
+  .btn:active {
+    transform: none;
+  }
+}

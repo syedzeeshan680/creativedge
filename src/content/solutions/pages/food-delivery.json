@@ -1,0 +1,218 @@
+{
+ "slug": "food-delivery",
+ "source": null,
+ "label": "Food Delivery",
+ "metaTitle": "Food Delivery App Development Solution | Cubix",
+ "description": "Launch a branded food ordering and delivery platform with customer, restaurant, rider and admin apps that work as one system, from first order to final payout.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Food Delivery App Solution",
+   "text": [
+    "Launch a branded food ordering and delivery platform with customer, restaurant, rider and admin apps that work as one system, from first order to final payout."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Food Businesses",
+   "text": [
+    "Marketplace commissions, missed orders and slow riders eat into margins. A platform you own puts you back in control."
+   ],
+   "items": [
+    {
+     "title": "High Aggregator Commissions",
+     "text": "Take direct orders through your own branded apps and keep the margin that third-party marketplaces charge on every ticket."
+    },
+    {
+     "title": "Kitchen and Order Chaos",
+     "text": "Orders arrive in one queue with prep times, item notes and live status, so kitchens stop juggling tablets and phone calls."
+    },
+    {
+     "title": "Late, Untracked Deliveries",
+     "text": "Smart dispatch assigns the nearest free rider and customers follow the order on a live map until it reaches the door."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Four Connected Apps",
+   "text": [
+    "Every role gets a purpose-built app, all running on a single backend and data model."
+   ],
+   "items": [
+    {
+     "title": "Customer App",
+     "text": "Browse menus, customise items, reorder favourites, pay in-app and track the rider live, with ratings after every order."
+    },
+    {
+     "title": "Restaurant App",
+     "text": "Accept or reject orders, set prep times, manage menus, stock and opening hours, and see daily sales at a glance."
+    },
+    {
+     "title": "Rider App",
+     "text": "Receive nearby jobs, navigate with turn-by-turn routes, confirm pickup and drop-off, and track earnings and payouts."
+    },
+    {
+     "title": "Admin Panel",
+     "text": "Control restaurants, riders, zones, commissions, promotions, refunds and reports from one web dashboard."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Features That Drive Repeat Orders",
+   "text": [
+    "Built for speed at checkout and accuracy in the kitchen."
+   ],
+   "items": [
+    {
+     "title": "Ordering",
+     "list": [
+      "Menu with modifiers and add-ons",
+      "Scheduled and group orders",
+      "Saved addresses and one-tap reorder",
+      "Promo codes and loyalty points"
+     ]
+    },
+    {
+     "title": "Payments",
+     "list": [
+      "Cards, wallets and cash on delivery",
+      "Split bills and tips",
+      "Automated restaurant settlements",
+      "Refunds and dispute handling"
+     ]
+    },
+    {
+     "title": "Delivery",
+     "list": [
+      "Auto-assignment by distance and load",
+      "Live rider tracking",
+      "Delivery zones and surge fees",
+      "Proof of delivery photos"
+     ]
+    },
+    {
+     "title": "Growth",
+     "list": [
+      "Push and SMS campaigns",
+      "Ratings and reviews",
+      "Referral rewards",
+      "Sales and menu analytics"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How an Order Flows",
+   "text": [
+    "A simple, transparent path from craving to doorstep."
+   ],
+   "items": [
+    {
+     "title": "Order Placed",
+     "text": "The customer picks dishes, pays and confirms the delivery address in the app."
+    },
+    {
+     "title": "Restaurant Accepts",
+     "text": "The kitchen receives the ticket, confirms it and sets a preparation time."
+    },
+    {
+     "title": "Rider Assigned",
+     "text": "Dispatch picks the best nearby rider and shares pickup details instantly."
+    },
+    {
+     "title": "Live Tracking",
+     "text": "The customer sees each status update and the rider moving on the map."
+    },
+    {
+     "title": "Delivered and Rated",
+     "text": "Proof of delivery closes the order, payouts are logged and the customer leaves a rating."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Proven, scalable technology with the integrations a food platform needs on day one."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "Google Maps",
+    "Mapbox",
+    "Stripe",
+    "PayPal",
+    "Twilio",
+    "OneSignal",
+    "POS Integrations"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "What owning your delivery platform changes for the business."
+   ],
+   "items": [
+    {
+     "title": "Higher Margin per Order",
+     "text": "Direct ordering removes per-order marketplace fees on every customer you move to your own app."
+    },
+    {
+     "title": "Own Your Customer Data",
+     "text": "Order history and preferences stay with you, powering targeted offers and loyalty."
+    },
+    {
+     "title": "Faster Deliveries",
+     "text": "Smarter dispatch and routing shorten delivery times and reduce cold-food complaints."
+    },
+    {
+     "title": "Room to Scale",
+     "text": "Add restaurants, cities and cloud kitchens without rebuilding the platform."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Answers to the questions restaurant groups and founders ask us most."
+   ],
+   "items": [
+    {
+     "q": "Can it work for a single restaurant chain and a multi-vendor marketplace?",
+     "a": "Yes. The same platform can run as a single-brand ordering system or as a marketplace with many restaurants, commissions and payouts."
+    },
+    {
+     "q": "Can we connect our existing POS?",
+     "a": "Yes. We integrate with your POS or kitchen display system so orders flow straight to the kitchen without re-typing."
+    },
+    {
+     "q": "Do you build both iOS and Android apps?",
+     "a": "Yes. Customer, restaurant and rider apps ship on both platforms, with a web admin panel for operations."
+    },
+    {
+     "q": "Can we start small and add features later?",
+     "a": "Yes. Most clients launch with a focused MVP and add loyalty, subscriptions or new cities in later phases."
+    }
+   ]
+  }
+ ]
+}

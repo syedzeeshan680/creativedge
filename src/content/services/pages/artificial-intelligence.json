@@ -1,0 +1,293 @@
+{
+ "slug": "artificial-intelligence",
+ "source": "https://www.cubix.co/artificial-intelligence/",
+ "label": "AI Development",
+ "metaTitle": "AI Development Services - Artificial Intelligence Company",
+ "description": "We offer artificial intelligence services to reinvent your business processes, create interactive experience, and unlock the potential of your business's data.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Artificial Intelligence Development Services",
+   "text": [
+    "At Cubix, we deliver AI solutions that help your business grow and run more efficiently. Our team is here to help you use AI to improve your operations and stay ahead in the market."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Why Choose Cubix for AI Development?",
+   "text": [
+    "Our experience and skills in AI allow us to create custom solutions that meet your business needs."
+   ],
+   "tags": [
+    "15+ years of experience",
+    "600+ projects for global brands",
+    "350+ skilled designers and developers",
+    "Fast, efficient, and scalable AI development",
+    "User-centered design approach",
+    "Dart",
+    "ionic",
+    "JavaScript",
+    "React",
+    "Flutter",
+    "Xamarin",
+    "Unity",
+    "Hive",
+    "C Sharp"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Enhanced Development Services",
+   "text": [
+    "At Cubix, we go beyond specific use cases to offer comprehensive software development services to meet your specific business needs."
+   ],
+   "items": [
+    {
+     "title": "Software Development",
+     "text": "Cubix crafts custom software solutions that integrate seamlessly with AI technologies, ensuring your business applications are robust, scalable, and future-ready."
+    },
+    {
+     "title": "Machine Learning Development",
+     "text": "Enhance your AI strategy with Cubix's machine learning services, creating predictive models and intelligent systems to drive decision-making and operational efficiency."
+    },
+    {
+     "title": "Big Data Development",
+     "text": "Leverage Cubix's expertise in big data to process vast amounts of information, uncovering actionable insights that fuel tomorrow's innovation."
+    },
+    {
+     "title": "MVP Development",
+     "text": "Accelerate go-to-market strategy with Cubix's MVP development and create AI products to be tested, iterated on, and brought to value quickly."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our AI Development Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Generative AI",
+     "text": "Automate your workflows and enhance user engagement with our advanced Generative AI solutions."
+    },
+    {
+     "title": "Smart AI Assistant",
+     "text": "Boost productivity and customer satisfaction with intelligent AI assistants customized for your business."
+    },
+    {
+     "title": "AI Model Fine-tuning",
+     "text": "Optimize your existing AI models with the latest algorithms and expansive datasets."
+    },
+    {
+     "title": "Natural Language Processing (LLM)",
+     "text": "Improve accuracy and outcomes with AI systems that learn and adapt from data."
+    },
+    {
+     "title": "Automated Optimization",
+     "text": "Streamline processes and resource allocation through AI-powered automation."
+    },
+    {
+     "title": "Custom AI App Development",
+     "text": "Develop AI-powered applications to solve specific business challenges."
+    },
+    {
+     "title": "AI Integration",
+     "text": "Integrate AI capabilities into your existing processes to drive innovation."
+    },
+    {
+     "title": "Deep Learning",
+     "text": "Uncover complex patterns and trends with advanced deep-learning models."
+    },
+    {
+     "title": "Machine Learning",
+     "text": "Extract valuable insights and predictions from your data to drive growth."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Benefits of Our AI Solutions",
+   "text": [],
+   "items": [
+    {
+     "title": "Future-ready",
+     "text": "Stay ahead with AI solutions designed to adapt to your needs."
+    },
+    {
+     "title": "Scalability",
+     "text": "Easily scale your operations with AI solutions built to handle growth."
+    },
+    {
+     "title": "Efficiency",
+     "text": "Automate tasks and streamline processes, allowing your team to focus on more important activities."
+    },
+    {
+     "title": "Customization",
+     "text": "Tailor AI solutions to address your unique challenges and goals."
+    },
+    {
+     "title": "Support",
+     "text": "Enjoy peace of mind with dedicated support services ensuring optimal performance."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our proven Approach",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery Phase",
+     "text": "We assess your needs and define the project scope to understand how AI can help your business.",
+     "num": "01"
+    },
+    {
+     "title": "Planning Stage",
+     "text": "We create actionable strategies for AI development based on your project scope and vision.",
+     "num": "02"
+    },
+    {
+     "title": "AI Development",
+     "text": "We follow an agile development approach to achieve your AI goals, from integrating AI features to building stand-alone products.",
+     "num": "03"
+    },
+    {
+     "title": "Testing and Deployment",
+     "text": "We test your AI solutions’ functionality, accuracy, and responsiveness, providing comprehensive documentation before deployment.",
+     "num": "04"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "Our support services include updating your AI models with new datasets and ensuring continuous improvement and optimization.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Our expertise in AI applications",
+   "text": [],
+   "tags": [
+    "Payment apps",
+    "Banking apps",
+    "mCommerce apps and marketplaces",
+    "Healthcare apps",
+    "Productivity and collaboration apps",
+    "Messaging and VoIP apps",
+    "Fitness and wellness apps",
+    "Entertainment apps",
+    "Dating apps",
+    "Enterprise apps",
+    "Supply chain management apps",
+    "Booking and ticketing apps"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "slug": "preopapp-kids-pediatric-surgery-app",
+ "source": "https://www.cubix.co/work/preopapp-kids-pediatric-surgery-app/",
+ "label": "PreOpApp™ Kids",
+ "metaTitle": "PreOpApp™ Kids for Pediatric Surgery Preparation",
+ "description": "Discover PreOpApp™ Kids, an interactive mobile app helping children and families prepare for pediatric surgery through games, education, and supportive guidance.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+   "text": [
+    "Education"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Dr. Lauren Welsh, a pediatric anesthesiologist and Founder of PreOpApp™ Kids, envisioned a digital preoperative platform to reduce fear and improve the surgical experience for children and families. Cubix translated this vision into a mobile app that supports pediatric preparation and caregivers throughout the journey."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Making pediatric surgery simple and stress-free",
+   "text": [
+    "PreOpApp™ Kids enhances the pre-surgery experience for children and caregivers through structured, guideline-based reminders, interactive child-focused games, and supportive educational content. It helps families prepare with clarity and confidence while introducing innovative digital tools that assist clinicians in pediatric anesthesia care.",
+    "Project duration: 6 Months"
+   ],
+   "tags": [
+    "JavaScript",
+    "Node.js",
+    "MongoDB",
+    "Unity"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Challenges We Encountered",
+   "text": [
+    "Cubix developed PreOpApp™ Kids over 6 months, addressing two key challenges. First, adapting Unity, originally built for gaming applications, into a pediatric peroperative care environment while ensuring clinically appropriate interactions aligned with pediatric anesthesia workflows. Second, delivering a stable, cross-platform experience with high usability for pediatric patients, caregivers, and clinical stakeholders."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "Our Development Approach",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Requirement Analysis",
+     "text": "We began by defining Dr. Lauren Welsh’s clinical vision through detailed consultations, workflow mapping, and planning sessions. This helped us understand pediatric preoperative pathways, caregiver concerns, anxiety factors, and align clear, patient-centered design goals.",
+     "num": "01"
+    },
+    {
+     "title": "Designing with Empathy",
+     "text": "We designed every interface with empathy, focusing on child-friendly, engaging experiences while ensuring caregivers could navigate easily. Iterative prototypes were refined to balance emotional comfort, clarity, usability, and clinically appropriate interaction design outcomes.",
+     "num": "02"
+    },
+    {
+     "title": "Adapting Technology",
+     "text": "Using Unity, originally built for gaming, we developed interactive modules for pediatric healthcare use. Each feature was designed for safety, responsiveness, and engagement while maintaining clinical appropriateness, performance stability, and usability across devices.",
+     "num": "03"
+    },
+    {
+     "title": "Iterative Testing",
+     "text": "We conducted extensive usability and reliability testing across devices, incorporating continuous feedback at every stage. This helped refine functionality, reduce friction, and ensure consistent, smooth performance for both children and caregivers in real-world use cases.",
+     "num": "04"
+    },
+    {
+     "title": "Seamless Launch & Ongoing Support",
+     "text": "The application was deployed with strict quality standards and stability checks. Post-launch monitoring and updates ensure reliability, supporting children, caregivers, and clinicians through continuous improvements, issue resolution, and sustained performance optimization.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Enhancing pediatric care through thoughtful design",
+   "text": [
+    "PreOpApp™ Kids uses intuitive design and child-focused interactive experiences to make pediatric surgery preparation more approachable and supportive for children and their families.",
+    "Interactive games introduce children to the hospital environment while encouraging calmness and emotional reassurance through playful activities.",
+    "Friendly characters like Little Hottie™, a goldfish, and a cuddly sheep provide comfort and supportive guidance throughout the preparation experience.",
+    "Audiovisual storytelling helps children understand the preoperative process in a clear, engaging way, supporting confidence, preparation, and emotional comfort."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Design that drives better care",
+     "text": "From navigation to user interactions, every aspect of PreOpApp™ Kids was designed to improve clarity, encourage engagement, and create a supportive experience for children, families, and clinicians. The result is a seamless experience that helps make pediatric preoperative preparation more approachable for children and families."
+    },
+    {
+     "title": "Preopapp™ kids – Supporting pediatric surgery preparation",
+     "text": "PreOpApp™ Kids is a mobile application designed to make the pre-surgery experience less stressful for children and caregivers. Available on iOS and Android, it provides interactive games, audiovisual storybooks, and educational content that help children understand hospital procedures, reduce anxiety, and build confidence before surgery. The Kid Zone offers playful, age-appropriate activities, while the Guardian Zone provides structured guidance, educational resources, and preparation support for caregivers. Key features include a Fasting Alert System (FAS) and NPO reminders with automated notifications, secure onboarding with login and session management, and an intuitive dual-zone interface focused on usability, accessibility, and a supportive pediatric preoperative experience."
+    }
+   ]
+  },
+  {
+   "label": "Challenge",
+   "type": "text",
+   "heading": "Overcoming Challenges to deliver a seamless experience",
+   "text": [
+    "During development, our team focused on delivering a responsive and engaging mobile experience while maintaining reliability across devices. One of the key challenges involved ensuring notifications and preparation reminders remained consistent and dependable during active user engagement. Through thoughtful planning, careful coordination, and thorough testing, we delivered an application that supports uninterrupted preparation experiences for children and caregivers.",
+    "This approach enabled personalized experiences, smooth interactions, and reliable progress tracking while helping families feel more informed and supported throughout the preoperative journey."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Delivered a fully functional mobile application that successfully achieved all project goals and requirements.",
+    "Developed a secure onboarding experience with signup, login, and session management functionality.",
+    "Created an intuitive dual-zone experience, including Kid Zone and Guardian Zone interfaces, for easy navigation and engagement.",
+    "Introduced interactive Kid Zone experiences, including games, animated books, and engaging educational content designed to support learning and emotional preparation."
+   ]
+  }
+ ]
+}

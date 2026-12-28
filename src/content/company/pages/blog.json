@@ -1,0 +1,83 @@
+{
+ "slug": "blog",
+ "source": "https://www.cubix.co/blog/",
+ "label": "Blog",
+ "metaTitle": "Blog | Cubix",
+ "description": "Blog Cubix -",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Insights on Software, Apps, AI & Games",
+   "text": [
+    "Ideas, guides and opinions from the Cubix team on building digital products."
+   ]
+  },
+  {
+   "type": "links",
+   "label": "Blog",
+   "heading": "Latest Articles",
+   "items": [
+    {
+     "title": "What Features Should Hospital Management Software Include?",
+     "text": "Software · By Shoaib Abdul Ghaffar · December 14, 2026",
+     "href": "https://www.cubix.co/blog/hospital-management-software-features/"
+    },
+    {
+     "title": "Pragmatic AI Implementation Strategy: Start With the Problem, Not the Model",
+     "text": "AI · By Umair Ahmed · December 14, 2026",
+     "href": "https://www.cubix.co/blog/pragmatic-ai-implementation-strategy/"
+    },
+    {
+     "title": "Game Development Mistakes Founders Make (and How to Avoid Them in 2027)",
+     "text": "Games · By Fazal Hayat · December 14, 2026",
+     "href": "https://www.cubix.co/blog/game-development-mistakes-founders-make/"
+    },
+    {
+     "title": "Onshore vs Offshore Game Development: US Cost & Risk",
+     "text": "Games · By Jaseem Warsi · December 14, 2026",
+     "href": "https://www.cubix.co/blog/onshore-vs-offshore-game-development/"
+    },
+    {
+     "title": "How to Build Fleet Management Software in 2027: Features, Tech Stack, Cost and Build vs Buy",
+     "text": "Software · By Kashif Khatri · December 14, 2026",
+     "href": "https://www.cubix.co/blog/build-successful-fleet-management-solutions/"
+    },
+    {
+     "title": "What Is the Difference Between EHR and EMR?",
+     "text": "Software · By Shoaib Abdul Ghaffar · December 11, 2026",
+     "href": "https://www.cubix.co/blog/ehr-vs-emr/"
+    },
+    {
+     "title": "Mobile App Accessibility: iOS, Android, and WCAG Guide",
+     "text": "Apps · By Kashif Khatri · December 11, 2026",
+     "href": "https://www.cubix.co/blog/mobile-app-accessibility/"
+    },
+    {
+     "title": "How to Build a Pregnancy Tracking App Like Ovia in 2027: Features, Cost and Compliance",
+     "text": "Apps · By Mehran Khan · December 11, 2026",
+     "href": "https://www.cubix.co/blog/build-a-pregnancy-tracking-app-like-ovia/"
+    },
+    {
+     "title": "Why AI Governance Is Now an Essential Skill for Software Engineering Teams",
+     "text": "AI / Software · By Shoaib Abdul Ghaffar · December 11, 2026",
+     "href": "https://www.cubix.co/blog/why-ai-governance-is-now-an-essential-skill/"
+    },
+    {
+     "title": "AI Isn’t Replacing Developers. It’s Changing The Skills They Need",
+     "text": "AI · By Salman Lakhani · December 11, 2026",
+     "href": "https://www.cubix.co/blog/ai-isnt-replacing-developers-skills/"
+    },
+    {
+     "title": "Best Open Source LLMs for Code Generation in 2027",
+     "text": "AI · By Kashif Khatri · December 11, 2026",
+     "href": "https://www.cubix.co/blog/best-open-source-llms-for-code-generation/"
+    },
+    {
+     "title": "Questions to Ask a Studio About Backend & Server Experience",
+     "text": "Games · By Fazal Hayat · December 11, 2026",
+     "href": "https://www.cubix.co/blog/questions-to-ask-a-backend-development-company/"
+    }
+   ]
+  }
+ ]
+}

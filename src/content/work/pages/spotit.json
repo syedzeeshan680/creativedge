@@ -1,0 +1,118 @@
+{
+ "slug": "spotit",
+ "source": "https://www.cubix.co/work/spotit/",
+ "label": "SpotIT",
+ "metaTitle": "SpotIT - Transportation App - Cubix",
+ "description": "Cubix has developed applications like SpotIT to facilitate the driver and parking person to find a perfect slot for hassle-free parking.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Space Rental Platform for Hassle-Free Parking",
+   "text": [
+    "Transportation, Travel & Tourism"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "SpotIT is a revolutionary platform that connects parking spot owners with seekers for hassle-free parking. It offers a seamless marketplace for owners to list and rent their spots while providing convenience to drivers looking for parking near destinations.",
+    "The app offers intuitive features like real-time spot availability, bookings, and payments."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "A hassle-free parking experience starts here",
+   "text": [
+    "Acknowledging parking challenges faced by drivers daily, SpotIT seamlessly connects them to available spots posted by verified owners. The app displays all spots by address, pricing and availability for easy discovery. With just a few taps, drivers can view real-time availability, book verified spots, pay securely in-app and receive confirmation.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "Node.js",
+    "JavaScript",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix faced the challenge of creating a seamless peer-to-peer marketplace connecting parking spot owners and seekers worldwide while ensuring a hassle-free experience for all."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis",
+     "text": "Conducted interviews and surveys to understand parking pain-points and preferences of target users",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization",
+     "text": "Brainstormed innovative solutions to streamline the rental process via a dedicated mobile app",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Crafted intuitive interfaces prioritizing ease of use, discoverability and seamless transactions",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "Performed extensive testing across platforms and locations to ensure stability and security",
+     "num": "04"
+    },
+    {
+     "title": "Deployment",
+     "text": "Gradually launched the app in high density areas to refine based on real-time market feedback",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "label": "Solution",
+   "type": "text",
+   "heading": "Your go-to solution to an Everyday parking hassle",
+   "text": [
+    "SpotIT's user-centric design focuses on crafting an optimized interactive experience for convenience and simplicity with intuitive features. Key features include:",
+    "Intuitive Search & Filters: Drivers can efficiently explore nearby available spots by location, price and amenities",
+    "Real-Time Availability: The app indicates accurate spot vacancy status to book with confidence",
+    "Secure Payments: Seamless in-app payments protect financial data for driver and owner trust"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your ultimate place for hassle-free parking",
+   "text": [
+    "SpotIT strives to eliminate the everyday frustrations of parking by seamlessly connecting drivers to available spots through an innovative peer-to-peer platform. Whether running errands around the city or traveling to a new town for work, SpotIT offers a convenient solution to reserve parking without obstacles.",
+    "At Cubix, we recognized the pain points surrounding parking access. Our experts envisioned SpotIT as a revolutionary digital remedy that empowers both parking providers and motorists. Through meticulous design and development, we materialized SpotIT into an intuitive marketplace that simplifies the parking process from any location.",
+    "Working closely with the client, Cubix's strategic support has allowed ongoing refinement of SpotIT as a leading solution."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Project results",
+   "text": [
+    "Verified over 500,000 spot owners and renters on the platform",
+    "Secured partnerships covering cities across US, Canada and Mexico"
+   ],
+   "items": [
+    {
+     "title": "Implemented subscription plans benefiting frequent users",
+     "text": "Attained 4.7 user rating backed by 20k+ app ratings and reviews"
+    },
+    {
+     "title": "Ongoing innovations like EV parking and integrated payments",
+     "text": "Recognized amongst top parking apps by tech journals globally"
+    }
+   ]
+  }
+ ]
+}

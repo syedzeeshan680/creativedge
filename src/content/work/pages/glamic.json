@@ -1,0 +1,118 @@
+{
+ "slug": "glamic",
+ "source": "https://www.cubix.co/work/glamic/",
+ "label": "Glamic",
+ "metaTitle": "Glamic - Beauty Booking App - Cubix",
+ "description": "Cubix developed the Glamic app, allowing users to easily book and receive beauty services while providing stylists and salons a platform to showcase their work.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Social Networking App for Beauty Professionals",
+   "text": [
+    "Lifestyle, Beauty Services"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Glamic redefines beauty service experiences by connecting freelance beauty professionals with clients. With real-time chat, diverse payment options, and an all-encompassing admin panel, Glamic simplifies beauty service management for both providers and clients."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Seamless beauty Services at Your fingertips",
+   "text": [
+    "Glamic offers a seamless connection between beauty professionals and clients through an intuitive platform. Users can effortlessly browse profiles of local experts showcasing credentials, specializations and galleries. Detailed treatment descriptions, ratings and reviews empower informed choices for makeup, hair, nails and more.",
+    "Project duration: 6 Months"
+   ],
+   "tags": [
+    "JavaScript",
+    "React Native",
+    "Node.js",
+    "PostgreSQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Challenges included privacy, time zones, and financial transactions. The goal was to provide a secure platform for beauty service bookings, enhancing user experience."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Understanding Requirements:",
+     "text": "Comprehensive analysis of Glamic's vision and user needs",
+     "num": "01"
+    },
+    {
+     "title": "Strategic Planning:",
+     "text": "Mapping out a detailed development roadmap, focusing on native app performance",
+     "num": "02"
+    },
+    {
+     "title": "Interactive Design:",
+     "text": "Creating an engaging and user-friendly interface, ensuring easy navigation",
+     "num": "03"
+    },
+    {
+     "title": "Robust Development:",
+     "text": "Implementing front-end and back-end solutions using React Native and Node.js",
+     "num": "04"
+    },
+    {
+     "title": "Quality Assurance:",
+     "text": "Rigorous testing to ensure a flawless user experience",
+     "num": "05"
+    },
+    {
+     "title": "Successful Launch:",
+     "text": "Deploying the app on both Android and iOS platforms",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Tailored beauty experiences with advanced Features",
+   "text": [
+    "Cubix designed Glamic to offer users an unparalleled beauty service experience through innovative features seamlessly integrated into an intuitive interface. Here are some reasons to use Glamic app:",
+    "Intuitive Booking: Quick service booking made easy with intuitive UI.",
+    "Professional Profiles: Vetted profiles with skills and certifications.",
+    "Secure Payments: Reliable payment options with amazing reward system."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "On-demand beauty experiences reinvented",
+   "text": [
+    "Glamic's on-demand platform allows users to browse professionals, book appointments, and indulge in top-quality treatments from the comfort of their homes."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Shaping personal care with beauty Experts",
+   "text": [
+    "Glamic is reimagining the personal care experience. Developed by Cubix, Glamic has revolutionized the way individuals access lifestyle services through its seamless booking functionality and expansive professional database.",
+    "With a focus on intuitive design, Glamic offers a smooth interface that motivates exploration and discovery. Our talented designers worked diligently to ensure the app remains a best-in-class solution. Our partnership with Glamic involves incorporating new features that enrich the user experience. From browsing profiles to managing bookings, Glamic creates a world where self-care is effortless.",
+    "Cubix's strategic support perfectly complements Glamic's vision of empowering professionals while allowing clients to indulge in high-quality treatments anywhere, anytime."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Implementation of a robust admin panel for seamless operation"
+   ]
+  }
+ ]
+}

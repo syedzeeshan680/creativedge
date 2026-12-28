@@ -1,0 +1,13 @@
+.loading {
+  min-height: 100svh;
+  background: var(--color-bg);
+}
+
+.notFound {
+  min-height: 80svh;
+  padding-top: calc(var(--nav-height) + var(--space-10));
+}
+
+.notFound :global(.container) > * + * {
+  margin-top: var(--space-7);
+}

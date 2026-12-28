@@ -1,0 +1,120 @@
+{
+ "slug": "hictic",
+ "source": "https://www.cubix.co/work/hictic/",
+ "label": "HicTic",
+ "metaTitle": "HicTic - Marketing & Advertising Platform - Cubix",
+ "description": "Cubix has developed the brands and companies to expand the market for the product and spread the word among potential buyers.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Social Sharing & Marketing Platform for Brands",
+   "text": [
+    "Marketing, Advertising"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "HicTic is an innovative advertisement platform that offers brands an engaging alternative to promote products and services. By leveraging the mobile interface, franchises can launch interactive campaigns featuring gameplay rewards to captivate target audiences."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "User-Centric Success with gamified Engagement",
+   "text": [
+    "Engage users effectively with interactive games, driving lasting results through incentivized campaigns. Tailored titles and rewards motivate participation, fostering a community that shares successes and boosts brand visibility.\"",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "JavaScript",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix's Challenge was to transform brand marketing with an interactive mobile platform to empower businesses in launching innovative promotions."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "",
+     "num": "01"
+    },
+    {
+     "title": "Strategic Planning:",
+     "text": "Mapping out a detailed development roadmap, focusing on native app performance",
+     "num": "02"
+    },
+    {
+     "title": "Interactive Design:",
+     "text": "Creating an engaging and user-friendly interface, ensuring easy navigation",
+     "num": "03"
+    },
+    {
+     "title": "Robust Development:",
+     "text": "Implementing front-end and back-end solutions using React Native and Node.js",
+     "num": "04"
+    },
+    {
+     "title": "Quality Assurance:",
+     "text": "Rigorous testing to ensure a flawless user experience",
+     "num": "05"
+    },
+    {
+     "title": "Successful Launch::",
+     "text": "Deploying the app on both Android and iOS platforms",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empowering Engagement through novel interactions",
+   "text": [
+    "Cubix's approach to designing the HicTic app revolves around incentivizing exploration and participation. Key features include:",
+    "Profile Creation: Personalized accounts enable rewards redemption.",
+    "Notification Subscriptions: Alerts keep members updated on deals.",
+    "Intuitive Search Filters: Save time with convenient browsing."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Rewards to drive User Engagement",
+   "text": [
+    "Cubix empowered Hectic to drive engagement with interactive games and attractive prizes, fostering participation and spreading brand messaging effectively."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Ultimate App for interactive brand Building",
+   "text": [
+    "HicTic delivers an innovative alternative to traditional advertising by marrying promotional campaigns with gamified rewards. Interactive mini-games reward players with coupons or cashbacks redeemable with friends, driving engagement for brands. Seeking to revolutionize marketing, HicTic owners approached Cubix with their vision.",
+    "Our experts crafted an integrated platform streamlining administrative workflows while comprehensively addressing health assurances amid new realities. Intuitive interfaces unlocked remote productivity for all stakeholders. At Cubix, we remain committed to progress through purposeful technologies. HicTic signifies collaborating to empower businesses adapting strategically through thoughtful solutions."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Over 500% growth in user base within the first 6 months of launch",
+    "Strong customer retention indicated by high campaign participation rates",
+    "Successful monetization through in-app purchase of bonus rewards",
+    "Actionable insights for advertisers from embedded analytics dashboard"
+   ]
+  }
+ ]
+}

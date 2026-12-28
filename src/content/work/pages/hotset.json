@@ -1,0 +1,120 @@
+{
+ "slug": "hotset",
+ "source": "https://www.cubix.co/work/hotset/",
+ "label": "HotSet",
+ "metaTitle": "HotSet - Digital Solutions App - Cubix",
+ "description": "Cubix collaborated with HotSet in some case studies to offer digital solutions to the filing production houses when they need help.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Production Management Platform for Creative Heads",
+   "text": [
+    "Entertainment, Technology"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "HotSet is a digital solution catering to the specific needs of filming production houses. The app assists with streamlining on-set administration, staff responsibilities, and ensuring health safety compliance amid pandemic challenges.",
+    "Multiple features integrated into an intuitive mobile interface aid with tasks including contactless communication."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Comprehensive covid Compliance",
+   "text": [
+    "Acknowledging the imperative of accessible health safeguards, HotSet connects production teams with care. The app accommodates pre-screening forms, vaccination logs, and contact tracing - securely monitored by designated officers. Virtual item distribution, digital communications, and work duration monitoring further establish contactless workflows",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "JavaScript",
+    "Node.js",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "We faced the challenge of building an effective solution for filming production operations safely amid pandemic disruptions. The goal was to develop a secure app allowing remote on-set interactions"
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Conduct user research to understand production needs and feature preferences.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Brainstorm innovative ideas for health tracking, task management and contactless communication.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Develop intuitive interfaces focusing on usability, safety assurance and coordination from anywhere.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Perform rigorous testing to ensure smooth and reliable performance.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch the HotSet app, adhering to required privacy guidelines and protocols.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Streamline Production operations",
+   "text": [
+    "HotSet's design aims to empower dispersed production collaboration through an engaging experience. Key Features include:",
+    "Real-time alerts keep administrators informed of new submissions",
+    "Consolidated control centers provide oversight across teams and tasks",
+    "Provides centralized real-time visibility and controls over entire team"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Streamlining contactless Productions remotely",
+   "text": [
+    "Through its specially tailored solutions, HotSet leverages technology to remove physical barriers inherent to production operations—enabling contactless filming without compromise to collaborative efforts."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your ultimate App for covid-safe Productions",
+   "text": [
+    "HotSet revolutionizes filming operations with an integrated platform streamlining administrative and health requirements digitally. Securing production continuity, HotSet facilitates virtual collaboration through contactless workflows that foster efficiency while promoting safety of cast and crew.",
+    "Cubix partnered with HotSet team seeking seamless resumption of projects within new operational paradigms. Our expertise cultivated an all-in-one solution centralizing essential functions through one unified portal. CEO Jackie Dallas, an esteemed industry advocate, voiced approval for the care taken ensuring user experience conformed to paramount health protocols aligned with ongoing success of productions."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Project results",
+   "text": [],
+   "tags": [
+    "Streamlined administrative workflows",
+    "Optimized production tracking capabilities",
+    "Comprehensive health protocols adherence",
+    "Contactless collaboration sans physical barriers",
+    "Centralized operations management interface",
+    "Productive remote casting and screening",
+    "Activity documentation supporting contact tracing",
+    "Intuitive mobile access empowering flexibility"
+   ]
+  }
+ ]
+}

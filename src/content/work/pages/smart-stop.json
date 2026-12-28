@@ -1,0 +1,102 @@
+{
+ "slug": "smart-stop",
+ "source": "https://www.cubix.co/work/smart-stop/",
+ "label": "Smart Stop",
+ "metaTitle": "Smart Stop - Parental control App - Cubix",
+ "description": "Cubix has collaborated  in some case studies where apps were created for applications like Smart Stop.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Safety Commute Management App for School Children",
+   "text": [
+    "Safety, Parental Control"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Cubix presents Smart Stop, a revolutionary app designed to secure school children's daily commutes. This innovation redefines parental peace of mind by offering real-time tracking of school buses."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Enhanced children safety with smart tracking",
+   "text": [
+    "Smart Stop is a pioneering safety solution for parents, enabling live tracking of school-going children. It ensures high-end safety by allowing parents to monitor their children's journey from school to home, guaranteeing a secure, worry-free experience.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "Node.js"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The primary challenge for Cubix in designing a user-friendly app was to ensure the safety of children during their school commutes, providing parents with real-time updates and peace of mind."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Understand parental concerns and technical requirements for a tracking solution.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Ideate features that enhance child safety and parental peace of mind.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Create an intuitive app prioritizing quick access to children's location and bus details.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Ensure accurate tracking and reliable notifications for seamless parental monitoring.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch the app on various platforms, focusing on accessibility and ease of use.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Pioneering child safety through innovation",
+   "text": [
+    "Cubix’s Smart Stop app introduces a seamless blend of safety and technology, advanced features, and instant notifications for a comprehensive child safety solution.",
+    "Intuitive Tracking: Easily navigates real-time child & bus location.",
+    "Multi-Child Monitoring: Track multiple children with a single account.",
+    "Safety Notifications: Alerts for pickups, drop-offs, and bus changes."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Securing children & Connected families",
+   "text": [
+    "Smart Stop empowers families by offering a secure platform for tracking school commutes and allows them to collaborate closely for children's safety without compromising personal info or privacy."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Guardian of Your child's commute",
+   "text": [
+    "Smart Stop by Cubix is dedicated to transforming the way parents monitor their children’s school commutes. With a focus on security and ease of use, Smart Stop allows parents to track their child's school bus in real time, ensuring their safety from departure to arrival. The app supports multiple profiles for family convenience, simplifies the signup process, and provides essential bus details and live tracking features.",
+    "By prioritizing the safety and security of school-going children, Smart Stop addresses parental concerns with a reliable, user-friendly solution. Our commitment to excellence is evident in the meticulous design and development of Smart Stop, reflecting our dedication to making daily commutes safe and stress-free for families worldwide."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "domino-earning-world",
+ "source": "https://www.cubix.co/work/domino-earning-world/",
+ "label": "Domino Earning World",
+ "metaTitle": "DEW - Domino NFT Game - Cubix",
+ "description": "Cubix has developed Domino Earning World, which is a decentralized blockchain-based gaming platform that will expand their dominos in a virtual world.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Blockchain Based Dominoes Board Game",
+   "text": [
+    "Video Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "Domino Earning World takes the world of dominoes to new heights with its immersive gameplay experience. Players strategically build and expand their dominos in a virtual world, competing against opponents in intense PvP battles. Domino Earning World (DEW) has become a sensation, captivating players and redefining the concept of domino gaming."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Experience the evolution of domino Gameplay",
+   "text": [
+    "Master the art of dominoes in DEW's diverse game modes, each presenting unique challenges that test your strategic thinking and domino-playing skills. Whether a seasoned pro or a novice, DEW offers captivating gameplay that keeps you on the edge. Unleash your creativity and bring your in-game character to life with DEW's advanced avatar creator.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "React",
+    "Node.js",
+    "Nakama",
+    "JavaScript",
+    "TypeScript",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "The modern evolution of classic Domino gaming",
+   "text": [
+    "Witness the evolution of domino gaming in DEW! Embrace a new era where classic gameplay intertwines to set the stage for memorable experiences.",
+    "Redefine domino gaming with Customizable avatars",
+    "Enter a new era of avatar creation in DEW, where players redefine personalities by crafting distinct avatars that embody their individuality."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Scholarships Inspiring greatness",
+   "text": [
+    "DEW's scholarship system empowers aspiring strategists, offering inspiring opportunities and recognition that fuel passion for the game."
+   ],
+   "tags": [
+    "Collaborative Ideation with Stakeholders",
+    "Meticulous Design and Development",
+    "Innovative NFT Integration",
+    "Seamless Multiplatform Deployment"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The art and strategy of Domino Earning World",
+   "text": [
+    "DEW transports players into a captivating world of dominoes with customizable avatars and real-world rewards. Discover its extraordinary attributes:"
+   ],
+   "tags": [
+    "Skill 2 Earn concept for real-world rewards",
+    "Metaverse with diverse skill games",
+    "Six different game modes",
+    "Fully customizable avatar creator",
+    "Integration of various market niches",
+    "Unique in-game character customization"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Game Assets",
+     "text": "Elevate your gaming experience with stunning and diverse collection of meticulously crafted assets"
+    },
+    {
+     "title": "Who will You become?",
+     "text": "Embrace the extraordinary in DEW. Will you be a fearless warrior, a cunning rogue, or a mystical mage? Decide now and shape your legend."
+    }
+   ]
+  }
+ ]
+}

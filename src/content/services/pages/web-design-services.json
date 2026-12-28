@@ -1,0 +1,233 @@
+{
+ "slug": "web-design-services",
+ "source": "https://www.cubix.co/web-design-services/",
+ "label": "Web Design",
+ "metaTitle": "Custom Web Design Service – Top Website Design Company",
+ "description": "Our website design services breathe new life into your platforms with our unique approach – powered by design thinking and product innovation.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Website Design Services",
+   "text": [
+    "How your website is designed tells a lot about your brand and its initiatives. With Cubix, a website design company powered by product innovation, you can reimagine your brand's digital presence."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Web design Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Consulting",
+     "text": "Partner with our design consultants to develop a winning website strategy focused on your business objectives and target users. We work closely with you to understand your vision."
+    },
+    {
+     "title": "Website Audit",
+     "text": "Before redesigning your current website, we perform a detailed audit assessing functionality, design, content, and performance. This helps identify what's working well and what’s not."
+    },
+    {
+     "title": "Wireframe Design",
+     "text": "We create website wireframes that outline the basic structure to guide the actual design. The wireframes focus on website functionality, layout, hierarchy, and information architecture."
+    },
+    {
+     "title": "UI/UX Design",
+     "text": "An intuitive, seamless user interface and experience is vital for your website's success. Our UX experts design sites to simplify user journeys and improve engagement."
+    },
+    {
+     "title": "MVP Design",
+     "text": "For start-ups and new sites, we recommend developing a minimum viable product (MVP) website with adequate essential features to validate the business model with lower initial development costs."
+    },
+    {
+     "title": "Website Redesign",
+     "text": "Revamp your current website’s design with Cubix. Our website redesign solutions bring user experiences on the right track and drive improvements across conversions, engagement, and branding."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What Makes Cubix a reliable Web design Company?",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Thinking",
+     "text": "Our design process deeply focuses on end-users and empathy – understanding your customers' needs and business requirements."
+    },
+    {
+     "title": "Agile Approach",
+     "text": "We use an agile development process to create, test, and improve on an ongoing basis. This allows us to apply feedback and keep the project moving forward."
+    },
+    {
+     "title": "Responsive Interfaces",
+     "text": "Every website we build uses responsive web design, so it looks great and works smoothly on all devices, including mobile, tablets, laptops, and desktops."
+    },
+    {
+     "title": "Experienced Web Design Teams",
+     "text": "Our talented designers, developers and project managers have years of experience bringing hundreds of innovative websites to life. You can surely count on them!"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How We deliver the perfect Web design solution?",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery",
+     "text": "We start every project by learning as much as possible about your business, target audiences, objectives, content, timelines and measures of success.",
+     "num": "01"
+    },
+    {
+     "title": "Ideation",
+     "text": "Next, our product specialists refine your vision and ideas, utilizing design thinking. We perform competitive analysis and explore various creative layouts, features, and concepts.",
+     "num": "02"
+    },
+    {
+     "title": "Design",
+     "text": "You select the design direction you like best, and we refine it collaboratively, defining detailed specifications for development. We shape exceptional user experiences and help you reach your goals.",
+     "num": "03"
+    },
+    {
+     "title": "QA & Testing",
+     "text": "Before launch, all web designs get tested for usability, performance, and responsiveness by representative users and our specialized QA teams.",
+     "num": "04"
+    },
+    {
+     "title": "Delivery",
+     "text": "We manage the launch process to ensure a smooth transition for you and your visitors. After hand-off, we provide support resources and remain available to assist with future needs.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

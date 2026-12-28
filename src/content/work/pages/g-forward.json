@@ -1,0 +1,112 @@
+{
+ "slug": "g-forward",
+ "source": "https://www.cubix.co/work/g-forward/",
+ "label": "G-Forward",
+ "metaTitle": "G-Forward - Grocery Delivery App - Cubix",
+ "description": "Cubix has developed the one stop shop application for grocery delivery ",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Pay-it-Forward App for Social Impact & Welfare",
+   "text": [
+    "Food & Beverage, Social Impact"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "G-Forward is a mobile app that facilitates convenient grocery delivery for those in need through community support. The platform allows registered users to create shopping lists, while empowering others to contribute funds to fulfill the items for a recipient."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Healthy communities neighborhood Support",
+   "text": [
+    "Acknowledging gaps in universal access to nutritious meals, G-Forward connects users to lend and receive help with grocery needs discreetly. Recipients provide delivery essentials including address details within their profile while contributors view listings to support a list fully or contribute funds towards specific items.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "JavaScript",
+    "FFmpeg",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix tackled the challenge of creating a secure app for community support. The aim was to build an intuitive mobile app to connect neighbors during tough times, ensuring privacy and safety."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Conduct user interviews to comprehensively understand needs for neighborhood assistance access.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Brainstorm innovative ideas for streamlining provision and reception of local support.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Utilizing advanced technologies for a robust app infrastructure",
+     "num": "03"
+    },
+    {
+     "title": "Quality Assurance",
+     "text": "Ensuring the app's functionality and user-friendliness",
+     "num": "04"
+    },
+    {
+     "title": "Deployment and User Feedback Integration",
+     "text": "Releasing the app and refining it based on user responses",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Reciprocal Support through Intuitive Features",
+   "text": [
+    "G-Forward app fosters contribution while maintaining user confidentiality and control over displayed information. Key features include:",
+    "Robust Privacy: Control over personal data & requirements visibility.",
+    "Real-time Locators: Live mapping to help users provide timely support."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Afirming neighborly connections where needed most",
+   "text": [
+    "G-Forward enables residents to offer and receive direct assistance for urgent local grocery needs. Engage in helping hands effortlessly through the app without face-to-face interactions."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your Trusted App for neighborly Support",
+   "text": [
+    "G-Forward aims to foster stronger bonds within neighborhoods by streamlining the process of residents accessing and providing assistance for basic needs digitally. Developed with simplicity and privacy in mind, the app efficiently matches those in need to available helpers nearby seamlessly.",
+    "At Cubix, we recognized the importance of ease and community for overcoming hardships jointly. G-Forward's design underwent meticulous refinement focusing on usability from any location while preserving user discretion. Continued development centered on feedback aims to maximize G-Forward's positive impact. Together with residents, our dedication is nurturing an inclusive platform supporting all members through difficult times reliably via their devices."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Intuitive experience from applied usability testing feedback."
+   ]
+  }
+ ]
+}

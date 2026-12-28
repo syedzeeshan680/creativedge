@@ -1,0 +1,114 @@
+{
+ "slug": "fatherhood",
+ "source": "https://www.cubix.co/work/fatherhood/",
+ "label": "Fatherhood",
+ "metaTitle": "Fatherhood - Parent’s Responsibilities Management App - Cubix",
+ "description": "Cubix has developed the parenting responsibilities management application that helps the fathers manage their daily lives and engage with their children.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Fatherhood App for Parenting Responsibilities",
+   "text": [
+    "Lifestyle, Parenting"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Fatherhood is a mobile app developed by National Fatherhood Initiative (NFI) to help fathers efficiently manage their parenting responsibilities. It allows customizable checklists to track daily, weekly, monthly tasks with timely reminders for active father involvement.",
+    "Curated by NFI's extensive research, the app provides a platform for dads"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Guiding parental commitment conveniently",
+   "text": [
+    "Fatherhood enables fathers to organize parenting duties efficiently. The app lets users schedule time-bound tasks with categories like daily errands, weekend activities or monthly goals for easy oversight. Set reminders to never miss important child-related chores or bonding opportunities.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Swift",
+    "Java",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix faced the challenge of helping fathers easily manage their parenting responsibilities amid busy routines. The goal was to develop a simple yet comprehensive mobile solution that guides men through fatherhood duties efficiently while strengthening bonds with children."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Study NFI program requirements and interview fathers to comprehend parenting challenges.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Brainstorm effective checklist and reminder features prioritizing usability.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Craft intuitive interfaces allowing task customization on the go.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Evaluate app performance through iterative testing cycles.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch the app globally on key platforms post thorough certification.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Leveraging data insights to enhance the fatherhood experience",
+   "text": [
+    "Cubix focused on an experience empowering fathers to stay closely involved through their parental responsibilities. By developing the Fatherhood app, Cubix aims to bolster children's well-being through more active and nurturing paternal relationships. Key features include:",
+    "User-Friendly Design: Intuitive and minimalistic interface for effortless usability",
+    "Comprehensive Checklists: Facility to schedule daily, weekly and monthly parenting tasks",
+    "Actionable Guidance: Interactive content and timely reminders guiding dads' duties"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empowering parenthood effortlessly",
+   "text": [
+    "Fatherhood prioritizes nurturing healthy parent-child bonds. The app promotes engaged fathering through organized and focused parenting duties. By emphasizing quality time commitments, it empowers men to powerfully shape lives through affection, compassion and accountability."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your ultimate Partner for active fathering",
+   "text": [
+    "Fatherhood stands out as a dedicated ally for responsible dads seeking to strengthen paternal ties. The app connects fathers to children through customizable checklists tracking daily tasks, activities and quality moments. Quickly review duties or explore guidance improving fatherly skills through this centralized resource companion available anytime, anywhere.",
+    "When Cubix collaborated with National Fatherhood Initiative, our experts worked diligently towards manifesting their vision of an empowering fathering tool. Focusing on minimalistic yet enriched user experiences, we designed customizable profiling and intuitive interfaces boosting dads' commitments. Comprehensive testing ensured a uninterrupted support system strengthening family bonds through organized parenting involvement."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Integrated program supported robust parental responsibilities",
+    "Nominated for multiple awards in parenting excellence category"
+   ]
+  }
+ ]
+}

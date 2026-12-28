@@ -1,0 +1,103 @@
+{
+ "slug": "applyup",
+ "source": "https://www.cubix.co/work/applyup/",
+ "label": "Apply Up",
+ "metaTitle": "Apply Up - AI-driven Recruitment Platform - Cubix",
+ "description": "Cubix have developed a mobile centric talent acquisition platform that automates tedious manual tasks and better experience for candidates.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "AI-Powered Recruitment Platform for Talent Leaders",
+   "text": [
+    "Professional Networking, Recruitment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Developed by Cubix, Apply Up aims to revolutionize recruitment through a mobile-centric platform facilitating rapid, relevant matching of job seekers to employers. The envisioned app centers on streamlining engagement at each stage via skill-based screening of profiles for fast and efficient hiring."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Empowering job search with a single swipe",
+   "text": [
+    "Revolutionizing hiring into a streamlined, expertise-focused model, Apply Up developed by Cubix connects talent seamlessly worldwide through Cubix's AI-driven recruiting platform. The intuitive app effortlessly displays customized opportunities. With a simple swipe, applicants' credentials transfer directly to companies globally.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "Node.js"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "By streamlining tedious and time-consuming hiring process, at Apply Up, the goal was to revolutionize how top talent is sourced through a mobile-centric experience optimizing engagement at every step."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis",
+     "text": "In-depth surveys from recruiters & job seekers to comprehend their pain points, preferences.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization",
+     "text": "Brainstormed innovations in skill-based screening, and networking to optimize the process.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Crafted intuitive, feature-rich interfaces prioritizing usability and seamless navigation.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "Performed rigorous validation of matching algorithms and network capabilities.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment",
+     "text": "Gradually launched refined builds leveraging real-time feedback for improvements.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Optimized User experience through Intuitive design",
+   "text": [
+    "Apply Up prioritizes an engaging user experience empowering both recruiters and job seekers alike. Seamless interfaces focus on streamlining talent sourcing from screening to hiring.",
+    "Express Matching: Apply at multiple profile-suitable roles at once.",
+    "Streamlined Screening: Qualified candidates auto-matched to vacancies.",
+    "Interconnect Platform: Application status, video interviews, and more."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Optimizing talent connections at Every stage",
+   "text": [
+    "Transforming traditional job boards focused solely on resumes, Apply Up revolutionizes hiring by facilitating rapid, precision matches of candidates to roles aligned with their expertise."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your go-to App for career and Growth",
+   "text": [
+    "Apply Up aims to revolutionize how companies source top talent. Streamlining engagement from profiles to hiring, the platform efficiently connects job seekers to recruiters through intelligent matching of skills to opportunities.",
+    "Developed using extensive research, Apply Up focuses first on delivering a simple yet comprehensive mobile experience. Intuitive onboarding welcomes both users groups to easily discover suitable prospects and vacancies. Meticulous planning ensures fluid navigation optimized for busy schedules.",
+    "As a future-ready organization, Cubix remains committed to fostering a culture of innovation. We strive to anticipate emerging technologies shaping tomorrow while exploring synergies with like-minded partners."
+   ]
+  }
+ ]
+}

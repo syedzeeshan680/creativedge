@@ -1,0 +1,419 @@
+{
+ "slug": "angular",
+ "source": "https://www.cubix.co/angular/",
+ "label": "angular",
+ "metaTitle": "AngularJS App Development Company | Cubix",
+ "description": "Hire Angular app developers at Cubix, an AngularJS app development company that builds custom angular web apps and enterprise angular app solutions.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "AngularJS App Development Company",
+   "text": [
+    "Cubix pairs senior Angular engineers with a battle-tested delivery process, helping ambitious startups and established enterprises ship fast, scalable web applications that hold up as demand grows."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Everything you need to launch and scale Angular",
+   "text": [
+    "From a first prototype to a mature enterprise platform, our angular development services flex around your timeline, team structure, and budget at every stage."
+   ],
+   "items": [
+    {
+     "title": "Custom Angular Web Apps",
+     "text": "Our team turns product requirements into working software fast, writing clean, maintainable code your own engineers can extend."
+    },
+    {
+     "title": "Angular Frontend Dev",
+     "text": "We turn wireframes into pixel-accurate, responsive interfaces, wiring up state, routing, and motion so every screen feels fast."
+    },
+    {
+     "title": "Angular App Migration Support",
+     "text": "Stuck on an older AngularJS codebase? We plan and execute the migration to modern Angular in careful, staged phases."
+    },
+    {
+     "title": "Angular Consulting",
+     "text": "Before you commit resources, our architects review your stack, flag risk areas, and hand you a practical scaling plan."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Numbers that reflect two decades of Angular",
+   "text": [
+    "None of this happens by accident. Cubix has spent 18+ years refining exactly how we scope, architect, build, and ship web software for our clients, and that discipline shows up in every project we take on."
+   ],
+   "stats": [
+    {
+     "value": "18+",
+     "label": "Years of Web Development Experience"
+    },
+    {
+     "value": "1,300+",
+     "label": "Digital Products Successfully Delivered"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients Across Multiple Industries"
+    },
+    {
+     "value": "350+",
+     "label": "Skilled Designers, Developers & Strategists"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Built on the Angular capabilities that matter most",
+   "text": [
+    "A frontend stack is only as good as the decisions behind it. Our engineers lean on the parts of the Angular ecosystem that hold up under real production load, from strict typing to reactive data handling, so the applications we ship stay fast, testable, and easy to extend as your product and team both grow over time."
+   ],
+   "items": [
+    {
+     "title": "Typescript at the Foundation Level",
+     "text": "Every Cubix Angular build is written in TypeScript from day one, which means bugs get caught at compile time instead of in production. Interfaces, generics, and strict null checks keep large codebases honest, so refactors stay safe even as multiple engineers work across the same files together."
+    },
+    {
+     "title": "Component-based, Reusable Architecture",
+     "text": "We break every interface down into small, reusable components with clearly defined inputs and outputs, rather than building one large tangled template. That discipline lets a design change happen in a single place instead of six different ones, and it lets new engineers understand one feature without reading the entire codebase, which speeds onboarding considerably."
+    },
+    {
+     "title": "Spa (single Page Application) Builds",
+     "text": "Angular's routing and change detection let us build interfaces that never force a jarring full page reload, so navigation feels instant and application state carries cleanly between views. For dashboards, portals, and internal tools, that translates directly into fewer drop-offs and noticeably faster task completion for the people using them every day."
+    },
+    {
+     "title": "Rxjs for Asynchronous, Reactive Logic",
+     "text": "Search boxes, live notifications, and multi-step forms all involve timing problems that plain callbacks handle badly. We reach for RxJS to model those data streams explicitly, which keeps race conditions and memory leaks out of the codebase and keeps async logic easy to test and reason about."
+    },
+    {
+     "title": "Angular Cli Everywhere We Build",
+     "text": "Scaffolding, linting, testing, and production builds all run through the Angular CLI on our projects, so every engineer works from the same commands regardless of which client they're currently on. That consistency shortens onboarding and keeps build pipelines predictable across the whole team."
+    },
+    {
+     "title": "Dependency Injection for Testability",
+     "text": "Services in our Angular apps are injected rather than hard-coded, so a component never reaches out and instantiates its own dependencies directly. That single decision is what makes unit tests fast to write and lets us swap real services for mocks without ever touching business logic itself."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Angular applications we've shipped for real teams",
+   "text": [
+    "These are a few of the products our Angular team has taken from a whiteboard sketch to a live application people use every day, across healthcare, retail, and logistics."
+   ],
+   "items": [
+    {
+     "title": "Preopapp™ kids – pediatric surgery preparation App",
+     "text": "PreOpApp™ Kids is an interactive mobile application designed to simplify surgery preparation for children. It turns complex pre-operative information into engaging, easy-to-understand educational content."
+    },
+    {
+     "title": "4Par – augmented reality golf training App",
+     "text": "4par is an AR-powered golf training application designed to help players improve their skills and performance. It uses augmented reality to create a more interactive and engaging training experience."
+    },
+    {
+     "title": "Horof – online learning platform",
+     "text": "Horof is an online learning platform that brings motivated students and talented tutors together. It provides a digital space where learners can connect with educators and access learning opportunities."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Client experiences that speak for themselves",
+   "text": [
+    "Hear directly from our clients as they share their experiences working with Cubix, an experienced AngularJS App Development Company. Discover the partnerships, results, and long-term value behind our work.",
+    "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with."
+   ],
+   "tags": [
+    "Vanessa Osbourne",
+    "Founder, CEO of Smart Emergency Solutions",
+    "600+",
+    "SATISFIED CLIENTS"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How we take an Angular project to launch",
+   "text": [
+    "There's no single template that fits every client, but every engagement runs through the same five checkpoints, so you always know what's happening and what comes next in the plan."
+   ],
+   "items": [
+    {
+     "title": "Discovery & Scoping",
+     "text": "We sit down with your team to map out the real problem, not just the feature list, and leave with a scoped plan.",
+     "num": "01"
+    },
+    {
+     "title": "Architecture Plan",
+     "text": "Before any interface gets built, we decide how state, routing, and data flow through the app, so later features won't force a rewrite.",
+     "num": "02"
+    },
+    {
+     "title": "Sprint Build",
+     "text": "Work ships in two-week increments with a working demo at the end of each sprint, so you review real, tangible progress.",
+     "num": "03"
+    },
+    {
+     "title": "Cross-browser QA",
+     "text": "Every release is tested across browsers and screen sizes before it reaches users, catching regressions before launch, not after.",
+     "num": "04"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "After launch, we stay on for ongoing monitoring, framework upgrades, and new feature work, so the app keeps pace with users.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Angular solutions built around how each industry works",
+   "text": [
+    "The right Angular architecture for a hospital portal looks nothing like the right one for a trading dashboard. We build around your industry's constraints, never a generic template."
+   ],
+   "items": [
+    {
+     "title": "Healthcare",
+     "text": "Patient portals that keep records accurate and accessible."
+    },
+    {
+     "title": "Fintech",
+     "text": "Trading and payment dashboards built for split-second accuracy."
+    },
+    {
+     "title": "Food & Beverage",
+     "text": "Ordering systems that hold up during peak rush."
+    },
+    {
+     "title": "Travel",
+     "text": "Booking flows that stay fast across complex itineraries."
+    },
+    {
+     "title": "Banking",
+     "text": "Account dashboards that balance usability with strict compliance."
+    },
+    {
+     "title": "Fashion and Apparel",
+     "text": "Storefronts that render lookbooks fast on mobile."
+    },
+    {
+     "title": "Enterprise",
+     "text": "Internal tools that scale cleanly across large teams."
+    },
+    {
+     "title": "Fitness",
+     "text": "Progress dashboards that keep members coming back weekly."
+    },
+    {
+     "title": "Automotive",
+     "text": "Fleet and diagnostics consoles built for live telemetry."
+    },
+    {
+     "title": "Education",
+     "text": "Learning portals that stay usable on shared devices."
+    },
+    {
+     "title": "Retail & E-Commerce",
+     "text": "Checkout flows tuned to reduce cart abandonment."
+    },
+    {
+     "title": "Logistics",
+     "text": "Dispatch consoles that track shipments as they move."
+    },
+    {
+     "title": "B2B Software",
+     "text": "Admin panels that make complex workflows feel simple."
+    },
+    {
+     "title": "Finance",
+     "text": "Reporting dashboards that turn raw data into clear decisions."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What clients actually get when they work with Cubix here",
+   "text": [
+    "Plenty of agencies can write functional Angular code. What sets an engagement with Cubix apart is the process around that code — how we plan, communicate, test, and stay involved long after launch."
+   ],
+   "items": [
+    {
+     "title": "Senior-Led, Experienced Teams",
+     "text": "Our Angular projects are staffed with software engineers who've shipped production apps before, not junior developers learning Angular on your budget."
+    },
+    {
+     "title": "Structured, Predictable Sprint Cycles",
+     "text": "Get a working demo every two weeks to review progress, share feedback, and make timely adjustments that keep your software aligned with your business goals."
+    },
+    {
+     "title": "Support That Doesn't End at Launch",
+     "text": "Our team supports your Angular application after launch with ongoing monitoring, patches, and framework upgrades to keep it running smoothly as Angular evolves."
+    },
+    {
+     "title": "Architecture Built to Scale",
+     "text": "We plan your application's component structure and state management from the start, making it easier to add new features without costly rewrites of existing code."
+    },
+    {
+     "title": "Testing Built Into Every Sprint",
+     "text": "Automated and manual testing run alongside development from the first sprint, helping our team catch issues early and keep your application ready for each release."
+    },
+    {
+     "title": "A Track Record Across 20+ Industries",
+     "text": "1,300+ shipped projects means we've likely already solved a version of the problem you're bringing to us, as a proven angular js application development company."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "heading": "Technologies powering our Angular applications",
+   "text": [
+    "Our Angular app solutions are built on a modern, well-tested stack, chosen for how it performs in production, not on a feature list."
+   ],
+   "items": [
+    {
+     "title": "Languages",
+     "list": [
+      "JavaScript",
+      "TypeScript",
+      "HTML5",
+      "CSS3"
+     ]
+    },
+    {
+     "title": "Frameworks",
+     "list": [
+      "Angular",
+      "Angularjs framework",
+      "RxJS",
+      "NgRx"
+     ]
+    },
+    {
+     "title": "Databases",
+     "list": [
+      "Firebase",
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL"
+     ]
+    },
+    {
+     "title": "Tools",
+     "list": [
+      "Angular CLI",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "Jenkins"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What a well-built Angular app does for your business",
+   "text": [
+    "A frontend rebuild is an investment, not just a technical task, and it should show up in numbers your business actually tracks, not page-load benchmarks."
+   ],
+   "items": [
+    {
+     "title": "Fewer drop-offs, more completions",
+     "text": "Slow, clunky interfaces lose users at exactly the moments that matter most, like checkout or signup. Angular's SPA model removes the full-page reloads that create that friction, and RxJS keeps things responsive while data loads in the background, which shows up directly in your conversion numbers."
+    },
+    {
+     "title": "Lower long-term maintenance cost",
+     "text": "Component-based architecture and TypeScript's compile-time checks catch problems before they reach production, meaning fewer emergency fixes over time. Teams inheriting a well-structured Angular codebase spend less time reverse-engineering old work and more time shipping features that move your roadmap forward."
+    },
+    {
+     "title": "A frontend that scales with your team",
+     "text": "Enterprise angular app solutions are built so new engineers can onboard onto one feature without touching the rest of the codebase, thanks to dependency injection and modular services. That structure matters most exactly when it's hardest to fix — after the team has already grown past two or three developers."
+    },
+    {
+     "title": "Faster iteration on what users want",
+     "text": "Angular CLI tooling and a structured component library help create features and launch A/B tests faster. Reusable components reduce repeated work, giving you more time to test ideas, review user feedback, and refine what matters. Shorter feedback cycles help you make informed product decisions and reduce costly rework."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Omar Khaled",
+     "role": "CPO at Glamic Inc",
+     "title": "Highly Professional Team Delivering Quality at Speed with Clear Expectations",
+     "quote": "Team at Cubix are very professional. They are capable of developing anything and in high quality in a short amount of time. However, you need to be very clear with your expectations to avoid any delays.",
+     "project": "Social Networking App for Beauty Professionals",
+     "country": "Canada"
+    },
+    {
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC",
+     "title": "DEW is a blockchain-powered global domino platform for playing, hosting tournaments, and earning real rewards, built with Cubix.",
+     "quote": "The Domino NFT Game, also known as \"Domino Earning World (DEW)\", is a decentralized blockchain-based gaming platform that will bring together millions of domino enthusiasts in a community where you can buy, make your own, host games and tournaments at domino centers, with rewards such as real cash prizes, and morCubix, With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "project": "Blockchain-Based Dominoes Mobile Gaming App",
+     "country": "Florida"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently asked questions",
+   "text": [],
+   "items": [
+    {
+     "q": "How much does it cost to develop an Angular app?",
+     "a": "Cost depends on scope, not the framework itself. A simple internal tool or MVP typically takes a few weeks of development time, while a multi-role enterprise platform with integrations, custom dashboards, and heavy testing can take several months. Share your requirements and our team will scope a fixed estimate."
+    },
+    {
+     "q": "How long does it take to build an AngularJS application?",
+     "a": "Most projects run 8 to 16 weeks from kickoff to launch, depending on the number of user roles, integrations, and how much of the UI is custom versus component-library based. Discovery and architecture planning happen first, so the timeline is confirmed before development begins."
+    },
+    {
+     "q": "What kinds of custom Angular web apps does Cubix build?",
+     "a": "We build enterprise dashboards, customer portals, internal admin tools, e-commerce storefronts, booking and scheduling systems, and data-heavy reporting platforms. If it needs a fast, component-based frontend backed by real-time data, it fits the kind of work our Angular team does regularly."
+    },
+    {
+     "q": "How do you keep AngularJS apps and user data secure?",
+     "a": "We follow secure coding practices at every layer: input sanitization, encrypted data in transit and at rest, role-based access control, and dependency audits to catch known vulnerabilities early. Applications also go through security-focused QA before launch, not just functional testing."
+    },
+    {
+     "q": "What's included in Cubix's Angular development services?",
+     "a": "Our Angular development services cover the full lifecycle: discovery and architecture, UI/UX design, frontend and backend development, third-party integrations, QA and cross-browser testing, deployment, and post-launch support. You can engage us for a single phase or the entire build."
+    },
+    {
+     "q": "How do I hire Angular app developers from Cubix?",
+     "a": "Reach out through the contact form or book a call with our team. We'll discuss your project scope, then propose either a dedicated Angular team or a project-based engagement, with an estimated timeline and cost before any work begins."
+    },
+    {
+     "q": "What makes Cubix the right Angular development company or agency for this?",
+     "a": "18+ years of delivery experience, 350+ engineers, and 1,300+ shipped projects mean we've likely solved a version of your problem before. We pair senior Angular engineers with a structured process, not a junior team learning Angular on your budget."
+    },
+    {
+     "q": "Which company developed AngularJS?",
+     "a": "AngularJS was built and maintained by Google, first released in 2010. Google later rewrote the framework from the ground up as Angular (versions 2 and onward), which is the actively maintained, TypeScript-based framework most teams build on today."
+    },
+    {
+     "q": "Who are the top AngularJS development companies?",
+     "a": "Rather than a fixed ranking, look at firms with a verifiable track record: real client case studies, review-site ratings on platforms like Clutch or GoodFirms, and engineers experienced in modern Angular rather than only legacy AngularJS. Cubix is one such option, with 1,300+ delivered projects."
+    },
+    {
+     "q": "Is AngularJS end of life?",
+     "a": "Yes. Google ended official support for AngularJS (version 1.x) on December 31, 2021, after its final release, 1.8.3. No new security patches or updates have shipped since, so any AngularJS app still running today is on an unsupported, increasingly risky codebase."
+    },
+    {
+     "q": "Is Angular still used in 2026?",
+     "a": "Yes, but it's important to separate the two. AngularJS (1.x) is fully end of life, while modern Angular (2+) is actively developed by Google, with new major versions shipping roughly every six months and an 18-month support window per release. Angular remains a widely used enterprise framework today."
+    }
+   ]
+  }
+ ]
+}

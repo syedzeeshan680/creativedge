@@ -1,0 +1,99 @@
+{
+ "slug": "bright-farm",
+ "source": "https://www.cubix.co/work/bright-farm/",
+ "label": "Bright Farm",
+ "metaTitle": "Bright Farm - Exciting Roleplay Game - Cubix",
+ "description": "Cubix has developed Bright Farm, a thrilling roleplay game that challenges your inner detective to solve the case while keeping you entertained.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Farm Adventure & Mystery Roleplay Game App",
+   "text": [
+    "Mobile Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "In Mexico's picturesque yet mysterious heart, Bright Farm unfolds as a gripping role-play adventure. Players don a detective's hat, navigating through a vibrant farm to solve a perplexing murder case. Bright Farm blends the charm of farm life with the thrill of detective work, offering an engaging dual experience."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Solve the case, cultivate the farm",
+   "text": [
+    "Bright Farm presents a unique gameplay experience, inviting players to unravel a murder mystery while tending to their farm. Search for clues in the forge, mine, and barn, each offering its own challenges and secrets. Cultivate crops and utilize the laboratory to analyze evidence, navigating through hurdles to bring the perpetrator to justice.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Explore Mexico's Mysteries while solving murder",
+   "text": [
+    "Immerse yourself in the vibrant landscapes of rural Mexico. Traverse through this rich setting and uncover the secrets of a perplexing murder case.",
+    "Balance detective skills with Farm management",
+    "Harmonize your life as a detective with farm responsibilities. Juggle the tasks of clue gathering and case solving with farm management."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Discover Hidden clues While nurturing crops",
+   "text": [
+    "Unearth vital clues hidden amidst your daily chores of tending to crops and livestock, weaving together the threads of this mysterious narrative.",
+    "With its detailed narrative and interactive environment, Bright Farm invites players to lose themselves in a world where every clue tells a story."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "The intrigue and harvest of Bright farm",
+   "text": [
+    "Bright Farm stands out with its combination of mystery-solving and farm cultivation. Notable features include:"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix: Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We craft high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game Assets",
+   "text": [
+    "Elevate your gaming experience with a stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

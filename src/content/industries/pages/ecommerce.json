@@ -1,0 +1,252 @@
+{
+ "slug": "ecommerce",
+ "source": "https://www.cubix.co/industries/ecommerce-software-development/",
+ "label": "Ecommerce",
+ "metaTitle": "Ecommerce Software Development Services Company | Cubix",
+ "description": "Cubix offers ecommerce software development services: custom online stores, B2B ecommerce, marketplaces, integrations and platform migration.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Ecommerce Software Development Services",
+   "text": [
+    "Cubix builds ecommerce software for online stores, B2B businesses, and marketplaces, connecting storefronts, payments, orders, inventory, and business systems."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Proven Ecommerce Development Experts",
+   "text": [],
+   "stats": [
+    {
+     "value": "350+",
+     "label": "Team Members"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "94%",
+     "label": "Conversion Rate"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Ecommerce Technology and Engineering",
+   "text": [],
+   "items": [
+    {
+     "title": "Ecommerce Software Architecture",
+     "text": "Our ecommerce development company maps storefronts and backend systems before defining the platform architecture.",
+     "num": "01"
+    },
+    {
+     "title": "AI-Assisted Ecommerce Discovery",
+     "text": "We use AI tools to support market research and exploration while keeping business goals and customer needs in focus.",
+     "num": "02"
+    },
+    {
+     "title": "Ecommerce Software Prototyping",
+     "text": "We create interactive prototypes to validate shopping journeys and checkout experiences before development begins.",
+     "num": "03"
+    },
+    {
+     "title": "Dedicated Ecommerce Developers",
+     "text": "Business analysts and developers work as one accountable team from discovery through development, testing, and launch.",
+     "num": "04"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Ecommerce Software Development Services",
+   "text": [
+    "Custom ecommerce software development services for online stores, marketplaces, and connected business operations."
+   ],
+   "items": [
+    {
+     "title": "Ecommerce Platform Development",
+     "text": "Custom online stores built around product catalogues, customer journeys, checkout experiences, and business requirements. Custom storefront development Product catalogue and search Shopping carts and checkout"
+    },
+    {
+     "title": "B2B Ecommerce Development",
+     "text": "B2B ecommerce platforms that support business buyers, account-based pricing, bulk orders, and repeat purchasing. Company accounts and buyer roles Custom pricing and bulk ordering"
+    },
+    {
+     "title": "Ecommerce Marketplace Development",
+     "text": "Multi-vendor marketplace software that connects buyers, sellers, and administrators through only one platform. Vendor onboarding and profiles Product listings and catalogues Order and vendor management"
+    },
+    {
+     "title": "Ecommerce Integration Services",
+     "text": "Connected ecommerce systems that exchange data seamlessly with business applications, payment providers, and external services. Inventory and order synchronization Payment gateway and API integration"
+    },
+    {
+     "title": "Ecommerce Migration Services",
+     "text": "Platform migration services that move ecommerce data, workflows, and business operations into a new environment while maintaining continuity. Product and customer data migration Order and inventory transfer System and API reconnection"
+    },
+    {
+     "title": "Ecommerce Management Software",
+     "text": "Custom administrative software that helps ecommerce teams manage products, orders, inventory, customers, and day-to-day operations. Product and inventory management Order processing and tracking Customer account management"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Cubix for Ecommerce Software Development?",
+   "text": [
+    "18+ years of engineering experience across complex digital products.",
+    "We build ecommerce software around product discovery and workflows."
+   ],
+   "items": [
+    {
+     "title": "Business Driven",
+     "text": "We understand business requirements before defining the features."
+    },
+    {
+     "title": "Proven Delivery",
+     "text": "1,300+ digital products delivered across complex industries and use cases."
+    },
+    {
+     "title": "Secure Transactions",
+     "text": "We design safeguards for customer accounts and sensitive business information."
+    },
+    {
+     "title": "Transparent Delivery",
+     "text": "Clear milestones and regular project updates throughout development."
+    },
+    {
+     "title": "Scalable Architecture",
+     "text": "Modular ecommerce systems designed to support catalogues and changing needs."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Ecommerce Software for Business Needs",
+   "text": [
+    "Our custom ecommerce software development company covers customer shopping experiences, business purchasing, marketplace operations, and connected commerce systems."
+   ],
+   "items": [
+    {
+     "title": "Online Stores",
+     "text": "Digital storefronts that help businesses present products, manage purchases, and serve customers. Product catalogues and search Shopping carts and checkout"
+    },
+    {
+     "title": "B2B Commerce",
+     "text": "Business purchasing platforms built around company accounts, negotiated pricing, and structured ordering."
+    },
+    {
+     "title": "Ecommerce Marketplaces",
+     "text": "Multi-vendor platforms that bring sellers, customers, and marketplace administrators together. Marketplace order tracking"
+    },
+    {
+     "title": "Commerce Operations",
+     "text": "Backend systems that help teams manage the processes behind online sales, order fulfilment, and daily operations. Product information management Customer relationship management"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Case Studies",
+   "text": [
+    "An organic food marketplace for discovering and ordering fresh groceries."
+   ],
+   "items": [
+    {
+     "title": "Project Overview",
+     "text": "Today Today helps customers explore fresh groceries, find recipes, and discover ingredients for nutritious meals."
+    },
+    {
+     "title": "Solution",
+     "text": "Cubix developed a digital marketplace where customers can browse products and order ingredients."
+    },
+    {
+     "title": "Foodly",
+     "text": "A food ordering platform that connects customers with restaurants."
+    },
+    {
+     "title": "G-Forward",
+     "text": "A grocery delivery platform connecting people who need food with community members willing to help."
+    },
+    {
+     "title": "Chachi",
+     "text": "A homemade food ordering platform that connects customers with local chefs."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Have an Ecommerce Software Project in Mind?",
+   "text": [
+    "From online stores to B2B platforms and multi-vendor marketplaces, let's shape your next ecommerce product."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Clients Say When the Project's Actually Over",
+   "text": [],
+   "items": [
+    {
+     "name": "Lauren Welsh",
+     "role": "Pediatric Anesthesiologist, PreOpApp",
+     "title": "",
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "What are ecommerce software development services?",
+     "a": "Ecommerce software development services involve building digital commerce systems for selling products and managing online business operations. These include storefronts, product catalogues, checkout workflows, payment integrations, order management, and inventory management."
+    },
+    {
+     "q": "What does an ecommerce software development company build?",
+     "a": "An ecommerce software development company builds online stores, B2B ecommerce platforms, multi-vendor marketplaces, and backend systems. These platforms can include customer accounts, product search, payment gateways, order processing, and business integrations."
+    },
+    {
+     "q": "Can you build custom ecommerce software?",
+     "a": "Yes. Cubix builds ecommerce software around specific business requirements, workflows, and operational needs. The scope can include custom storefronts, product catalogues, checkout processes, administrative dashboards, and integrations with existing business systems."
+    },
+    {
+     "q": "Do you build B2B ecommerce and marketplace platforms?",
+     "a": "Yes. We develop B2B ecommerce platforms and multi-vendor marketplaces with features such as company accounts, account-based pricing, bulk ordering, vendor onboarding, product listings, and order management."
+    },
+    {
+     "q": "Can you integrate or migrate our existing store?",
+     "a": "Yes. We can connect existing ecommerce systems with ERP, CRM, inventory, and other business applications. Ecommerce migration can also include transferring product catalogues, customer records, order data, and relevant workflows to a new platform."
+    },
+    {
+     "q": "How long does an ecommerce software project take?",
+     "a": "Ecommerce software development timelines depend on project scope, features, integrations, data migration, and testing requirements. A focused online store will have different requirements from an enterprise ecommerce platform or multi-vendor marketplace. Cubix defines the timeline after reviewing the project requirements."
+    }
+   ]
+  }
+ ]
+}

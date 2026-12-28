@@ -1,0 +1,410 @@
+/* ==========================================================================
+   HERO TILES: animated staircase background for the Home hero.
+   Colours, sizes and timings: tokens.css → "Hero tile staircase".
+   ========================================================================== */
+
+.layer {
+  --mx: -999px;
+  --my: -999px;
+  --spot-on: 0;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Reads token px values for the layout maths: tile size (width) and the
+   strip kept clear under the navbar (height, same as the hero's top pad) */
+.probe {
+  position: absolute;
+  width: var(--hero-tile-size);
+  height: calc(var(--hero-pad-top) + var(--nav-control-height) + var(--space-6));
+  visibility: hidden;
+}
+
+/* ---------- Sky: near-black base lit by soft light layers.
+   Each light uses a smooth bell-shaped falloff (--falloff) and adds its
+   light on top (plus-lighter), which is what makes the blue glow evenly. */
+.sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  container-type: size;
+  background: var(--hero-sky);
+  animation: glowIn 1600ms var(--motion-ease-out) both;
+}
+
+.light {
+  --falloff:
+    var(--light) 0%,
+    color-mix(in srgb, var(--light) 97%, transparent) 7.1%,
+    color-mix(in srgb, var(--light) 89%, transparent) 14.3%,
+    color-mix(in srgb, var(--light) 77%, transparent) 21.4%,
+    color-mix(in srgb, var(--light) 63%, transparent) 28.6%,
+    color-mix(in srgb, var(--light) 48.5%, transparent) 35.7%,
+    color-mix(in srgb, var(--light) 35.3%, transparent) 42.9%,
+    color-mix(in srgb, var(--light) 24.2%, transparent) 50%,
+    color-mix(in srgb, var(--light) 15.7%, transparent) 57.1%,
+    color-mix(in srgb, var(--light) 9.6%, transparent) 64.3%,
+    color-mix(in srgb, var(--light) 5.5%, transparent) 71.4%,
+    color-mix(in srgb, var(--light) 3%, transparent) 78.6%,
+    color-mix(in srgb, var(--light) 1.6%, transparent) 85.7%,
+    color-mix(in srgb, var(--light) 0.8%, transparent) 92.9%,
+    transparent 100%;
+  position: absolute;
+  mix-blend-mode: plus-lighter;
+  animation: var(--hero-sky-drift) ease-in-out infinite alternate;
+}
+
+/* main blue light, low and to the right */
+.deep {
+  --light: var(--hero-light);
+  inset: -6%;
+  background: radial-gradient(ellipse 81% 131% at 77% 79%, var(--falloff));
+  animation-name: driftDeep;
+}
+
+/* pale bloom, centre right */
+.haze {
+  --light: color-mix(in srgb, var(--hero-light) 80%, white);
+  left: 62%;
+  top: 38%;
+  width: max(77cqw, 108cqh);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  opacity: var(--hero-haze-strength);
+  background: radial-gradient(closest-side, var(--falloff));
+  animation-name: driftHaze;
+  animation-duration: calc(var(--hero-sky-drift) * 1.2);
+}
+
+/* bright pool, bottom right */
+.pool {
+  --light: color-mix(in srgb, var(--hero-light) 55%, white);
+  left: 51%;
+  top: 59%;
+  width: 70%;
+  height: 70%;
+  opacity: var(--hero-pool-strength);
+  background: radial-gradient(closest-side, var(--falloff));
+  animation-name: driftPool;
+  animation-duration: calc(var(--hero-sky-drift) * 0.85);
+}
+
+@keyframes driftDeep {
+  to {
+    transform: translate(-2%, 1.5%) scale(1.04);
+  }
+}
+
+@keyframes driftHaze {
+  to {
+    transform: translate(-4%, 3%);
+  }
+}
+
+@keyframes driftPool {
+  to {
+    transform: translate(3%, -2%) scale(1.08);
+  }
+}
+
+@keyframes glowIn {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---------- Cursor light: a soft glow that follows the pointer, clipped to
+   the staircase shape (JS sets the clip-path), so it lights the blocks only */
+.cursorClip {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.cursor {
+  --light: color-mix(in srgb, var(--hero-light) 70%, white);
+  --falloff:
+    var(--light) 0%,
+    color-mix(in srgb, var(--light) 97%, transparent) 7.1%,
+    color-mix(in srgb, var(--light) 89%, transparent) 14.3%,
+    color-mix(in srgb, var(--light) 77%, transparent) 21.4%,
+    color-mix(in srgb, var(--light) 63%, transparent) 28.6%,
+    color-mix(in srgb, var(--light) 48.5%, transparent) 35.7%,
+    color-mix(in srgb, var(--light) 35.3%, transparent) 42.9%,
+    color-mix(in srgb, var(--light) 24.2%, transparent) 50%,
+    color-mix(in srgb, var(--light) 15.7%, transparent) 57.1%,
+    color-mix(in srgb, var(--light) 9.6%, transparent) 64.3%,
+    color-mix(in srgb, var(--light) 5.5%, transparent) 71.4%,
+    color-mix(in srgb, var(--light) 3%, transparent) 78.6%,
+    color-mix(in srgb, var(--light) 1.6%, transparent) 85.7%,
+    color-mix(in srgb, var(--light) 0.8%, transparent) 92.9%,
+    transparent 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--hero-cursor-glow-size);
+  height: var(--hero-cursor-glow-size);
+  translate: calc(var(--mx) - 50%) calc(var(--my) - 50%);
+  background: radial-gradient(closest-side, var(--falloff));
+  mix-blend-mode: plus-lighter;
+  opacity: calc(var(--spot-on) * var(--hero-cursor-glow-strength));
+  transition: opacity 280ms ease;
+}
+
+/* faint version outside the staircase (over the sky and the text) */
+.cursorSoft {
+  opacity: calc(var(--spot-on) * var(--hero-cursor-glow-soft));
+}
+
+/* ---------- Tiles */
+.tile {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  /* Pane: a tint of the light (per-tile --tone from JS: some panes darker, some lighter)
+     over this tile's slice of one big gradient spread across the layer,
+     so the staircase is brighter than the sky behind it. */
+  --tint: color-mix(
+    in srgb,
+    color-mix(in srgb, var(--hero-light) 65%, var(--hero-light-cyan))
+      calc(var(--hero-tile-tint-min) + var(--tone, 0.4) * var(--hero-tile-tint-range)),
+    transparent
+  );
+  background:
+    linear-gradient(var(--tint), var(--tint)),
+    radial-gradient(ellipse 44% 40% at 86% 98%, color-mix(in srgb, var(--hero-light) 45%, white), transparent 64%),
+    radial-gradient(ellipse 74% 69% at 84% 83%, var(--hero-light), transparent 89%);
+  background-size: 100% 100%, var(--W) var(--H), var(--W) var(--H);
+  background-position: 0 0, calc(var(--tx) * -1) calc(var(--ty) * -1), calc(var(--tx) * -1) calc(var(--ty) * -1);
+  box-shadow:
+    inset 1px 0 var(--edge-l, var(--hero-tile-edge-left)),
+    inset 0 1px var(--edge-t, var(--hero-tile-edge-top));
+  color: var(--hero-tile-icon);
+  transition: color 420ms ease;
+  animation: tileIn var(--hero-tile-build) var(--motion-ease-out) both;
+  animation-delay: calc(300ms + var(--d) * var(--hero-tile-step-delay));
+}
+
+/* Bright stroke along the top of each step */
+.rimTop {
+  --edge-t: var(--hero-tile-edge-outline);
+}
+
+/* Lit state (cursor, ambient pulse, highlighted step) is a layer that fades in */
+.tile::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: 0;
+  background: color-mix(in srgb, var(--hero-light) 80%, white);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.42),
+    0 0 26px color-mix(in srgb, var(--hero-light) 48%, transparent);
+  transition: opacity 420ms ease;
+}
+
+@keyframes tileIn {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.96);
+  }
+}
+
+.tile svg {
+  position: relative;
+  width: var(--hero-tile-icon-size);
+  height: var(--hero-tile-icon-size);
+}
+
+/* Ambient pulse (JS adds/removes): a gentle version of the lit layer */
+.lit::before {
+  opacity: 0.45;
+  transition-duration: 900ms;
+}
+
+/* Tile under the cursor: lights up at once, fades after the cursor leaves */
+.hot {
+  z-index: 1;
+  color: var(--palette-paper-0);
+}
+
+.hot::before {
+  opacity: 1;
+  transition-duration: 90ms;
+}
+
+.trail::before {
+  transition-duration: var(--hero-tile-trail);
+}
+
+/* Highlighted step tile (carries the card) */
+.featured {
+  z-index: 1;
+  color: var(--palette-paper-0);
+}
+
+.featured::before {
+  opacity: 1;
+  background: color-mix(in srgb, var(--hero-light) 72%, #abffff);
+  box-shadow:
+    inset 0 0 0 1px #ffffffaa,
+    0 0 56px 13px color-mix(in srgb, color-mix(in srgb, var(--hero-light) 70%, #6dffff) 51%, transparent);
+}
+
+/* ---------- Light beams falling down two column gaps */
+.beam {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, transparent, rgb(255 255 255 / 0.08) 40%, rgb(255 255 255 / 0.12));
+  animation: glowIn 1200ms var(--motion-ease-out) 900ms both;
+}
+
+.beam::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 1px;
+  height: 120px;
+  background: linear-gradient(to bottom, transparent, var(--color-glow), transparent);
+  animation: fall 5.5s linear infinite;
+  animation-delay: calc(1.4s + var(--b) * 2.4s);
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(-120px);
+  }
+  to {
+    transform: translateY(100vh);
+  }
+}
+
+/* ---------- Floating status card */
+.card {
+  position: absolute;
+  z-index: 2;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px 9px 12px;
+  background: var(--hero-card-bg);
+  border: 1px solid var(--hero-card-border);
+  border-radius: var(--hero-card-radius);
+  backdrop-filter: blur(18px) saturate(1.5);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  box-shadow: var(--hero-card-shadow);
+  white-space: nowrap;
+  animation:
+    cardIn 800ms var(--motion-ease-out) 1500ms both,
+    float 6s ease-in-out 2300ms infinite alternate;
+}
+
+.card::after {
+  /* small stem down to the tiles */
+  content: '';
+  position: absolute;
+  right: calc(var(--tile-px, var(--hero-tile-size)) / 2);
+  top: 100%;
+  width: 1px;
+  height: 10px;
+  background: rgb(255 255 255 / 0.35);
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-6px);
+  }
+}
+
+.cardDot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--hero-light) 55%, white);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--hero-light) 22%, transparent);
+  animation: ping 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes ping {
+  to {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--hero-light) 34%, transparent);
+  }
+}
+
+.cardText {
+  display: grid;
+  gap: 2px;
+}
+
+.cardTitle {
+  font-family: var(--font-ui);
+  font-size: 0.84375rem;
+  font-weight: var(--fw-medium);
+  line-height: 1.25;
+  color: var(--palette-paper-0);
+}
+
+.cardMeta {
+  font-family: var(--font-mono);
+  font-size: 0.71875rem;
+  font-weight: var(--fw-medium);
+  line-height: 1.35;
+  color: rgb(255 255 255 / 0.68);
+}
+
+/* ---------- Breakpoints: where the staircase starts and how tall it begins */
+@media (min-width: 810px) {
+  .layer {
+    --hero-tile-start: 0.55;
+    --hero-tile-base: 2;
+    --hero-tile-safe: 0.38;
+  }
+  .card {
+    display: flex;
+  }
+}
+
+@media (min-width: 810px) {
+  .layer {
+    --hero-tile-plateau: 4;
+  }
+}
+
+@media (min-width: 1280px) {
+  .layer {
+    --hero-tile-start: 0.5;
+    --hero-tile-base: 2;
+    --hero-tile-safe: 0.42;
+    --hero-tile-cols: 9;
+  }
+}
+
+/* ---------- Reduced motion: static staircase, no loops */
+@media (prefers-reduced-motion: reduce) {
+  .sky,
+  .light,
+  .tile,
+  .beam,
+  .card,
+  .cardDot {
+    animation: none;
+  }
+  .beam::after {
+    display: none;
+  }
+}

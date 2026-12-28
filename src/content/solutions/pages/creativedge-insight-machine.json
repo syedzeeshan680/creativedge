@@ -1,0 +1,87 @@
+{
+ "slug": "creativedge-insight-machine",
+ "source": "https://www.cubix.co/solutions/cubix-insight-machine/",
+ "label": "Cubix Insight Machine",
+ "metaTitle": "Insight Machine Learning Solution - Cubix",
+ "description": "Utilize our Machine Learning solution for autopilot data analysis, image processing, and predictive modeling to enhance business operations effortlessly.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Advanced Machine Learning Solution",
+   "text": [
+    "Unlock the power of data with our advanced machine learning services. Let our intelligent machine learning solution analyze your organization's data on autopilot."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Empower your future with machine learning solutions company",
+   "text": [
+    "Use powerful machine learning solutions to effortlessly predict outcomes with intuitive GUI, no coding needed."
+   ],
+   "items": [
+    {
+     "title": "ML Modern Solutions",
+     "text": "It empowers data scientists, developers, and people in business to bring and build greater machine learning development models to production."
+    },
+    {
+     "title": "Cube Sight",
+     "text": "Image Analysis at its finest, Cube Sight extracts the needed information from digital images leveraging digital image processing techniques and Machine Learning models."
+    },
+    {
+     "title": "Cube Match",
+     "text": "Cube Match obtains information system resources through scanning a collection of information resources and compiling them."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Create new project",
+     "text": "Creating your machine learning project to start training data sets, predicting targets, and extracting the result is super easy. Just log in with your username and password along with providing the first details."
+    },
+    {
+     "title": "Upload file",
+     "text": "Machine learning data can be uploaded in various file types including CSV, Excel sheet, Google sheet, etc. Pick the data of your choice and make it a project."
+    },
+    {
+     "title": "Prediction prerequisites",
+     "text": "Give data fields and choose the prediction you want. Insight Machine learning solution includes automatic as well as manual predictive features. It includes parameter tuning along with displaying data details."
+    },
+    {
+     "title": "Generating result",
+     "text": "The Insight Machine Learning solution uses the set of an algorithm that is best suitable for your query and will predict an absolute result according to the uploaded data and given parameters."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Transform Your Business with cutting-edge machine learning Solutions",
+   "text": [],
+   "items": [
+    {
+     "title": "Advanced Data Analysis",
+     "text": "Harness the power of machine learning services for in-depth data insights, driving informed decisions."
+    },
+    {
+     "title": "Tailored Solutions",
+     "text": "Our ML consulting services provide customized strategies for your unique business needs, ensuring optimal results."
+    },
+    {
+     "title": "Streamlined Operations",
+     "text": "Boost efficiency with ML modern solutions, automating processes and enhancing productivity across your organization."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Witness the epic journey of Cubix insight machine",
+   "text": [
+    "Explore how our ML solutions boost efficiency, drive growth, and unlock insights for your business.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

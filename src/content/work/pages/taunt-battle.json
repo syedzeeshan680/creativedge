@@ -1,0 +1,115 @@
+{
+ "slug": "taunt-battle",
+ "source": "https://www.cubix.co/work/taunt-battle/",
+ "label": "Taunt Battleworld",
+ "metaTitle": "Taunt Battleworld - NFT Combat Game - Cubix",
+ "description": "Cubix developed an engaging NFT combat game with strategic multiplayer battles rewarding engagement within a wrecked environment.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "NFT-Based Engage-to-Earn Strategic Simulation Game",
+   "text": [
+    "Video Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "Set in a dystopian future, Taunt Battleworld invites players into a post-apocalyptic world where the remnants of Earth battle for supremacy. This NFT-based fighting game simulator stands out with its engage-to-earn model, blending combat strategies with the unique element of taunting opponents to gain an edge."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Strategic Gameplay meets mythological warfare",
+   "text": [
+    "Taunt Battleworld revolutionizes the fighting genre by combining strategic gameplay with the lore of mythological warriors. Players fight through a universe of 25,000 summoned warriors, engaging in tactical battles where taunting is as crucial as fighting. Every battle is a step into a mythical journey where strategy and bravado lead to triumph.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "Node.js",
+    "JavaScript",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Mythical warriors faceoff with Apocalyptic chaos",
+   "text": [
+    "Step into Taunt Battleworld - this is where gods' chosen fighters battle for the ages, with each taunt and strike echoing through the ravaged lands.",
+    "Combining Strategy With engage-to-earn mechanics",
+    "In Taunt Battleworld, strategy is your greatest weapon. Master the art of taunting and combine it with your combat skills to dominate battles."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Powerful, engaging & Myth-inspired universe",
+   "text": [
+    "Engage in breathtaking player-vs-player duels, earn through engagement, and reach a legendary status in a world of innovation and excitement."
+   ],
+   "tags": [
+    "Collaboration with Taunt Battleworld",
+    "Crafting Immersive Gameplay",
+    "Blockchain Integration to Engage-to-earn",
+    "Innovative Multi-chain Gaming Experience"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The Mythology And strategy of taunt battleworld",
+   "text": [
+    "Taunt Battleworld is a tapestry of artistic excellence and strategic depth, setting new standards in blockchain gaming. Standout features include:"
+   ],
+   "tags": [
+    "Mythological Characters and Lore-Driven Gameplay",
+    "Engage-to-Earn: A Revolutionary Gaming Mechanic",
+    "Diverse Warrior Roster with Unique Abilities",
+    "Strategic Taunting Mechanism as a Game Changer",
+    "Player-Centric Economy with NFT Integration"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game Assets",
+   "text": [
+    "Elevate your gaming experience with a stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

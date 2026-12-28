@@ -1,0 +1,106 @@
+{
+ "slug": "likeman",
+ "source": "https://www.cubix.co/work/likeman/",
+ "label": "Likeman",
+ "metaTitle": "Likeman - Maze Action Gaming featuring Social Sharing - Cubix",
+ "description": "Cubix has developed a gaming mobile application 'Likeman' that combines the classic elements of maze action gaming with contemporary features of social sharing.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Action-Packed Pacman Style Maze Game for Mobile",
+   "text": [
+    "Mobile Gaming"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "Likeman is a game designed based on Pacman that allows players to compete in maze-based levels while incorporating social sharing aspects. Players navigate through mazes, consuming items, avoiding or defeating enemies to collect points and 'Likes' that can be shared socially."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Nostalgic Gameplay with modern twists",
+   "text": [
+    "Likeman pays homage to classic maze gaming roots with familiar characters and gameplay in 2D pixelated style. It brings innovation by adding power-ups, social sharing of scores/achievements and competitive multiplayer chase levels. The game aims to deliver retro fun with contemporary connectivity.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our Challenge",
+   "text": [
+    "The challenge was to develop Likeman with seamless gameplay, balancing retro aesthetics with social features, ensuring stable performance across platforms/devices.",
+    "Redefine domino gaming with Customizable avatars",
+    "Enter a new era of avatar creation in DEW, where players redefine personal expression by crafting captivating and distinct avatars that embody their individuality"
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "tags",
+   "heading": "Scholarships Inspiring greatness",
+   "text": [
+    "DEW's innovative scholarship system empowers aspiring strategists, offering inspiring opportunities and recognition that fuel ambition, igniting a passion for excellence in this groundbreaking game"
+   ],
+   "tags": [
+    "Collaborative Ideation with Stakeholders",
+    "Meticulous Design and Development",
+    "Innovative NFT Integration",
+    "Seamless Multiplatform Deployment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Simplifying Your gaming experience with Every tap",
+   "text": [
+    "Likeman's interface focuses on combining classic elements of maze action gaming with contemporary features of social sharing. Key features include:"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless gameplay mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game Assets",
+   "text": [
+    "Elevate your gaming experience with stunning and diverse collection of meticulously crafted assets",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

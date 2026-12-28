@@ -1,0 +1,343 @@
+{
+ "slug": "hospitality",
+ "source": "https://www.cubix.co/industries/hospitality-software-development/",
+ "label": "Hospitality",
+ "metaTitle": "Hospitality Software Development Services | Cubix",
+ "description": "Cubix delivers custom hospitality software development services for guest apps, service platforms, loyalty programs, CRM systems, and API integration.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Hospitality Software Development Services",
+   "text": [
+    "Cubix delivers custom hospitality software development services for guest experiences, service operations, and connected hospitality platforms."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Hospitality Software Developers You Can Rely on",
+   "text": [],
+   "stats": [
+    {
+     "value": "350+",
+     "label": "Team Members"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "94%",
+     "label": "Conversion Rate"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Secure Hospitality Software Development",
+   "text": [
+    "Our hospitality software developers account for privacy, payment security, accessibility, and operational needs from day one."
+   ],
+   "items": [
+    {
+     "title": "PCI DSS",
+     "text": "We design payment workflows with cardholder data protection, restricted access, encryption, and secure transaction handling."
+    },
+    {
+     "title": "ISO 9001",
+     "text": "Our quality practices guide requirements, documentation, testing, and delivery for consistent hospitality software development."
+    },
+    {
+     "title": "EMV",
+     "text": "We support secure card-present payment integrations across compatible point-of-sale (POS) systems."
+    },
+    {
+     "title": "ISO 27001",
+     "text": "We apply information security practices across development, managing risks to guest data, applications, and connected systems."
+    },
+    {
+     "title": "GDPR",
+     "text": "For platforms serving people in the EEA, we address lawful processing, consent, data rights, and retention requirements."
+    },
+    {
+     "title": "SOC 2",
+     "text": "We design hospitality platforms with security, availability, and confidentiality controls for SOC 2 readiness."
+    },
+    {
+     "title": "CCPA/CPRA",
+     "text": "For California users, we address privacy requirements for personal data, consumer requests, disclosures, and data sharing."
+    },
+    {
+     "title": "ADA",
+     "text": "We design accessible interfaces for guests and staff using assistive technologies."
+    },
+    {
+     "title": "KYC/AML",
+     "text": "We support identity verification and customer due diligence in hospitality payment workflows."
+    },
+    {
+     "title": "WCAG 2.1",
+     "text": "We apply accessibility practices so guests and staff can use hospitality platforms with assistive technologies and varied abilities."
+    },
+    {
+     "title": "NIST Security",
+     "text": "We use NIST-based risk practices to identify, protect, detect, respond to, and recover from security threats."
+    },
+    {
+     "title": "OWASP API Security",
+     "text": "We address API risks such as broken access control, weak authentication, data exposure, and insecure integrations."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Custom Hospitality Software Development",
+   "text": [],
+   "items": [
+    {
+     "title": "Guest Experience Architecture",
+     "text": "We connect guest profiles, service requests, loyalty rules, and CRM and POS integrations within a shared software architecture.",
+     "num": "01"
+    },
+    {
+     "title": "Service Workflow Intelligence",
+     "text": "Our developer use guest feedback and staff workflows to find where AI can improve service response and personalization.",
+     "num": "02"
+    },
+    {
+     "title": "Prototype Guest Journeys",
+     "text": "Prototyping guest messaging, service requests, and loyalty enrollment help test interactions before software development.",
+     "num": "03"
+    },
+    {
+     "title": "Cross-Functional Developers",
+     "text": "Hospitality software analysts, UX designers, and engineers build guest tools and operational integrations as one team.",
+     "num": "04"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Custom Hospitality Software Development Services",
+   "text": [
+    "Hospitality software development services for guest engagement, service, and operations."
+   ],
+   "items": [
+    {
+     "title": "Guest App Development",
+     "text": "Custom apps for guest communication, service requests, and digital experiences. iOS and Android app architecture Guest messages and requests CRM links and API integration"
+    },
+    {
+     "title": "Guest Platforms",
+     "text": "Guest platforms for profiles, preferences, requests, and updates. Guest profiles and preferences Requests and status updates Personalized content and alerts"
+    },
+    {
+     "title": "Hospitality CRM Software",
+     "text": "CRM systems for guest profiles, communication history, and service insights."
+    },
+    {
+     "title": "Loyalty Software",
+     "text": "Loyalty platforms for member enrollment, rewards, offers, and retention. Points, offers, redemption Guest activity and loyalty data"
+    },
+    {
+     "title": "Staff Workflows",
+     "text": "Software coordinating staff tasks, service requests, and daily operations. Task assignment and tracking Staff roles and automation"
+    },
+    {
+     "title": "API Integration",
+     "text": "APIs connecting guest platforms, payments, CRM, and operational systems. REST API design and integration System sync and monitoring"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Cubix for Hospitality Software Development?",
+   "text": [
+    "A hospitality software development company with 18+ years of engineering experience."
+   ],
+   "items": [
+    {
+     "title": "Guest Experience Design",
+     "text": "Our developers build around guest preferences, communication, and service requests."
+    },
+    {
+     "title": "Connected Operations",
+     "text": "We connect guest-facing platforms with staff workflows and operational systems."
+    },
+    {
+     "title": "Proven Product Delivery",
+     "text": "1,300+ digital products delivered across complex industries and use cases."
+    },
+    {
+     "title": "Guest Data Protection",
+     "text": "We apply access controls and secure data practices across guest profiles and connected platforms."
+    },
+    {
+     "title": "Clear Communication",
+     "text": "Clear milestones, documented requirements, and regular updates throughout development."
+    },
+    {
+     "title": "Flexible Architecture",
+     "text": "Modular systems support new services, third-party integrations, and changing operational needs."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Guest-and Business-Centric Hospitality Software Development",
+   "text": [
+    "Our hospitality software development services cover guest engagement, service delivery, customer management, and connected operations."
+   ],
+   "items": [
+    {
+     "title": "Guest Engagement",
+     "text": "Digital experiences that help guests communicate, access services, and manage their preferences. Personalized notifications"
+    },
+    {
+     "title": "Service Operations",
+     "text": "Systems that coordinate staff activities, service requests, and day-to-day hospitality workflows."
+    },
+    {
+     "title": "Customer Management",
+     "text": "Platforms that organize guest information, communication history, loyalty activity, and customer insights. Loyalty program management"
+    },
+    {
+     "title": "Connected Platforms",
+     "text": "Infrastructure connecting hospitality applications with payment services, business tools, and external systems. Hospitality API integration Payment gateway integration CRM and third-party integrations"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Case Studies",
+   "text": [
+    "Cubix developed R4 Outdoors, a social networking app where users discover outdoor experiences, share content, and connect with communities."
+   ],
+   "items": [
+    {
+     "title": "Project Overview",
+     "text": "Built a mobile app for sharing experiences, discovering activities, following users, and engaging with community content."
+    },
+    {
+     "title": "Solution",
+     "text": "Added user profiles, social feeds, messaging, content voting, and discovery features to encourage community interaction."
+    },
+    {
+     "title": "PartyShark - Event Management App",
+     "text": "Cubix built PartyShark, an event platform connecting hosts, guests, and vendors through event discovery, social features, and party coordination."
+    },
+    {
+     "title": "Tulsa Airport - Digital Platform",
+     "text": "Cubix built a unified digital platform for Tulsa Airport, bringing passenger information, flight updates, airport services, and navigation into one experience."
+    },
+    {
+     "title": "SpotIT - Parking Marketplace",
+     "text": "Cubix developed SpotIT, a mobile marketplace connecting parking space owners with drivers through location-based discovery, availability, bookings, and payments."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "What Could Hospitality Software Development Do for You?",
+   "text": [
+    "From guest engagement to connected operations, let's build software around your hospitality business needs."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Conversations With Our Partners",
+   "text": [],
+   "items": [
+    {
+     "name": "Vanessa Osbourne",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with..",
+     "project": "Live Safety",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Clients Say When the Project's Actually Over",
+   "text": [],
+   "items": [
+    {
+     "name": "Lauren Welsh",
+     "role": "Pediatric Anesthesiologist, PreOpApp",
+     "title": "",
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Hospitality Software Development FAQs",
+   "text": [],
+   "items": [
+    {
+     "q": "What is hospitality software development?",
+     "a": "Hospitality software development is the process of building custom digital platforms that support guest engagement, service delivery, customer management, and business operations. These solutions can include guest apps, hospitality CRM systems, loyalty platforms, staff tools, and integrations with third-party services."
+    },
+    {
+     "q": "What do hospitality software developers build?",
+     "a": "Hospitality software developers build guest-facing applications, staff management tools, customer relationship management platforms, loyalty systems, service request portals, and operational dashboards. The solution depends on the business model, existing infrastructure, and workflows that need improvement."
+    },
+    {
+     "q": "Can you build custom hospitality management software?",
+     "a": "Yes. Cubix can develop custom hospitality management software around your operational workflows, user roles, and business requirements. This may include centralized dashboards, staff coordination, guest profile management, service tracking, reporting, and integrations with existing business systems."
+    },
+    {
+     "q": "Do you develop guest apps and service platforms?",
+     "a": "Yes. We develop iOS, Android, and web-based platforms that let guests access services, submit requests, communicate with staff, manage preferences, and receive personalized updates. Our hospitality app development approach also covers guest engagement, loyalty features, and connected services."
+    },
+    {
+     "q": "Can you integrate hospitality software with POS and CRM systems?",
+     "a": "Yes. We can connect hospitality platforms with point-of-sale (POS) systems, customer relationship management (CRM) tools, payment gateways, and other business applications. Integration requirements depend on available APIs, vendor access, data formats, and the workflows that need synchronization."
+    },
+    {
+     "q": "How long does a hospitality software project take?",
+     "a": "The development timeline depends on the number of features, platform requirements, integrations, design complexity, and testing needs. A focused guest application has a different scope from an enterprise platform connecting multiple departments and business systems. We establish milestones after defining the requirements."
+    },
+    {
+     "q": "How much does custom hospitality software cost?",
+     "a": "Custom hospitality software development costs depend on the product's scope, user roles, platform selection, integrations, security requirements, and ongoing support needs. A basic application requires a different investment from a multi-module platform with AI features and complex integrations. A detailed estimate follows requirements discovery and technical planning."
+    },
+    {
+     "q": "How can AI improve hospitality software?",
+     "a": "AI can support personalized guest experiences, automated customer support, sentiment analysis, demand forecasting, and workflow automation. For example, AI-powered assistants can handle routine guest questions, while analytics can help teams identify recurring service issues and customer preferences. The right use cases depend on available data and business objectives."
+    },
+    {
+     "q": "What role does CRM play in guest management?",
+     "a": "Hospitality CRM software centralizes guest profiles, communication history, preferences, feedback, and loyalty activity. Teams can use this information to personalize interactions, segment customers, manage follow-ups, and understand engagement patterns. Custom CRM development services can connect these capabilities with existing business workflows."
+    },
+    {
+     "q": "How do you connect hospitality systems and APIs?",
+     "a": "We connect hospitality applications through REST APIs, webhooks, authentication protocols, and structured data exchange. This allows platforms to share information with payment gateways, POS systems, CRM tools, and other third-party services. Our API development guide explains the architecture and integration considerations behind reliable API connections."
+    }
+   ]
+  }
+ ]
+}

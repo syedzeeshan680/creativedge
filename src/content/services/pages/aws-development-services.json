@@ -1,0 +1,254 @@
+{
+ "slug": "aws-development-services",
+ "source": "https://www.cubix.co/aws-development-services/",
+ "label": "AWS",
+ "metaTitle": "AWS Development Services for Scalable Cloud Solutions",
+ "description": "Cubix offers end-to-end AWS development services, enabling businesses to create high-performing, secure, and scalable cloud applications.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "AWS Development Services",
+   "text": [
+    "Elevate your business with our AWS development services, delivering scalable and cost-efficient cloud solutions tailored to unique needs. Our certified AWS developers design, build, and manage cloud-native applications that transform complex ideas into intelligent solutions."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Custom AWS cloud Solutions We Offer",
+   "text": [],
+   "items": [
+    {
+     "title": "AWS Application Development Services",
+     "text": "Our AWS Application Development Services create cloud-native mobile and web applications that are secure, scalable, and optimized for high performance."
+    },
+    {
+     "title": "AWS Consulting Services",
+     "text": "Our consultants analyze your requirements and strategies to deliver comprehensive cloud development, deployment, and optimization services within the AWS environment."
+    },
+    {
+     "title": "AWS Cloud Migration Services",
+     "text": "Our AWS Cloud Migration Services manage every step of moving your on-premises applications to the cloud or migrating them between cloud platforms, ensuring a seamless transition."
+    },
+    {
+     "title": "Data and Analytics on AWS",
+     "text": "Our Data and Analytics on AWS services help organizations build real-time data pipelines, predictive analytics, and ML-powered insights to make faster and smarter decisions."
+    },
+    {
+     "title": "Cloud Managed Services",
+     "text": "Our team assists businesses in managing cloud environments, including monitoring, cost management, and performance optimization, ensuring efficient and reliable operations."
+    },
+    {
+     "title": "Integration Development Services",
+     "text": "We provide AWS integration services that connect your apps, data, and services into a single secure environment, creating robust pipelines and APIs for faster, smoother operations."
+    },
+    {
+     "title": "AWS DevOps & CI/CD Automation",
+     "text": "We follow DevOps best practices and implement CI/CD pipelines to streamline development, accelerate release cycles, and minimize operational risks."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix for Your next AWS Development project?",
+   "text": [
+    "Our certified AWS experts manage every stage, from strategy and architecture to deployment and optimization. We deliver scalable and high-performing cloud solutions."
+   ],
+   "items": [
+    {
+     "title": "Certified AWS Experts",
+     "text": "Our team consists of certified AWS professionals who bring technical expertise in cloud-native development, integrations, and modernization."
+    },
+    {
+     "title": "Customized Approach",
+     "text": "Our team is highly proficient in managing unique business requirements, ensuring optimal performance, cost efficiency, and seamless scalability."
+    },
+    {
+     "title": "Proven Methodologies",
+     "text": "Throughout your AWS project, we implement agile practices to ensure on-time delivery, quality assurance, and seamless workflow."
+    },
+    {
+     "title": "End-to-end Solutions",
+     "text": "From strategy and architecture to development, migration, integration, and ongoing management, we provide complete AWS solutions."
+    },
+    {
+     "title": "Cutting-edge Technologies",
+     "text": "Our team leverages the latest AWS tools and services to deliver innovative and future-ready solutions."
+    },
+    {
+     "title": "Maintenance and Support",
+     "text": "Our team provides continuous monitoring, maintenance, and optimization to keep your cloud infrastructure running smoothly."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our AWS deployment Process",
+   "text": [
+    "From idea to deployment, we ensure your AWS applications are built for success."
+   ],
+   "items": [
+    {
+     "title": "Discovery and Planning",
+     "text": "Our team designs a tailored AWS architecture and roadmap based on your business goals, technical requirements, and success metrics.",
+     "num": "01"
+    },
+    {
+     "title": "Team Setup & Onboarding",
+     "text": "We assemble a team of cloud architects, DevOps engineers, and application developers to ensure seamless project execution.",
+     "num": "02"
+    },
+    {
+     "title": "Continuous Integration",
+     "text": "We implement tools like AWS CodePipeline and CodeBuild to automate builds and testing, ensuring high-quality, reliable code and stable and reliable deployment.",
+     "num": "03"
+    },
+    {
+     "title": "Continuous Delivery",
+     "text": "We set up deployment pipelines, automated release processes, and Infrastructure-as-Code to maintain reliability and quality.",
+     "num": "04"
+    },
+    {
+     "title": "Monitoring and Feedback",
+     "text": "Our team monitors application performance and provides actionable feedback to help quickly identify and resolve issues.",
+     "num": "05"
+    },
+    {
+     "title": "Improvement and Optimization",
+     "text": "We continuously optimize performance, manage costs, and update features to meet evolving business needs and compliance requirements.",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

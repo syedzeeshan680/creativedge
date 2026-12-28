@@ -1,0 +1,213 @@
+{
+ "slug": "taxi-booking",
+ "source": null,
+ "label": "Taxi Booking",
+ "metaTitle": "Taxi Booking App Development Solution | Cubix",
+ "description": "Launch your own ride-hailing service with rider, driver and admin apps, real-time dispatch, dynamic fares and in-app payments built to scale city by city.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Taxi and Ride-Hailing App Solution",
+   "text": [
+    "Launch your own ride-hailing service with rider, driver and admin apps, real-time dispatch, dynamic fares and in-app payments built to scale city by city."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Mobility Businesses",
+   "text": [
+    "Fleets lose rides to long waits, manual dispatch and cash leakage."
+   ],
+   "items": [
+    {
+     "title": "Manual Dispatch",
+     "text": "Automated matching sends each request to the best nearby driver in seconds, without a call centre."
+    },
+    {
+     "title": "Idle Drivers and Long Waits",
+     "text": "Live demand maps and surge zones move drivers to where riders are waiting."
+    },
+    {
+     "title": "Cash and Fare Disputes",
+     "text": "Upfront fares, in-app payments and trip receipts make every ride transparent."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Three Connected Apps",
+   "text": [
+    "Riders, drivers and operators share one real-time platform."
+   ],
+   "items": [
+    {
+     "title": "Rider App",
+     "text": "Book now or later, see an upfront fare, track the car live, pay in-app, share the trip and rate the driver."
+    },
+    {
+     "title": "Driver App",
+     "text": "Go online, accept nearby requests, navigate to pickup and drop-off, and see earnings and payouts."
+    },
+    {
+     "title": "Admin and Dispatch Panel",
+     "text": "Manage drivers, vehicles, fares, zones, promotions, support tickets and live operations from one dashboard."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Features for Ride-Hailing",
+   "text": [
+    "Every feature riders expect, plus the controls operators need."
+   ],
+   "items": [
+    {
+     "title": "Booking",
+     "list": [
+      "Ride now and scheduled rides",
+      "Multiple vehicle classes",
+      "Upfront fare estimates",
+      "Multi-stop trips"
+     ]
+    },
+    {
+     "title": "Dispatch",
+     "list": [
+      "Nearest-driver matching",
+      "Surge and zone pricing",
+      "Heat maps of demand",
+      "Manual override for operators"
+     ]
+    },
+    {
+     "title": "Safety",
+     "list": [
+      "Driver document verification",
+      "SOS and trip sharing",
+      "Ratings for riders and drivers",
+      "Trip history and audit trail"
+     ]
+    },
+    {
+     "title": "Payments",
+     "list": [
+      "Cards, wallets and cash",
+      "Promo codes and referrals",
+      "Driver wallet and payouts",
+      "Corporate accounts and invoices"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How a Ride Works",
+   "text": [
+    "A smooth journey from request to receipt."
+   ],
+   "items": [
+    {
+     "title": "Request",
+     "text": "The rider sets pickup and destination and sees the fare upfront."
+    },
+    {
+     "title": "Match",
+     "text": "The system offers the trip to the best nearby available driver."
+    },
+    {
+     "title": "Pickup",
+     "text": "Both sides track each other live until the rider is on board."
+    },
+    {
+     "title": "Trip",
+     "text": "Navigation, live location sharing and safety tools run throughout the ride."
+    },
+    {
+     "title": "Pay and Rate",
+     "text": "Payment is taken automatically, a receipt is sent and both sides leave a rating."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Real-time location at scale, with reliable maps and payments."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "WebSockets",
+    "Google Maps",
+    "Mapbox",
+    "Stripe",
+    "Twilio",
+    "Background Location"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "What an owned ride-hailing platform delivers."
+   ],
+   "items": [
+    {
+     "title": "More Completed Trips",
+     "text": "Faster matching and smarter positioning reduce cancelled requests."
+    },
+    {
+     "title": "Less Cash Leakage",
+     "text": "In-app payments and digital receipts give full control of every fare."
+    },
+    {
+     "title": "Higher Driver Utilisation",
+     "text": "Demand maps keep drivers busy instead of circling empty."
+    },
+    {
+     "title": "Launch New Cities Fast",
+     "text": "Zones, fares and vehicle types are configured, not rebuilt."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Questions fleet owners and mobility founders ask most."
+   ],
+   "items": [
+    {
+     "q": "Can we use it for an existing taxi fleet?",
+     "a": "Yes. Fleet owners use it to digitise dispatch for their own drivers, and startups use it to launch a new ride-hailing brand."
+    },
+    {
+     "q": "Can we offer different vehicle types?",
+     "a": "Yes. You can configure economy, premium, bikes, vans or any class, each with its own fare rules."
+    },
+    {
+     "q": "Do you support corporate and scheduled rides?",
+     "a": "Yes. Scheduled bookings and corporate accounts with monthly invoicing are part of the platform."
+    },
+    {
+     "q": "How is driver safety and verification handled?",
+     "a": "Drivers upload documents for admin approval, and trips include SOS, trip sharing and two-way ratings."
+    }
+   ]
+  }
+ ]
+}

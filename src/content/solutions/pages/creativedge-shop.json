@@ -1,0 +1,99 @@
+{
+ "slug": "creativedge-shop",
+ "source": "https://www.cubix.co/solutions/cubix-shop/",
+ "label": "Cubix Shop",
+ "metaTitle": "E-commerce Software Development - Cubix Shop",
+ "description": "Scale your business effortlessly with Cubix's e-commerce solution for efficient inventory management, packaging, distribution, and geolocation tracking.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Ready - Made Ecommerce Solution",
+   "text": [
+    "Fuel your eCommerce growth with Cubix’s enterprise e-commerce development solution to scale your business, maximize profits, and enhance brand retention."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Watch Your sales soar with Our Ecommerce Software Development Company",
+   "text": [
+    "Cubix Shop is a one-stop marketplace ecommerce software development solution for addressing your various business needs."
+   ],
+   "items": [
+    {
+     "title": "Inventory Management",
+     "text": "Stock the delivered and purchased products with the vendor management system using our ecommerce software development solution."
+    },
+    {
+     "title": "Packaging Management",
+     "text": "Design various packaging models for the added inventories in the system with our ecommerce software development company."
+    },
+    {
+     "title": "Product Management",
+     "text": "Utilize our Enterprise ecommerce development solution to place and manage all your products in the right place — the content, including all aspects."
+    },
+    {
+     "title": "Distribution Management",
+     "text": "Manage your orders in a timely with a rapid distribution management system made easy with our ecommerce software development services."
+    },
+    {
+     "title": "Content Management System",
+     "text": "Thanks to our expertise as custom e-commerce software developers, the CMS allows the admin to create FAQs, testimonials, tutorials, file uploads, About Us, etc."
+    },
+    {
+     "title": "Payment Method",
+     "text": "Our ecommerce software development company integrates an advanced payment system within your ecommerce solution."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Platform Modules",
+   "text": [],
+   "items": [
+    {
+     "title": "Tracking simplified",
+     "text": "Track your deliveries on the go. Cubix Commerce, an e-commerce software development service, is integrated with a geolocation tracking system that tracks your shipments, delivery item allocation, payment tracking, and the complete sequence of order fulfillment."
+    },
+    {
+     "title": "Intuitive dashboard",
+     "text": "Manage your sales, profit, and revenue using the dashboard of the Cubix enterprise e-commerce development service. Optimize your business with predictive analysis of your online store. Moreover, leverage features, including inventory management, growth tracking, etc."
+    },
+    {
+     "title": "Key extensions",
+     "text": "Cubix enterprise e-commerce development solution has all the right extensions to enhance the functionalities of your e-commerce or ERP platform. They are easily integrable and essential for optimizing your business."
+    },
+    {
+     "title": "Push notifications",
+     "text": "You can set notifications for clients and customers, prioritizing what and when to be notified. The feature will automatically alert you when the configured action is performed."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Boost Your Business with Ecommerce Software Development solution",
+   "text": [],
+   "items": [
+    {
+     "title": "Enhanced Efficiency",
+     "text": "Streamline processes, boost productivity, and drive growth with real-time data."
+    },
+    {
+     "title": "Improved Customer Experience",
+     "text": "Optimize sales, profit, and revenue with an intuitive dashboard and predictive analysis."
+    },
+    {
+     "title": "Cost Savings",
+     "text": "Experience significant cost savings through enhanced operational efficiency and rapid ROI."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Our Ecommerce Software Development in action",
+   "text": [
+    "See how this innovative e-commerce software development solution revolutionizes online retail experiences.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

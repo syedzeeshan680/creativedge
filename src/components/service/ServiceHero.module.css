@@ -1,0 +1,148 @@
+.hero {
+  position: relative;
+  display: flex;
+  min-height: max(var(--hero-min-height-px), 88svh);
+  overflow: hidden;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Topic visual: on desktop its motif sits between the title and the intro. Below
+   1280px the title spans the full width, so the crop keeps the motif clear of it
+   (phones: right edge, the tone's glows; tablets: zoomed from the left edge so the
+   motif sits at the right edge, past the end of the title). */
+.backdrop {
+  --bd-position: 100% center;
+}
+
+@media (min-width: 810px) {
+  .backdrop {
+    --bd-position: 0% center;
+    --bd-scale: 1.4;
+    --bd-origin: 0% 50%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .backdrop {
+    --bd-position: 72% center;
+    --bd-scale: 1;
+    --bd-origin: center;
+  }
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-9);
+  width: 100%;
+  padding-top: calc(var(--nav-height) + var(--hero-pad-top) + var(--space-6));
+  padding-bottom: var(--hero-pad-bottom);
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.crumbs li + li::before {
+  content: '/';
+  margin-right: var(--space-2);
+  color: var(--color-text-subtle);
+}
+
+.crumbs a:hover {
+  color: var(--color-accent);
+}
+
+.crumbs [aria-current] {
+  color: var(--color-text);
+}
+
+.grid {
+  row-gap: var(--space-7);
+  align-items: end;
+}
+
+.main {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.title {
+  font-size: clamp(2.5rem, 1.4rem + 4.4vw, 5.5rem);
+}
+
+.aside {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+}
+
+.text {
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body);
+  color: var(--color-text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+/* Proof cues under the actions: rating, products shipped, years */
+.proof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  padding-top: var(--space-4);
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.proof li {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.proof strong {
+  font-family: var(--font-display);
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-medium);
+  color: var(--color-text);
+}
+
+.proof span {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 810px) {
+  .main,
+  .aside {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1280px) {
+  .main {
+    grid-column: 1 / 4;
+    padding-right: var(--space-8);
+  }
+  .aside {
+    grid-column: 4 / 5;
+  }
+}

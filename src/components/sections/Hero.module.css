@@ -1,0 +1,152 @@
+/* ==========================================================================
+   HERO: animated tile staircase (HeroTiles) behind a left-aligned copy
+   block: headline → lead → two buttons.
+   All sizes, colours and timings come from tokens.css → "13. Hero",
+   "15b. Buttons" and "Hero tile staircase".
+   ========================================================================== */
+
+.hero {
+  --hero-scroll: 0px;
+  position: relative;
+  height: var(--hero-height);
+  min-height: var(--hero-min-height-px);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--palette-ink-900);
+  color: var(--color-text);
+}
+
+/* ---------- Background stack ------------------------------------------- */
+
+.bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.parallax {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(0, calc(var(--hero-scroll) * var(--hero-parallax)), 0);
+  will-change: transform;
+}
+
+/* Progressive blur at the top edge (stacked masked backdrop blurs) */
+.blur {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 30%;
+  pointer-events: none;
+}
+
+.blur span {
+  position: absolute;
+  inset: 0;
+}
+
+.blur span:nth-child(1) {
+  backdrop-filter: blur(0.5px);
+  mask-image: linear-gradient(to top, transparent 0%, #000 40%);
+}
+.blur span:nth-child(2) {
+  backdrop-filter: blur(1.5px);
+  mask-image: linear-gradient(to top, transparent 30%, #000 60%);
+}
+.blur span:nth-child(3) {
+  backdrop-filter: blur(3px);
+  mask-image: linear-gradient(to top, transparent 55%, #000 80%);
+}
+.blur span:nth-child(4) {
+  backdrop-filter: blur(6px);
+  mask-image: linear-gradient(to top, transparent 75%, #000 100%);
+}
+
+/* ---------- Content ---------------------------------------------------- */
+
+.content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: calc(var(--hero-pad-top) + var(--nav-control-height) + var(--space-9));
+  padding-bottom: var(--hero-pad-bottom);
+  pointer-events: none; /* the tiles below react to the cursor */
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: var(--hero-copy-max);
+  pointer-events: auto;
+}
+
+/* Entrance: rises 10px and fades in, staggered by --i */
+.in {
+  animation: textIn var(--motion-duration-reveal) var(--motion-ease-out) both;
+  animation-delay: calc(var(--hero-text-delay) + var(--i, 0) * var(--hero-text-stagger));
+}
+
+@keyframes textIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+/* Headline */
+.title {
+  font-family: var(--font-display);
+  font-size: var(--hero-title-size);
+  font-weight: var(--fw-medium);
+  line-height: var(--hero-title-lh);
+  letter-spacing: var(--hero-title-ls);
+  text-wrap: balance;
+}
+
+/* Thin divider between the headline and the paragraph */
+.rule {
+  display: block;
+  width: 100%;
+  max-width: var(--hero-lead-max);
+  height: 1px;
+  margin-top: var(--hero-rule-gap-top);
+  background: var(--hero-rule-color);
+}
+
+.lead {
+  margin-top: var(--space-5);
+  max-width: var(--hero-lead-max);
+  hyphens: manual;
+  font-family: var(--font-body);
+  font-size: var(--hero-lead-size);
+  line-height: var(--lh-body);
+  color: var(--color-text-muted);
+  text-wrap: pretty;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-7);
+}
+
+/* ---------- Tablet / desktop: copy sits low on the left, a fixed distance
+   above the bottom of the hero (buttons' bottom edge → hero bottom) */
+@media (min-width: 810px) {
+  .content {
+    justify-content: flex-end;
+    padding-top: calc(var(--hero-pad-top) + var(--nav-control-height) + var(--space-6));
+    padding-bottom: var(--hero-copy-bottom);
+  }
+}
+
+/* ---------- Reduced motion: keep everything static --------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .in {
+    animation: none;
+  }
+}

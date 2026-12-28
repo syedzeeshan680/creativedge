@@ -1,0 +1,238 @@
+{
+ "slug": "shopify-website-development-services",
+ "source": "https://www.cubix.co/shopify-website-development-services/",
+ "label": "Shopify",
+ "metaTitle": "Shopify Development Services | Cubix",
+ "description": "Our Shopify development services enable business owners like you to open their dream online marketplace that boosts sales and ROI.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Shopify Development Services",
+   "text": [
+    "We’re Cubix, a leading Shopify development company, helping business owners like you create innovative storefronts that stand out, drive conversions, and reach out to more customers worldwide."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Shopify Development Services We Offer",
+   "text": [],
+   "items": [
+    {
+     "title": "Shopify Consulting & Strategy",
+     "text": "We partner with you throughout your eCommerce journey, creating an effective strategy and roadmap that’s tailored to your brand and target audience."
+    },
+    {
+     "title": "Shopify Plus Development",
+     "text": "Our teams develop highly customized Shopify Plus stores with exclusive features that power enterprise-grade online marketplaces and shopping experiences."
+    },
+    {
+     "title": "Shopify Website Development",
+     "text": "With Shopify’s versatile theming architecture and custom templates, we build high-converting, SEO-optimized, and mobile-ready online storefronts."
+    },
+    {
+     "title": "Shopify App Development",
+     "text": "Our custom Shopify apps offer features like order tracking, content management, automated reporting, and AI assistants to help you drive conversions across channels."
+    },
+    {
+     "title": "Platform Migration & Optimization",
+     "text": "For business owners looking to migrate their storefronts to Shopify, Cubix offers end-to-end store migration and optimization solutions."
+    },
+    {
+     "title": "AI-powered Chatbot Integration",
+     "text": "We create custom AI chatbots and assistants for your Shopify stores to further enhance shopping experiences and provide intelligent 24/7 support."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What Makes Cubix a Leading shopify Development Company?",
+   "text": [],
+   "items": [
+    {
+     "title": "Extensive Shopify Expertise",
+     "text": "We have built exceptional Shopify stores for various startups and enterprises worldwide. Our Shopify developers boast remarkable mastery over architecture, theming, and APIs."
+    },
+    {
+     "title": "Agile Development Teams",
+     "text": "Our development approach is grounded in key Agile principles, allowing us to build online retail platforms that truly stand out and drive unreal profitability for your business."
+    },
+    {
+     "title": "Intuitive Online Stores",
+     "text": "We always aim to create intuitive online shopping experiences that are easy to navigate, packed with features, secure, and in keeping with your brand’s identity."
+    },
+    {
+     "title": "Secure Payment Gateways",
+     "text": "All Shopify stores we build come integrated with security controls like HTTPS and access restrictions. We also enable safe transactions with trusted payment gateways like Stripe and PayPal."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our shopify Development Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Planning",
+     "text": "We define your business goals, analyze your current tech stack and workflows, and create an actionable eCommerce development roadmap.",
+     "num": "01"
+    },
+    {
+     "title": "Design & Prototyping",
+     "text": "With custom Shopify themes, our team designs interfaces and experiences with intuitive UX flows and layouts rendered flawlessly across devices.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "Our teams then build user-friendly Shopify websites and applications with features that make shopping fun, safe, and addictive for users.",
+     "num": "03"
+    },
+    {
+     "title": "Third-party API Integration",
+     "text": "We connect your Shopify store with third-party solutions like ERPs, payment gateways, shipping vendors, and CRMs via web APIs to expand its capabilities.",
+     "num": "04"
+    },
+    {
+     "title": "Testing & Launch",
+     "text": "We rigorously test your Shopify store and eliminate every single bug, issue, and system vulnerability that may impact performance, usability, and security.",
+     "num": "05"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "Our teams ensure your Shopify store provides a flawless, stable shopping experience by pushing timely updates and patching security vulnerabilities.",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

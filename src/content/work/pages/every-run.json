@@ -1,0 +1,101 @@
+{
+ "slug": "every-run",
+ "source": "https://www.cubix.co/work/every-run/",
+ "label": "EveryRunn",
+ "metaTitle": "EveryRunn - Health & Fitness Tracking App - Cubix",
+ "description": "Cubix has developed a health and fitness tracking application to track user’s physical activities for a healthy life journey.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Running & Fitness App with Social Sharing Features",
+   "text": [
+    "Health & Fitness, Social Networking"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "EveryRunn is a dynamic platform that propels runners towards their fitness goals by offering tools to track performance, discover running spots, and connect with a community of enthusiasts. It serves as a digital nexus for runners, enabling them to share experiences, participate in events, and foster a culture of health and motivation."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Streamline Your running experience",
+   "text": [
+    "Developed by Cubix, EveryRunn stands out by providing a comprehensive suite of features designed for runners of all levels. From tracking your running story to discovering local events and spots, the app is a one-stop solution for anyone looking to enhance their fitness routine.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The challenge was to create an engaging and functional app needed to offer performance tracking, community building, and motivational features to support runners of all levels."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Investigate the needs of runners and the features they seek in a running app.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Design an app with robust tracking, social networking, and event participation features.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Develop a user-friendly interface that combines performance tracking with social engagement.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Ensure the app's accuracy in tracking and its reliability in fostering community engagement.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch the app across iOS and Android platforms to cater to a wide audience of runners.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Run, track, connect: Everyrunn Features",
+   "text": [
+    "Everyrunn brings runners together through shared experiences and goals. The app's standout features include:",
+    "Performance Stasts: Comprehensive tracking of runs & fitness progress.",
+    "Event Participation: Join & create running events to build community.",
+    "Running Spot Discovery: Find and share favorite running locations."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empower Your running Journey",
+   "text": [
+    "From live GPS tracking for safety to connecting with iTunes for an enhanced experience, Everyrunn introduces an intuitive app for runners to connect, compete, and share their passion for running."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your personal running companion",
+   "text": [
+    "EveryRunn redefines the running experience by seamlessly integrating performance tracking with social networking. This platform offers runners a unique way to monitor their progress, connect with peers, and engage in local events, all aimed at promoting a healthier lifestyle. With EveryRunn, users have immediate access to running spots, live tracking for safety, and the ability to enjoy music from their iTunes library, enriching their fitness journey.",
+    "The app's commitment to building a vibrant community of runners underscores Cubix's dedication to developing solutions that not only meet but exceed the expectations of fitness enthusiasts, making EveryRunn an essential tool for anyone passionate about running."
+   ]
+  }
+ ]
+}

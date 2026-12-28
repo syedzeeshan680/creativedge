@@ -1,0 +1,112 @@
+{
+ "slug": "live-safety",
+ "source": "https://www.cubix.co/work/live-safety/",
+ "label": "SES Live Safety",
+ "metaTitle": "SES Live Safety: Emergency Response & Safety Awareness App",
+ "description": "Built by Cubix, the SES Live Safety Mobile App enables organizations to create custom emergency response plans and safety guides for iOS and Android users.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Emergency Response & Safety Awareness Mobile App",
+   "text": [
+    "Organizational Safety Mobile App"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the client",
+   "text": [
+    "Safety is a crucial compliance requirement businesses must meet. Our client came to us with a purpose-driven product vision: building an app to help businesses craft custom safety and emergency response plans and protocols. Their goal was simple – helping businesses create safer working environments and make safety protocols accessible to everyone."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Driving better organizational safety measures",
+   "text": [
+    "The SES Live Safety app allows business owners to devise custom emergency response and safety plans and make critical safety guides accessible to everyone. It also works like a personal safety guide, showing the quickest paths to exits, where to find safety equipment, and what to do in emergencies.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "Node.js",
+    "PostgreSQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Businesses need custom safety protocols that align with their architecture plans. People often don't know what to do or where to go during emergencies. An easy-to-use mobile app solution was required."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The process",
+   "text": [],
+   "items": [
+    {
+     "title": "Ideation",
+     "text": "We analyze how top companies globally have aligned their safety and emergency response strategies with their architecture plans and the factors that often lead to safety systems falling short.",
+     "num": "01"
+    },
+    {
+     "title": "Competitor Analysis",
+     "text": "We carefully studied other safety apps in the market. Most of them only did one thing - send alerts. But we saw that buildings needed more. They needed a complete solution that would help before, during, and after emergencies.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Our teams designed intuitive mobile interfaces that present safety guidelines in an easily understandable and navigable manner. Everything in the app was built from scratch, tested, and refined until the client was satisfied with the overall end product.",
+     "num": "03"
+    },
+    {
+     "title": "Implementation & Testing",
+     "text": "We didn't just test in our office – we went to real buildings. Security teams, office workers, and visitors tried every feature. Valuable user feedback helped us make the app even better and easier to use.",
+     "num": "04"
+    },
+    {
+     "title": "Launch & Support",
+     "text": "Once we had the go-ahead from our client, we deployed and launched the app across iOS and Android while providing continuous support for future updates and feature additions.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Transforming safety & emergency response protocols",
+   "text": [
+    "Our teams built an intuitive mobile app that helps businesses make their workplaces safer and allows users to respond effectively to emergencies.",
+    "We created interfaces that are easy to use, even during emergencies.",
+    "Organizations can update safety information and provide notifications.",
+    "We added voice-guided instructions through text-to-speech technology."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Real-time gps navigation to safety exits",
+     "text": "The SES Live Safety App makes finding the quickest way out during an emergency easier than ever. It uses your phone's GPS to show where you are in the building and guides you to the nearest safe exit."
+    },
+    {
+     "title": "Enabling organizations to act first during emergencies",
+     "text": "Our app helps organizations move from reacting to emergencies to preventing them. It sends instant alerts to everyone in the building. Whether it's a blocked exit, a fire alarm test, or an emergency drill, users get clear instructions right on their phones."
+    }
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Built an admin portal that lets organizations update safety protocols",
+    "Successfully deployed the app solution across various buildings"
+   ]
+  }
+ ]
+}

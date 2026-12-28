@@ -1,0 +1,268 @@
+{
+ "slug": "sports",
+ "source": "https://www.cubix.co/industries/sports-software-development/",
+ "label": "sports",
+ "metaTitle": "Sports Software Development Services | Cubix",
+ "description": "Build custom sports and fitness software with Cubix. Explore sports software development services for team management, athlete analytics, gym operations, and more.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Sports Software Development Services",
+   "text": [
+    "Cubix delivers sports software development services for teams, clubs, gyms, and fitness businesses, covering operations, performance, and member management."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Your Sports Software Development Company",
+   "text": [],
+   "stats": [
+    {
+     "value": "350+",
+     "label": "Team Members"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "94%",
+     "label": "Conversion Rate"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Engineering That Understands Sports",
+   "text": [],
+   "items": [
+    {
+     "title": "Sports Systems Architecture",
+     "text": "We map team workflows, athlete data, integrations, and real-time needs to plan scalable software architecture.",
+     "num": "01"
+    },
+    {
+     "title": "AI-Powered Sports Intelligence",
+     "text": "We assess AI applications for performance analytics, video analysis, athlete tracking, and training insights.",
+     "num": "02"
+    },
+    {
+     "title": "Interactive Product Prototyping",
+     "text": "We prototype coach dashboards, live scoring, training workflows, and analytics interfaces before development.",
+     "num": "03"
+    },
+    {
+     "title": "Dedicated Sports Developers",
+     "text": "Our analysts, designers, and engineers build sports and fitness software around your technical requirements.",
+     "num": "04"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Sports and Fitness Software Development Services",
+   "text": [
+    "Custom sports software development services for organizations, teams, gyms, and fitness businesses."
+   ],
+   "items": [
+    {
+     "title": "Sports Team Software",
+     "text": "Custom platforms for team operations, player coordination, and competition management. AI-assisted player analysis Automated league scheduling"
+    },
+    {
+     "title": "Sports Analytics Software",
+     "text": "Analytics platforms using Artificial Intelligence and ML to evaluate sports performance. Predictive performance models Real-time sports analytics"
+    },
+    {
+     "title": "Gym Management Software",
+     "text": "Connected gym platforms for memberships, facility operations, and automated workflows. Cloud-based member management"
+    },
+    {
+     "title": "Athlete Performance Software",
+     "text": "Systems combining wearable data and analytics to assess athlete performance. Biometric and GPS tracking AI-based performance insights"
+    },
+    {
+     "title": "Sports Data Platforms",
+     "text": "Data platforms that process live sports feeds, connected devices, and external systems."
+    },
+    {
+     "title": "Fitness Software Solutions",
+     "text": "Custom fitness software connecting training services, member activity, and connected equipment. AI-powered workout planning Wearable device integration Fitness equipment connectivity"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Cubix for Sports Software Development",
+   "text": [
+    "Custom software for sports operations, athlete performance, and fitness management.",
+    "We understand the workflows behind team operations, athlete training, and fitness management."
+   ],
+   "items": [
+    {
+     "title": "Technical Planning",
+     "text": "We assess platform requirements, data sources, and integrations before defining the architecture."
+    },
+    {
+     "title": "Full-Cycle Development",
+     "text": "We manage each stage of development, from requirements to testing and deployment."
+    },
+    {
+     "title": "System Integration",
+     "text": "We connect sports platforms with wearables, IoT devices and external systems."
+    },
+    {
+     "title": "Team Collaboration",
+     "text": "We keep your team involved through reviews, milestones, and clear project updates."
+    },
+    {
+     "title": "Scalable Systems",
+     "text": "We build flexible architectures that accommodate growing user bases, data volumes, and new features."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Sports Software Development for Businesses",
+   "text": [
+    "Our sports software development services cover team operations, athlete performance, fitness management, and connected sports data."
+   ],
+   "items": [
+    {
+     "title": "Team Management Software",
+     "text": "Custom platforms that help sports organizations coordinate teams, players, coaches, and competitions. Player and roster management Team scheduling and coordination League and tournament management Coach and staff dashboards Registration and payment workflows"
+    },
+    {
+     "title": "Performance Software",
+     "text": "Systems that collect and analyze athlete data to support training, performance evaluation, and development. Athlete performance tracking Wearable and biometric data integration Video and movement analysis AI-powered performance insights"
+    },
+    {
+     "title": "Gym and Facility Software",
+     "text": "Custom software for managing gym memberships, fitness services, equipment, and facility operations. Membership and subscription management Class and facility scheduling Member check-in and access control Equipment and resource management Billing and payment processing"
+    },
+    {
+     "title": "Sports Data and Analytics",
+     "text": "Data platforms that connect sports systems, process live information, and turn performance data into useful insights. Sports data feed integration Real-time scoring and statistics Sports analytics dashboards Predictive performance models Sports API development and integration"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Case Studies",
+   "text": [
+    "Cubix developed 4Par, an augmented reality golf platform that lets players practice putting and chipping indoors."
+   ],
+   "items": [
+    {
+     "title": "Project Overview",
+     "text": "Built an AR golf training platform with practice sessions and progress tracking."
+    },
+    {
+     "title": "Solution",
+     "text": "Added virtual targets, game stats, challenges, and remote instructor access."
+    },
+    {
+     "title": "Vision Sports - Fitness Marketplace",
+     "text": "Cubix developed Vision Sports, a marketplace connecting fitness enthusiasts with sellers of sports equipment, apparel, and accessories."
+    },
+    {
+     "title": "Redline Athletics - Athlete Performance",
+     "text": "Cubix built Redline Athletics, a platform for athlete training, performance testing, and progress tracking."
+    },
+    {
+     "title": "EveryRunn - Fitness Tracking",
+     "text": "Cubix built EveryRunn, a running platform that combines activity tracking, event discovery, and community features for runners."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Have a Sports Software Idea Worth Building?",
+   "text": [
+    "Turn your vision for better training, team operations, or athlete performance into custom software."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Clients Say When the Project's Actually Over",
+   "text": [],
+   "items": [
+    {
+     "name": "Lauren Welsh",
+     "role": "Pediatric Anesthesiologist, PreOpApp",
+     "title": "",
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "What is custom sports software development?",
+     "a": "Custom sports software development involves building platforms for teams, athletes, clubs, and fitness businesses around their specific operational and technical needs."
+    },
+    {
+     "q": "Custom or off-the-shelf sports software?",
+     "a": "Off-the-shelf software suits standard workflows. Custom development is better when you need specialized features, integrations, scalability, or greater control over your product."
+    },
+    {
+     "q": "What types of sports software can Cubix develop?",
+     "a": "Cubix can develop team management platforms, athlete performance systems, sports analytics software, gym management systems, training platforms, and fan engagement solutions."
+    },
+    {
+     "q": "What features should sports management software include?",
+     "a": "Common features include roster management, player profiles, team scheduling, coach dashboards, registration, payments, and performance tracking."
+    },
+    {
+     "q": "Can sports software integrate with wearables and IoT devices?",
+     "a": "Yes. Custom platforms can connect with GPS trackers, heart rate monitors, and other compatible devices. Learn more about wearable app development."
+    },
+    {
+     "q": "How does AI improve sports analytics software?",
+     "a": "AI can analyze athlete performance, identify movement patterns, evaluate game footage, and help coaches make data-informed training decisions. See AI applications in American football."
+    },
+    {
+     "q": "Can you build gym and facility booking software?",
+     "a": "Yes. Custom gym management software can handle memberships, class schedules, facility bookings, check-ins, billing, and access control."
+    },
+    {
+     "q": "Can sports software support live scores and real-time data?",
+     "a": "Yes. Sports platforms can process live scores, match events, and player statistics through sports data feeds, APIs, and real-time synchronization."
+    },
+    {
+     "q": "How do you protect athlete and member data?",
+     "a": "Common safeguards include encryption, role-based access, secure APIs, audit logs, and controlled data retention based on the platform's requirements."
+    },
+    {
+     "q": "How long does it take to develop custom sports software?",
+     "a": "Timelines depend on features, integrations, architecture, and testing requirements. Cubix defines a delivery estimate after assessing the project scope."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "wagmi",
+ "source": "https://www.cubix.co/work/wagmi/",
+ "label": "Wagmi Defense",
+ "metaTitle": "Wagmi Defense - NFT-Based Tower Defense Game - Cubix",
+ "description": "Cubix developed Wagmi Defense, a crypto-focused PvP defense game set in 3022 utilizing collectible NFT cards to protect installations and earn advantages.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Multiplayer P2E Tower Defense Strategy Game",
+   "text": [
+    "Video Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "WAGMI DEFENSE delivers immersive gameplay set in 3022, as players defend their bases against cyborgs and aliens attempting to drain the earth's core for the precious element NiFe. With engaging gameplay, unique themes, and innovative mechanics, the game has gained widespread popularity, taking the gaming world by storm."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Strategic Gameplay evolution",
+   "text": [
+    "By seamlessly blending the forces of evolution and strategy, WAGMI DEFENSE takes tower defense to new heights. Upgrade defenses, recruit formidable cyborg allies, and dive into heart-pounding player-vs-player battles. With a play-to-earn (P2E) focus, the game offers an exhilarating challenge that demands adaptation and strategic finesse.",
+    "Project duration: 3 Years"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "React",
+    "Node.js",
+    "Nakama",
+    "TypeScript",
+    "JavaScript",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "An Epic battle Between humans and cyborgs",
+   "text": [
+    "Gear up for an adrenaline-pumping clash and unleash your inner warrior as you fight against cyborgs and aliens in an epic battle for supremacy.",
+    "Blending strategy and Tower defense Gameplay",
+    "Prepare for mind-blowing tactics and tower defense mastery to build your defenses to outmaneuver your rivals and dominate the battlefield."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Futuristic Game Based on pvp and p2e Models",
+   "text": [
+    "A game like no other! WAGMI DEFENSE delivers unparalleled power and futuristic awesomeness. Engage in intense player-vs-player showdowns, earn rewards, and rise to the top of the gaming universe!"
+   ],
+   "tags": [
+    "Collaborative Vision with Wagmi",
+    "Crafting Immersive Gameplay",
+    "Blockchain Integration for P2e",
+    "Multi-chain Gaming Implementation"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The Art and lore Of wagmi defense",
+   "text": [
+    "Wagmi Defense offers a unique blend of artistry and storytelling, setting it apart in the gaming world. Here are some of its standout features:"
+   ],
+   "tags": [
+    "Hand-Drawn Sci-Fi Art by MaddSketch",
+    "Innovative, Strategic Card System",
+    "Interoperable NFT Game Collectibles",
+    "Fusion of Web3 and Mobile Gaming",
+    "Interactive, Story-Driven Gameplay",
+    "Customizable In-Game NFTs",
+    "PvP and PvE Battle Modes",
+    "Fiat and Crypto Micro-Transactions"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix: Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale development teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Game Assets",
+     "text": "Elevate your gaming experience with a stunning and diverse collection of meticulously crafted assets."
+    },
+    {
+     "title": "Who will You Choose?",
+     "text": "Select your defender: Humans or Cyborgs? Make the ultimate decision and lead your faction to victory in the epic battle of Wagmi Defense"
+    }
+   ]
+  }
+ ]
+}

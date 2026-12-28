@@ -1,0 +1,153 @@
+/* ---------- Header (light) */
+.header {
+  padding-bottom: var(--space-9);
+}
+
+.headGrid {
+  row-gap: var(--space-6);
+  align-items: end;
+}
+
+.headLink {
+  align-self: end;
+  justify-self: end;
+}
+
+.headMain {
+  display: grid;
+  gap: var(--space-6);
+  justify-items: start;
+  text-align: left;
+}
+
+.headMain :global(.t-title) {
+  font-size: var(--work-title-size);
+}
+
+/* ---------- Panels: full-bleed, each sticks so the next slides over it */
+.panel {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 640px;
+  overflow: hidden;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+.panelInner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: var(--space-9);
+  padding-bottom: var(--space-9);
+}
+
+.metaRow,
+.bottomRow {
+  align-items: end;
+  row-gap: var(--space-5);
+}
+
+.metaItem {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.metaItem strong {
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  color: var(--color-text);
+}
+
+.square {
+  width: var(--label-square);
+  height: var(--label-square);
+  background: var(--color-accent);
+}
+
+.thumb {
+  position: relative;
+  aspect-ratio: 336 / 290;
+  overflow: hidden;
+}
+
+.thumbCta {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: var(--block-btn-height);
+}
+
+.client {
+  font-family: var(--font-display);
+  font-size: var(--fs-h4);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-subheading);
+  margin-bottom: var(--space-4);
+}
+
+.desc {
+  max-width: 30ch;
+}
+
+.marker {
+  display: block;
+  width: var(--hero-marker-size);
+  height: var(--hero-marker-size);
+  margin-top: var(--space-4);
+  background: var(--hero-marker-color);
+}
+
+.tags {
+  display: grid;
+}
+
+.metaClient,
+.metaCat,
+.desktopOnly {
+  display: none;
+}
+
+@media (min-width: 810px) {
+  .headMain {
+    grid-column: 1 / -1;
+  }
+  .metaClient,
+  .metaCat {
+    display: flex;
+  }
+  .desktopOnly {
+    display: block;
+  }
+}
+
+@media (min-width: 1280px) {
+  .headLink {
+    grid-column: 4 / 5;
+    grid-row: 1;
+  }
+  .headMain {
+    grid-column: 1 / 4;
+  }
+  .metaClient,
+  .info {
+    grid-column: 3 / 4;
+  }
+  .metaCat,
+  .tags {
+    grid-column: 4 / 5;
+  }
+  .thumbCell {
+    grid-column: 1 / 2;
+  }
+}

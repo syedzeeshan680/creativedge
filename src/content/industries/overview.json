@@ -1,0 +1,160 @@
+{
+ "slug": "overview",
+ "source": "https://www.cubix.co/industries/",
+ "label": "Industries (index)",
+ "metaTitle": "Industry Expertise – Cubix",
+ "description": "Looking for industry-specific software solutions? Contact us! We have experience in various industries, including Automotive, Healthcare, Logistics, and more.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Industries We Empower & Support",
+   "text": [
+    "Drive success with industry-specific products designed to meet diverse business needs."
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Real-time Industry map",
+   "text": [],
+   "items": [
+    {
+     "title": "Today Today",
+     "text": "Organic Food Delivery App Focused on Freshness"
+    },
+    {
+     "title": "Autoconnect",
+     "text": "Automotive Marketplace for Buyers & Sellers"
+    },
+    {
+     "title": "Horof",
+     "text": "Global E-Learning App Bridging Learners & Tutors"
+    },
+    {
+     "title": "Crypto Wallet",
+     "text": "Secure Cryptocurrency Exchange Platform United States | Blockchain"
+    },
+    {
+     "title": "PartyShark",
+     "text": "Event Management App for Socializing Enthusiasts California, United States | App"
+    },
+    {
+     "title": "Redline",
+     "text": "Fitness & Training App for Custom Workouts San Diego, California | App"
+    },
+    {
+     "title": "Dynamic Web App for Long-term Financial Forecasting",
+     "text": "Dynamic Web App for Long-Term Financial Forecasting"
+    },
+    {
+     "title": "Glamic",
+     "text": "Social Networking App for Beauty Professionals"
+    },
+    {
+     "title": "Relentless",
+     "text": "Action Adventure Game for Intense Combat Fans"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why choose Cubix?",
+   "text": [],
+   "items": [
+    {
+     "title": "Customized Solution",
+     "text": "We deliver customized solutions according to industry needs, ensuring innovation, scalability, efficiency, and seamless integration for optimal digital transformation."
+    },
+    {
+     "title": "Technical Expertise",
+     "text": "Cubix provides technical expertise with cutting-edge technologies, skilled professionals, and innovative solutions to drive seamless digital transformation and industry growth."
+    },
+    {
+     "title": "Cross-Platform Compatibility",
+     "text": "We offer cross-platform compatibility that works seamlessly across industries, whether you're using web, mobile, or desktop applications."
+    },
+    {
+     "title": "Support and Maintenance",
+     "text": "We provide continuous support and maintenance to fix bugs, enhance performance, and ensure smooth operation across industries."
+    },
+    {
+     "title": "Data Security Solutions",
+     "text": "We build secure software following to industry standards, ensuring robust cyber security and data protection."
+    },
+    {
+     "title": "Scalable Solutions",
+     "text": "We develop application solutions that grow with your business, handling user data, traffic, and performance across industries."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Andres Posada",
+     "role": "Executive Director",
+     "title": "",
+     "quote": "Cubix took the time to truly understand our needs and built custom solutions around our workflows. For over 5 years, they have listened, understood, and delivered every time.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Dr. Lauren Welsh",
+     "role": "Pediatric Anesthesiologist",
+     "title": "",
+     "quote": "I highly recommend Cubix to anyone who has any crazy ideas about app creation. Again, thank you so much, Cubix, for helping support the development of PreOpApp™ Kids.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Vanessa Osbourne",
+     "role": "Founder, CEO",
+     "title": "",
+     "quote": "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI interface was outstanding, and the team was exceptionally easy to work with and communicate with.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Let's bring your vision to life",
+   "text": []
+  }
+ ]
+}

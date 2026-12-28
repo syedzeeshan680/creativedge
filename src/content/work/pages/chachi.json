@@ -1,0 +1,111 @@
+{
+ "slug": "chachi",
+ "source": "https://www.cubix.co/work/chachi/",
+ "label": "Chachi",
+ "metaTitle": "Chachi - Homemade Food & Deliver App - Cubix",
+ "description": "Cubix has developed a homemade food delivery app for the users to eat healthily and lead a stress-free life.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Homemade Food Delivery App from Local Chefs",
+   "text": [
+    "Food & Beverage, Lifestyle"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Chachi revolutionizes the way homemade food is shared and discovered, connecting food enthusiasts with local chefs. With hundreds of chefs on board, Chachi serves as a bustling platform where foodies can explore new recipes and engage with professional chefs, fostering a vibrant community of culinary exchange."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Streamline culinary discoveries",
+   "text": [
+    "Chachi stands out by offering an engaging platform for users to discover homemade food nearby. It simplifies the food discovery process with features that allow users to browse dishes or chefs, exchange contacts, and directly place orders. For chefs, it is a haven for showcasing their culinary skills and building an online business.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Kotlin",
+    "Swift"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The goal was to create a user-friendly app to facilitate a seamless exchange between foodies and chefs, ensuring a satisfying culinary experience for both parties."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Identify the needs of foodies and chefs for a digital culinary platform.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization",
+     "text": "Envision a solution that bridges the gap between homemade food enthusiasts and chefs.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Craft an app with a highly engaging user interface for meal planning and chef profiles.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "Test for user experience, ease of navigation, and reliability of the food tracking system.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment",
+     "text": "Launch the app across iOS and Android platforms to reach a broad audience.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Culinary creations, effortlessly shared",
+   "text": [
+    "Chachi is crafted to transform the homemade food landscape, featuring an intuitive meal planner, chef profiles, and real-time updates on new dishes. Food lovers love this app for:",
+    "Easy Chef Discovery: Find local chefs and their specialties with ease.",
+    "Foodie Interaction: Connect with chefs for personalized meal requests.",
+    "Fresh Recipe Updates: Get the latest homemade recipes from your area."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empower culinary passion with innovative Features",
+   "text": [
+    "With an emphasis on visual content and data protection, Chachi elevates the homemade food scene by connecting users with local chefs, enabling them to explore unique culinary experiences."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Chachi: Your gateway to culinary delights",
+   "text": [
+    "Chachi reimagines the home-cooking experience by seamlessly connecting users with a network of local chefs. It offers a user-friendly interface where food lovers can explore new dishes, engage with professional chefs, and even start their online food business. With features like meal planning, detailed chef information, and direct messaging, Chachi makes discovering and enjoying homemade food easier than ever.",
+    "The app not only caters to the cravings of foodies but also provides chefs with a platform to showcase their culinary talents and grow their customer base. Chachi's innovative approach to celebrating homemade cuisine underscores Cubix's commitment to developing niche market solutions that enhance user engagement and create dynamic communities."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Enhanced visibility for local chefs and their culinary creations.",
+    "Recognition as a leading platform for homemade food discovery."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "slug": "ayr",
+ "source": "https://www.cubix.co/work/ayr/",
+ "label": "AYR",
+ "metaTitle": "AYR - Find the Perfect Mate App - Cubix",
+ "description": "Cubix has developed a global online match-making platform for the people looking for the right ever-lasting loving partner.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "EI-Focused Matchmaking & Social Networking App",
+   "text": [
+    "Lifestyle, Relationships"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "AYR is an engaging app that helps users assess relationship compatibility and emotional intelligence through thought-provoking quizzes. The app presents situations to gauge reactions and analyzes answers to provide insight into personality traits, strengths, weakness and suitability with partners."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Embrace self-discovery and Build meaningful bonds",
+   "text": [
+    "Developed by Cubix, AYR helps users gain valuable insights about personality and suitability for different relationships through its intuitive quizzes. The questions evaluate traits like empathy, self-management and social skills to provide feedback.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "Node.js"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The challenge was to develop a comprehensive yet easy-to-use platform for AYR that would enable users to assess relationships and discover compatible partners using insightful personality analysis."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Assessing the needs of modern professionals for better work-life balance",
+     "num": "01"
+    },
+    {
+     "title": "Wellness Integration Strategy",
+     "text": "Developing a plan to combine productivity tools with mental wellness",
+     "num": "02"
+    },
+    {
+     "title": "Technical Development",
+     "text": "Utilizing advanced technologies for a robust app infrastructure",
+     "num": "03"
+    },
+    {
+     "title": "Quality Assurance",
+     "text": "Ensuring the app's functionality and user-friendliness",
+     "num": "04"
+    },
+    {
+     "title": "Deployment and User Feedback Integration",
+     "text": "Releasing the app and refining it based on user responses",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Innovative Assessments inspire self-reflection",
+   "text": [
+    "Cubix's design approach for AYR focuses on powering insightful self-discovery and interpersonal understanding.Key features include:",
+    "In-depth Surveys: Explore diverse traits for self-understanding.",
+    "Compatible Matches: Algorithm finds best matches based on assessments."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "A unique Approach to personality Assessment",
+   "text": [
+    "AYR facilitates meaningful connections completely anonymously. Users can share insights, exchange perspectives, and uncover suitable connections without revealing personal details."
+   ],
+   "label": "Solution"
+  },
+  {
+   "type": "text",
+   "heading": "Your ultimate App for Building valuable bonds",
+   "text": [
+    "Cubix's meticulous design of features led to a successful app, resonating with users. The interactive assessment flows and visual reports provided a secure and seamless experience for evaluating personality traits and nurturing interpersonal skills. Users appreciated the care taken to deliver value while respecting their privacy. The advanced matching algorithms and vivid reporting dashboards offered an illuminating experience, empowering relationships through self-awareness.",
+    "Cubix's commitment to innovative technology ensured a platform that unlocked users' true potential, fostering connections with partners who appreciate them for who they are. This focus on user experience and privacy contributed significantly to the app's success and popularity among users."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Project result",
+   "text": [
+    "Retained over 80% monthly active users with engaging new content",
+    "Achieved a 300% increase in organic social media reach in a year"
+   ],
+   "items": [
+    {
+     "title": "Rising star award for relationship assessment category",
+     "text": "Featured in top charts and editorial lists on iOS and Android stores"
+    },
+    {
+     "title": "Earned 93% positive reviews for insightful user experience",
+     "text": "Expansion to new markets, resulting in doubling the user base annually"
+    }
+   ]
+  }
+ ]
+}

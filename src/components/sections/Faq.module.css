@@ -1,0 +1,34 @@
+.grid {
+  row-gap: var(--space-8);
+}
+
+.side {
+  position: relative;
+}
+
+.sticky {
+  position: sticky;
+  top: var(--sticky-top);
+  display: grid;
+  gap: var(--space-6);
+  justify-items: start;
+}
+
+@media (min-width: 810px) {
+  .side {
+    grid-column: 1 / 2;
+  }
+  .list {
+    grid-column: 2 / 3;
+  }
+}
+
+@media (min-width: 1280px) {
+  .side {
+    grid-column: 1 / 3;
+    padding-right: var(--space-8);
+  }
+  .list {
+    grid-column: 3 / 5;
+  }
+}

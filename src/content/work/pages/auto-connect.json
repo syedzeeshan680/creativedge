@@ -1,0 +1,115 @@
+{
+ "slug": "auto-connect",
+ "source": "https://www.cubix.co/work/auto-connect/",
+ "label": "Auto-Connect",
+ "metaTitle": "Auto-Connect - Automobiles Transactions Application - Cubix",
+ "description": "Cubix has developed a platform for smooth transactions of automobiles for easy-to-track operations to better transaction and process payments.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Automotive Marketplace for Buyers & Sellers",
+   "text": [
+    "Automobiles, Marketplace"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Auto-Connect is a leading mobile app that facilitates seamless automobile transactions between dealers and buyers. Whether searching for new or used cars, this platform brings together a wide variety of four-wheelers available from authorized sellers across various locations."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "An App for automobile sellers and buyers",
+   "text": [
+    "Developed by Cubix, Auto-Connect provides access to hundreds of thousands of automobile listings just a few taps away. Comprehensive filters allow narrowing options according to make, price, body type, fuel type, and other preferences to find the best matching rides.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React",
+    "JavaScript",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Creating a seamless platform to facilitate hassle-free vehicle transactions across locations. The aim is to eliminate challenges associated with traditional methods of buying and selling automotives."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "User Research:",
+     "text": "Analyzed consumer preferences for online car shopping and selling through surveys.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Brainstormed ideas centered on trust, discovery, engagement and transactions.",
+     "num": "02"
+    },
+    {
+     "title": "Design:",
+     "text": "Crafted smooth UX for quick search filters, media-rich listings & social connectivity.",
+     "num": "03"
+    },
+    {
+     "title": "Development:",
+     "text": "Employed agile methodology to build a robust, customizable platform.",
+     "num": "04"
+    },
+    {
+     "title": "Testing:",
+     "text": "Conducted iterative evaluations to ensure performance, resilience and bug-free experience.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Streamlined experience to find Your perfect ride",
+   "text": [
+    "Cubix's approach to designing the Auto-Connect app focused on creating an immersive experience that empowers users throughout their car search and purchase journey. Key features include:",
+    "Easy Navigation: Browse through thousands of car listings effortlessly.\\",
+    "Advanced Search Filters: Find ideal cars faster using powerful filters.",
+    "Rich Vehicle Details: See Specs, photos, videos for informed decisions."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Effortless vehicle discovery made simple",
+   "text": [
+    "By streamlining search through powerful yet easy-to-use filters that give relevant options for to each user’s criteria, Auto-Connect revolutionizes how automobiles are searched and transacted online."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Auto-connect: App for hassle-free car transactions",
+   "text": [
+    "The mobile-first Auto-Connect app simplifies vehicle searches, offering advanced filters for finding reliable pre-owned and new cars nationwide. Interactive elements like high-res photos and test drive requests enhance transparency in vehicle quality.",
+    "Cubix's collaboration with Auto-Connect resulted in a secure platform for easy car searches, virtual showrooms, and transparent deals. Custom features included one-stop listings, dealer connections, and financing aid. Our team ensured smooth app performance across devices and networks.",
+    "At Cubix, we aim to transform industries with innovative technology, creating sustainable solutions that meet evolving consumer needs. Auto-Connect showcases our ability to uplift businesses and enhance experiences."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Over 5000 verified vehicle listings added within first 3 months",
+    "Streamlined car search experience through extensive inventory filters",
+    "Transparent vehicle descriptions empowering informed decisions"
+   ]
+  }
+ ]
+}

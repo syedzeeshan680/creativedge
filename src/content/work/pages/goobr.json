@@ -1,0 +1,114 @@
+{
+ "slug": "goobr",
+ "source": "https://www.cubix.co/work/goobr/",
+ "label": "Goobr",
+ "metaTitle": "Goobr - Networking App for Pets and their Owners - Cubix",
+ "description": "Cubix has developed a networking space for pets and their owners to connect, share and support each other.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Social Networking & Marketplace App for Pet Owners",
+   "text": [
+    "Social Networking for Pets and Pet Owners"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Goobr is a trailblazing social networking app dedicated to pets and their owners that facilitates the creation of pet social profiles, enabling them to connect with other pets and their owners. Developed by Cubix, Goobr has revolutionized how pet owners share care, grooming tips, and more, enriching the social lives of pets and their owners alike."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Innovative social networking for pets",
+   "text": [
+    "Goobr sought a unique solution to bring pet owners together in a digital space. This entailed developing an app where pet profiles could interact, bolstered by features like AR filters and animations, fostering a vibrant community for pet owners and their pets",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Swift",
+    "Kotlin",
+    "JavaScript",
+    "Node.js",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix faced the challenge of realizing Goobr’s vision of an engaging, interactive space for pets and their owners, with pet profiles, messaging systems, and AR integrations in it."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Conceptualization",
+     "text": "Understanding Goobr's vision and user base",
+     "num": "01"
+    },
+    {
+     "title": "Market Analysis",
+     "text": "Gauging the potential and needs of pet social networking",
+     "num": "02"
+    },
+    {
+     "title": "Technology Selection",
+     "text": "Choosing appropriate technologies for feature implementation",
+     "num": "03"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Building interactive and user-friendly pet profiles, messaging systems, and AR features",
+     "num": "04"
+    },
+    {
+     "title": "Implementation & Testing",
+     "text": "Launching the MVP and refining it based on performance and user feedback",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Blending design with functionality",
+   "text": [
+    "Cubix’s strategy integrated design and practicality, focusing on a user-friendly interface that would resonate with pet owners and their companions",
+    "UX/UI Design: Intuitive and appealing designs for easy interaction.",
+    "Creative Content: Engaging content for pet profiles and interactions.",
+    "Aligning Objectives: Design and features aligning with Goobr's goals."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Adaptable design and AR Features",
+   "text": [
+    "Creating a design that was versatile, accommodating various user preferences. Enhancing user interaction and enjoyment with unique, pet-centric animations and AR filters"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Fostering a digital community for pets and owners",
+   "text": [
+    "Goobr emerges as a trailblazing app in the world of social networking, exclusively designed for pets and their owners. This innovative platform allows for the creation and management of pet profiles, paving the way for pets and their owners to connect and share their experiences.",
+    "The design and development of Goobr by Cubix involve a blend of creativity and technical expertise. The team, focusing on the unique requirements of a pet-oriented social network, brings together diverse skills to create an app that is not only visually appealing but also functionally robust, ensuring a seamless experience for pet owners and their furry friends."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Connecting pet owners and creating a thriving digital pet community",
+    "Evolving the app with new features to attract and retain users"
+   ]
+  }
+ ]
+}

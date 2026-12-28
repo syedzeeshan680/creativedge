@@ -1,0 +1,115 @@
+{
+ "slug": "dragon-zoom",
+ "source": "https://www.cubix.co/work/dragon-zoom/",
+ "label": "Dragon Zoom",
+ "metaTitle": "Asian-Inspired Dragon Game for iOS Gamers | Cubix",
+ "description": "Make the magic happen in Dragon Game development with Cubix. Explore cutting edge solutions and creative designs for your next big project!",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Asian-Inspired Dragon Game for iOS Gamers",
+   "text": [
+    "Mobile Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "Baby Dragon elevates mobile gaming with captivating Asian-inspired levels and dynamic arcade gameplay. Available on Android and iOS, this game invites players to navigate treacherous platforms, guiding their dragon through beautifully crafted landscapes and collecting coins to unlock new characters."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Strategic Gameplay in a universe of monsters",
+   "text": [
+    "Baby Dragon combines thrilling arcade action with a journey through stunning levels, each inspired by different aspects of Asian culture. Players leap from platform to platform, utilizing intuitive controls and power-ups to conquer each stage, unveiling peaceful cherry blossoms and vibrant cities, all while collecting coins and companions.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "Node.js",
+    "JavaScript",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "A fun Journey with aka and aya Dragons of legend",
+   "text": [
+    "Master intuitive swipe controls and pulse-pounding special abilities to outmaneuver 1200+ exotic alien threats across randomly generated planets.",
+    "A fun-filled Game that keep Getting tough",
+    "Master the art of the jump with Baby Dragon's innovative gameplay. Tilt, tap, and soar higher, embracing the thrill and joy of progression."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Master the skies in jump 'n' run Game with skill",
+   "text": [
+    "With dynamic gameplay features, including platform jumping and power-ups, Baby Dragon offers a challenging yet rewarding experience."
+   ],
+   "tags": [
+    "Collaborative Vision with Baby Dragon",
+    "Crafting Immersive Gameplay",
+    "Innovative Control and Reward Mechanics",
+    "A Panorama of Cultural Celebrations"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The thrill and culture of Baby dragon",
+   "text": [
+    "Baby Dragon captivates with its blend of adrenaline-pumping gameplay and cultural homage. Notable features include:"
+   ],
+   "tags": [
+    "Stunning Asian-Inspired Level Designs",
+    "Intuitive Tilt and Tap Control System",
+    "Real-Time Challenges and Obstacle Navigation",
+    "Unlockable Characters and Environments",
+    "Competitive Endless Mode with Leaderboards"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale dev teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game Assets",
+   "text": [
+    "Elevate your gaming experience with a stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

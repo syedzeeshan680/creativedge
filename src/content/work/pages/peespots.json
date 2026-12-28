@@ -1,0 +1,113 @@
+{
+ "slug": "peespots",
+ "source": "https://www.cubix.co/work/peespots/",
+ "label": "PeeSpots",
+ "metaTitle": "PeeSpots - Utility Facility App - Cubix",
+ "description": "Cubix has developed this app to provide many establishments including fast-food and convenience stores, with more clean, modern bathrooms.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Public Restroom Finder App for New York",
+   "text": [
+    "Lifestyle, Utility"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "PeeSpots is an innovative app designed to address the basic human need for clean, accessible restrooms. It serves as a comprehensive guide, showcasing nearby restrooms with user-driven ratings to ensure quality and accessibility. PeeSpots is dedicated to enhancing the public restroom experience nationwide."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Streamlining restroom discovery",
+   "text": [
+    "PeeSpots excels in simplifying the search for clean and modern restrooms. Through location-based searches and user-driven content, the app ensures that finding a restroom is quick and reliable. It provides a seamless experience for users in need, supported by filters and spot ratings for informed decisions.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Swift",
+    "Java",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The challenge was to create a user-friendly app that offers detailed information on real-time restroom locators, promotes high standards, and facilitates an improved public restroom experience."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Understand the user's need for accessible restrooms.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Design a platform that accurately locates and rates restrooms.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Develop a visually appealing app with effective search functionality.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Ensure accuracy in restroom locations and user feedback.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch the app on various platforms to make it widely available.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Enhancing Your restroom experience",
+   "text": [
+    "Discover clean restrooms effortlessly with PeeSpots, your ultimate restroom finder. This app ensures you're never caught unprepared, offering:",
+    "Location-Based Search: Quickly locate restrooms in your vicinity.",
+    "User-Driven Updates: Rely on real-time updates and ratings from users.\\",
+    "Filter Search Options: Find restrooms that meet your specific needs."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empowering Users with peespots",
+   "text": [
+    "PeeSpots, is a cause based app that encourages a community-driven approach to maintaining high restroom standards by empowering individuals to find, rate, and share accessible restroom spots."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Leading the way in restroom discovery",
+   "text": [
+    "PeeSpots, a pioneering app developed by Cubix, is transforming the search for accessible restrooms. By integrating advanced GPS technology with a user-friendly interface, Cubix has created a platform where finding a clean restroom is simple and stress-free. This app not only addresses a basic human need but also encourages public facilities to maintain high hygiene standards, thanks to user ratings and feedback.",
+    "Cubix's dedication to leveraging technology for the betterment of everyday life is evident in PeeSpots' success. The team's commitment to improvement and user satisfaction has resulted in a highly accurate, reliable, and user-centered app. PeeSpots exemplifies how Cubix employs cutting-edge solutions to solve practical problems, making significant contributions to public issues."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "High user engagement with an average of 4.5-star spot ratings.",
+    "Partnerships with sanitation companies & health organizations."
+   ]
+  }
+ ]
+}

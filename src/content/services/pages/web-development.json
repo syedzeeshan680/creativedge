@@ -1,0 +1,236 @@
+{
+ "slug": "web-development",
+ "source": "https://www.cubix.co/web-development/",
+ "label": "web-development",
+ "metaTitle": "Web Development Services | Cubix",
+ "description": "Our web development company delivers actionable web solutions, including custom web apps, CRMs, and e-commerce platforms to boost your brand's online presence.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Web Development Services",
+   "text": [
+    "At Cubix, we specialize in creating powerful and effective web solutions that help your business stand out online by creating user-friendly websites."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Why Our Clients love us",
+   "text": [],
+   "stats": [
+    {
+     "value": "700+",
+     "label": "Completed Projects"
+    },
+    {
+     "value": "250+",
+     "label": "Designers and Developers"
+    },
+    {
+     "value": "15+",
+     "label": "Years of Experience"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Comprehensive Web Development Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Web Development Consulting",
+     "text": "Get expert advice and define your project scope for a smooth development process."
+    },
+    {
+     "title": "Custom Web Development",
+     "text": "Create tailored solutions, from CRM systems to SaaS applications, designed to boost engagement and growth."
+    },
+    {
+     "title": "Web Design Services",
+     "text": "Beautiful and functional web designs that reflect your brand's values."
+    },
+    {
+     "title": "Ecommerce Development",
+     "text": "Build feature rich ecommerce platforms that drive sales and customer satisfaction."
+    },
+    {
+     "title": "Web Application Development",
+     "text": "Custom web apps designed for ease of use and operational alignment."
+    },
+    {
+     "title": "Progressive Web Apps (PWAs)",
+     "text": "Reach your audience anytime with apps that offer native-like experiences."
+    },
+    {
+     "title": "CMS Development",
+     "text": "Simplify content management with custom CMS platforms."
+    },
+    {
+     "title": "API Development & Integration",
+     "text": "Enhance functionality with powerful APIs."
+    },
+    {
+     "title": "Staff Augmentation",
+     "text": "Access skilled web developers on demand to meet your project needs."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How We make Your vision a reality",
+   "text": [
+    "Our approach to web development ensures every project is handled with precision and care."
+   ],
+   "items": [
+    {
+     "title": "Discovery Phase",
+     "text": "We start by understanding your vision and setting a clear project scope.",
+     "num": "01"
+    },
+    {
+     "title": "Architecture",
+     "text": "We plan the structure of your project to align with your business goals.",
+     "num": "02"
+    },
+    {
+     "title": "UI/UX Design",
+     "text": "Our designers create intuitive and visually appealing interfaces.",
+     "num": "03"
+    },
+    {
+     "title": "Front-end Development",
+     "text": "We bring designs to life with responsive, user-friendly interfaces.",
+     "num": "04"
+    },
+    {
+     "title": "Back-end Development",
+     "text": "We ensure smooth interactions and robust data management.",
+     "num": "05"
+    },
+    {
+     "title": "API Integration",
+     "text": "Seamlessly connect your web solution with third-party systems.",
+     "num": "06"
+    },
+    {
+     "title": "QA & Testing",
+     "text": "Thorough testing ensures your web solution is flawless.",
+     "num": "07"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "We provide continuous updates and support to keep your web solution competitive.",
+     "num": "08"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Technologies that Power Your Web solution",
+   "text": [
+    "Our team uses the latest technologies to deliver high-quality web solutions."
+   ],
+   "items": [
+    {
+     "title": "iOS",
+     "text": ""
+    },
+    {
+     "title": "Android",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Success Stories from Our Clients",
+   "text": [
+    "We’ve helped businesses achieve their goals with our web solutions. Hear directly from our satisfied clients about their successful projects and experiences with Cubix."
+   ],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  }
+ ]
+}

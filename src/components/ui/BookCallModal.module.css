@@ -1,0 +1,141 @@
+.heading {
+  margin-bottom: var(--space-3);
+  padding-right: var(--space-8);
+}
+
+.text {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-6);
+}
+
+.form {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.field {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+.input:hover {
+  border-color: var(--color-border-strong);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+textarea.input {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.budgets {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.budget {
+  position: relative;
+}
+
+.budget input {
+  position: absolute;
+  opacity: 0;
+}
+
+.budget span {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  border: var(--border-width) solid var(--color-border);
+  font-size: var(--fs-small);
+  cursor: pointer;
+  transition:
+    background var(--motion-duration-fast) var(--motion-ease-standard),
+    color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+.budget input:checked + span {
+  background: var(--color-invert-bg);
+  color: var(--color-invert-text);
+  border-color: transparent;
+}
+
+.budget input:focus-visible + span {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.success {
+  padding: var(--space-6) 0 var(--space-2);
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  color: var(--color-success);
+}
+
+.fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.legend {
+  padding: 0;
+  margin-bottom: var(--space-2);
+}
+
+/* What the visitor was reading about when they opened the form */
+.topic {
+  margin: calc(var(--space-6) * -1 + var(--space-2)) 0 var(--space-6);
+  color: var(--color-text-muted);
+}
+
+.topic strong {
+  color: var(--color-text);
+  font-weight: var(--fw-medium);
+}
+
+.error {
+  color: var(--color-accent);
+}
+
+/* Reassurance under the submit button */
+.assurance {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1) var(--space-4);
+}
+
+.assurance li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.assurance li::before {
+  content: '';
+  width: var(--label-square);
+  height: var(--label-square);
+  background: var(--color-accent);
+}

@@ -1,0 +1,125 @@
+{
+ "slug": "university",
+ "source": "https://www.cubix.co/university/",
+ "label": "University",
+ "metaTitle": "Cubix University | Internship Program",
+ "description": "Start your practical journey with Cubix and enhance your skills and experience with our qualified and experienced digital experts.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Begin your Professional Journey here",
+   "text": [
+    "If it's broken, fix it. If it doesn't exist, invent it. At Cubix, we defy norms, embrace risks, and create influence."
+   ]
+  },
+  {
+   "type": "text",
+   "label": "Internships",
+   "heading": "Engineering & Technical internship program",
+   "text": [
+    "At Cubix, we offer internship opportunities for emerging talent to work on projects that matter. Our teams do rely on their skills and insights to contribute to diverse projects as noteworthy as delivered to Estee Lauder, PayPal, Sapient, Disney, Engro, and other blue-chip companies.",
+    "This is your chance to bring your ideas to life while working on cutting-edge technology. We offer internships in all major technologies and solution areas, and it’s open to current students in Graduate, Post-Graduate, and PhD programs."
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Process",
+   "heading": "How it Works",
+   "text": [
+    "At Cubix, we aim to transform raw talent into professionals who redefine industries and challenge the status quo."
+   ],
+   "items": [
+    {
+     "title": "Aptitude Test",
+     "text": "Sit through an aptitude test, and we will grade your work."
+    },
+    {
+     "title": "3 Months Training",
+     "text": "Then, we put you through a 3-month intensive training to adopt our direction."
+    },
+    {
+     "title": "2-years Permanent Placement",
+     "text": "You are now placed in a conducive environment to face challenges and grow."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Program",
+   "heading": "Cubix university – Empowering future professionals",
+   "text": [
+    "Our internship program offers a well-paid internship opportunity for talented individuals for three months, leading to a full-time job. Engage in real projects, refine your skills, and gain valuable career insights. Step into a dynamic world brimming with challenges and opportunities."
+   ],
+   "items": [
+    {
+     "title": "Empowering raw talent for over a decade",
+     "text": "We have a legacy of hiring and training fresh graduates to become valuable professionals, propelling their careers early and fostering them all the way to great career heights. We are honored to host a pool of experts who were once hired as interns."
+    },
+    {
+     "title": "Start Your dream career, it’s time",
+     "text": "Explore abundant internship opportunities with a high likelihood of transitioning to full-time positions. Receive training from experienced managers and team leads, aiding in the development and refinement of new and existing skills, fostering professionalism, and inspiring them to bring the best out of them."
+    },
+    {
+     "title": "Connect with Cubix university",
+     "text": "We want to get to know you. Share your story, interests, goals, and vision with us. At Cubix, we are excited to engage with our community and learn more about you. With internship opportunities available nationwide, we strive to unite and cultivate diverse talent"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Perks",
+   "heading": "Our perks",
+   "text": [
+    "Since loving your job doesn’t pay your expenses, here are some amazing perks offered by Cubix."
+   ],
+   "items": [
+    {
+     "title": "Community Events",
+     "text": "Become a part of fraternities that engage in activities aligned with meaningful interests."
+    },
+    {
+     "title": "Workshops",
+     "text": "Polish your skills in an environment that heightens your tech knowledge and implementation."
+    },
+    {
+     "title": "Recreational Activities",
+     "text": "Enjoy your time at work, occupied with activities that let you relax and have fun with friends."
+    },
+    {
+     "title": "Bonuses",
+     "text": "Pay rise, promotions, and top opportunities for professional development."
+    },
+    {
+     "title": "Vehicle",
+     "text": "Performers who are rewarded get a company-maintained car to commute to and from work comfortably."
+    },
+    {
+     "title": "Health Insurance",
+     "text": "We ensure all your healthcare needs are met and believe in human rights."
+    },
+    {
+     "title": "Parental Leaves",
+     "text": "When it comes to feelings, work isn’t the priority."
+    },
+    {
+     "title": "Gratuity Funds",
+     "text": "A company-sponsored fund that enables you to maximize benefits."
+    },
+    {
+     "title": "Training",
+     "text": "Mentors will guide and support you, along with training programs to polish your skills."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "label": "Inclusion",
+   "heading": "Equal opportunity for all",
+   "text": [
+    "Cubix is proud to foster a diverse and inclusive workplace, championing a culture of belonging and empowerment. We welcome talented minds from all backgrounds and empower them to grow, learn, and thrive together. Join us, and let's shape a brighter future together!",
+    "Complete a short form and describe your education, interests, hobbies, and more. We will then find you an internship opportunity that best fits your portfolio.",
+    "We’ll contact you with a thrilling opportunity to start your professional life. While you're at it, let’s update you when there’s a relevant vacancy."
+   ]
+  }
+ ]
+}

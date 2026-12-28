@@ -1,0 +1,279 @@
+{
+ "slug": "graphic-design-services",
+ "source": "https://www.cubix.co/graphic-design-services/",
+ "label": "graphic-design-services",
+ "metaTitle": "Graphic Design Services & Solutions Company | Cubix",
+ "description": "Our graphic design services and solutions company helps convey your brand message effectively through the creation of impactful and compelling design assets.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Graphic Design Services",
+   "text": [
+    "Every design that represents your business across search engines and social media platforms should effectively communicate your brand message, and as a leading graphic design company, we do just that!"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our graphic design Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Consulting & Strategy",
+     "text": "We consult you to understand your design needs, brand identity, business goals, and target audience to offer the perfect graphic design solution."
+    },
+    {
+     "title": "Creative Ad Design",
+     "text": "From print to digital ads, we make high-impact ad designs that grab attention, drive profitable outcomes for your business, and enable your brand to create an impact."
+    },
+    {
+     "title": "Branding Solutions",
+     "text": "We love helping businesses strengthen their brand through stellar visual identity design. From logo creation to complete branding solutions, we handle all your marketing needs."
+    },
+    {
+     "title": "Web & App Design",
+     "text": "We craft intuitive and visually appealing designs for websites and mobile apps that improve user experiences and promote ease of use and consistency."
+    },
+    {
+     "title": "Social Media Creative",
+     "text": "Our social media creative designs are made to be on-brand, vibrant, and engaging. We produce social media graphics and banners enhanced for platforms like Facebook, Instagram, and X."
+    },
+    {
+     "title": "Illustration Design",
+     "text": "We have a knack for communicating brand stories through powerful illustrations. Our designers ensure their creations leave a lasting visual impression and impact."
+    },
+    {
+     "title": "3D & AR/VR Design",
+     "text": "We offer 3D and virtual reality design services for companies wanting to utilize these technologies to bring more interactivity, engagement, and innovation to their brand visual design."
+    },
+    {
+     "title": "Motion Capture & Design",
+     "text": "We have full in-house motion capture capabilities and expertise to incorporate high-quality motion capture data into animations, 3D models, simulations, and other applications."
+    },
+    {
+     "title": "Game Animation Design",
+     "text": "Our specialized game animation designers employ visual storytelling mastery with leading game engines like Unity and Unreal to craft stunning 2D and 3D game animations."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What Makes Cubix a Trusted graphic design Company?",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Thinking",
+     "text": "We employ design thinking principles in our creative process to deeply empathize with client needs before crafting design solutions."
+    },
+    {
+     "title": "Agile Approach",
+     "text": "Our agile graphic design process quickly translates ideas into prototypes for stakeholder feedback, allowing for rapid iteration."
+    },
+    {
+     "title": "Creative Expertise",
+     "text": "Our team brings together creative talent from diverse backgrounds like advertising, branding, UI/UX, and illustration."
+    },
+    {
+     "title": "Experienced Designers",
+     "text": "We have senior graphic designers with 5-10+ years of industry experience applying their craft across various design domains."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How We deliver perfect graphic design solution?",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery",
+     "text": "We start by first understanding the client’s distinct design needs and brand identity before creating a project roadmap.",
+     "num": "01"
+    },
+    {
+     "title": "Ideation",
+     "text": "After gathering insights, our designers ideate creative concepts addressing the client’s visual communication needs.",
+     "num": "02"
+    },
+    {
+     "title": "Design",
+     "text": "Chosen ideas are developed into higher-fidelity design compositions. Deliverables match project goals, from logos and branding guidelines.",
+     "num": "03"
+    },
+    {
+     "title": "Validation",
+     "text": "The chosen design direction goes through rigorous validation to ensure it achieves intended business objectives and meets client expectations.",
+     "num": "04"
+    },
+    {
+     "title": "Delivery",
+     "text": "We deliver various design source files, guidelines and assets needed for consistent design implementation across platforms and mediums.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "items": [
+    {
+     "q": "What Makes Cubix a Trusted graphic design Company?",
+     "a": "Design Thinking We employ design thinking principles in our creative process to deeply empathize with client needs before crafting design solutions. Agile Approach Our agile graphic design process quickly translates ideas into prototypes for stakeholder feedback, allowing for rapid iteration. Creative Expertise Our team brings together creative talent from diverse backgrounds like advertising, branding, UI/UX, and illustration. Experienced Designers We have senior graphic designers with 5-10+ years of industry experience applying their craft across various design domains."
+    },
+    {
+     "q": "How We deliver perfect graphic design solution?",
+     "a": "01 Discovery We start by first understanding the client’s distinct design needs and brand identity before creating a project roadmap. 02 Ideation After gathering insights, our designers ideate creative concepts addressing the client’s visual communication needs. 03 Design Chosen ideas are developed into higher-fidelity design compositions. Deliverables match project goals, from logos and branding guidelines. 04 Validation The chosen design direction goes through rigorous validation to ensure it achieves intended business objectives and meets client expectations. 05 Delivery We deliver various design source files, guidelines and assets needed for consistent design implementation across platforms and mediums. Industries We serve Automotive B2B Healthcare Education Ecommerce Food Manufacturing Fashion CRM Logistics Travel Legal Agriculture Finance Real Estate Our success stories Digitizing Pediatric Pre-Operative Workflows Intelligently PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience. AR-Powered Golf Training App for Improving Skills 4par is an AR-powered golf training app that helps players improve their skills and performance. Global E-Learning App Bridging Learners & Tutors Horof is an online learning platform that brings together talented tutors and motivated learners. Emergency Response & Safety Awareness Mobile App SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response. Our clients simply love What we do Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand. “Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.” CK Cleitn Kimberly A. Dalius, Founder \"Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.\" JD Jackie Dallas, Director “The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.” HA Hamed Al Zadjal, Digital Manager “Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.” GA Geoffrey Anderson, Co-Founder and CEO Frequently Asked Questions"
+    },
+    {
+     "q": "What is graphic design?",
+     "a": "Graphic design is the art and skill of visual communication and problem-solving using elements like color, images, fonts, and layouts. Graphic designers make eye-catching designs to convey ideas effectively."
+    },
+    {
+     "q": "Why opt for graphic design services?",
+     "a": "Hiring a graphic designer guarantees high-quality, customized brand visuals tailored to your business goals and audiences across media. Doing it yourself risks poor quality."
+    },
+    {
+     "q": "How much do graphic design solutions cost?",
+     "a": "Costs differ based on each project’s unique scope and complexity across the design assets needed. However, clear budgets based on requirements are provided upfront through our project scoping process for full cost visibility."
+    },
+    {
+     "q": "What does a graphic designer do?",
+     "a": "Graphic designers are visual communicators and problem solvers. They come up with creative ideas and concepts and then craft appealing visual assets like logos, branding collaterals, ads, website pages, app screens, and interfaces that bring brands to life and attract the target audience."
+    },
+    {
+     "q": "What is the importance of graphic design in social media marketing?",
+     "a": "Compelling graphic design greatly boosts engagement and results with social media marketing messages. Creative visual formats like infographics, motion graphics, and branded images tell brand stories effectively and get higher visibility and following."
+    }
+   ]
+  }
+ ]
+}

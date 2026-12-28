@@ -1,0 +1,69 @@
+{
+ "slug": "domino-earning-world-mobile-game",
+ "source": "https://www.cubix.co/work/domino-earning-world-mobile-game/",
+ "label": "Domino Earning World Mobile",
+ "metaTitle": "Domino Earning World: Blockchain-Based Mobile Game App",
+ "description": "Cubix created the mobile app version of our successful blockchain-based web gaming platform, Domino Earning World (DEW), which made an instant impact.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Blockchain-Based Dominoes Mobile Gaming App",
+   "text": [
+    "Mobile Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the client",
+   "text": [
+    "The client, a blockchain game studio owner, loved our previous work with Domino Earning World (DEW), where we created an expansive web platform that offered next-level, immersive gaming experiences. They chose to continue their partnership with Cubix and expanded their blockchain gaming platform to mobile users across iOS and Android."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Domino Earning World goes mobile!",
+   "text": [
+    "Players enjoyed being part of the Domino Earning World so much that we ensured they could play the game anytime, anywhere! The mobile app keeps everything that made this blockchain game great – custom avatars, exciting game modes, and real rewards – with a new and improved user experience.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "Node js",
+    "Nakama",
+    "React",
+    "MongoDB",
+    "PostgreSQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Our Challenge",
+     "text": "Taking a successful web-based blockchain game like DEW and making it work perfectly across iOS and Android was our key challenge during this project. We maintained the same high-quality gaming experience players loved and ensured every feature worked just as well on smartphones and tablets."
+    },
+    {
+     "title": "Incredible mobile Game Design and Experience",
+     "text": "We brought every design and gameplay feature from the web platform to the DEW mobile app. The game looks and feels even better, with vivid graphics, smooth animations, and features like."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Create and customize your Avatars",
+   "text": [
+    "Make your own game avatar with just a few taps. From choosing face and body type to adding cool accessories, the DEW mobile app offers endless character customization options.",
+    "Create and customize your Avatars",
+    "Blending our app and game development expertise",
+    "Our game and mobile app development teams worked collaboratively to create something special. We built the mobile version of Domino Earning World that was just as good as the web version.",
+    "Project Results",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

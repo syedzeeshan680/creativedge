@@ -1,0 +1,395 @@
+{
+ "slug": "ar-vr-app-development",
+ "source": "https://www.cubix.co/ar-vr-app-development/",
+ "label": "AR/VR",
+ "metaTitle": "AR/VR App Development Services",
+ "description": "Build custom AR/VR experiences with Cubix, our expert developers delivering immersive mobile apps, enterprise solutions & games across all platforms.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "AR/VR Development Service",
+   "text": [
+    "At Cubix, we create unforgettable digital experiences through AR and VR solutions that engage users, inspire interaction, and help businesses scale with confidence."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our AR/VR development services",
+   "text": [
+    "Our VR/AR app developer builds experiences that push the boundaries of whats possible. They bring together technology, creativity, and strategy to build solutions that connect with users on a whole new level."
+   ],
+   "items": [
+    {
+     "title": "AR/VR Mobile App Development",
+     "text": "Our AR/VR mobile apps turn everyday devices into powerful immersive platforms that perform flawlessly across iOS and Android."
+    },
+    {
+     "title": "AR/VR Software Development",
+     "text": "Our team builds custom AR/VR software that ensures every layer, from architecture to interface, is built to last and built to perform."
+    },
+    {
+     "title": "AR/VR Game Development",
+     "text": "We build AR/VR games from the ground up, handling everything from character design to physics, mechanics, and final deployment."
+    },
+    {
+     "title": "AR/VR Enterprise Solutions",
+     "text": "From employee training to workflow visualization, our enterprise solutions reduce costs, close skill gaps, and improve team performance."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Redefining reality through AR & VR innovation",
+   "text": [
+    "At Cubix, we create immersive AR/VR experiences where users can learn, explore, collaborate, and engage in new ways. By combining creativity with technical expertise, we help businesses deliver experiences that are intuitive, memorable, and impactful."
+   ],
+   "stats": [
+    {
+     "value": "17+",
+     "label": "Years of Industry Excellence"
+    },
+    {
+     "value": "1,300+",
+     "label": "Successful Projects Delivered"
+    },
+    {
+     "value": "600+",
+     "label": "Satisfied Clients Worldwide"
+    },
+    {
+     "value": "350+",
+     "label": "Expert Designers and Developers"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Core technologies powering our AR/VR development",
+   "text": [
+    "At the core of every AR/VR experience is a robust technology stack designed for real-time performance, spatial accuracy, and seamless interaction. We leverage industry-leading engines, frameworks, and APIs to build scalable immersive solutions across devices and platforms."
+   ],
+   "items": [
+    {
+     "title": "Unity",
+     "text": "Unity is our primary engine for AR/VR development, enabling us to build real-time 3D applications with strong cross-platform capabilities. Its rendering pipeline, asset ecosystem, and optimization tools allow us to deliver high-performance immersive experiences across mobile devices, headsets, and enterprise systems."
+    },
+    {
+     "title": "Unreal Engine",
+     "text": "Unreal Engine is used for high-fidelity AR/VR experiences that demand advanced graphics and physics simulation. We utilize its real-time rendering capabilities to build realistic simulations, digital twins, and immersive training environments with cinematic-quality visuals."
+    },
+    {
+     "title": "Apple visionOS & Realitykit",
+     "text": "For spatial computing on Apple Vision Pro, we use visionOS and RealityKit to develop native AR/VR applications. This enables us to build gesture-based interfaces, spatial environments, and immersive user experiences that integrate naturally with the physical world."
+    },
+    {
+     "title": "Arkit & Arcore",
+     "text": "We leverage ARKit and ARCore to build mobile AR applications for iOS and Android. These frameworks provide motion tracking, environmental understanding, and surface detection, allowing us to place digital content accurately within real-world environments."
+    },
+    {
+     "title": "Openxr",
+     "text": "OpenXR enables us to build cross-platform AR/VR applications using a unified standard. It reduces platform dependency and ensures compatibility across multiple headsets and XR devices while maintaining consistent performance and user experience."
+    },
+    {
+     "title": "Webxr & 8th Wall",
+     "text": "We use WebXR and 8th Wall to deliver browser-based AR/VR experiences without requiring app downloads. This allows us to create lightweight, accessible, immersive applications that run directly on web browsers across devices."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Our work in action: real projects, real impact",
+   "text": [
+    "Explore how we’ve helped businesses bridge the gap between imagination and reality through high-performance AR/VR applications development, interactive 3D environments, and captivating digital worlds."
+   ],
+   "items": [
+    {
+     "title": "4Par: AR-Powered golf training iOS App",
+     "text": "Cubix developed 4Par, an AR-powered golf training iOS app that transforms how players improve their short game. The client needed a smart indoor practice solution, and we built an immersive AR experience that places real-time targets on surfaces, enabling precise training, performance tracking, and continuous skill improvement anywhere."
+    },
+    {
+     "title": "Track9: virtual dog racing experience",
+     "text": "Cubix developed TracK9, an immersive 3D dog racing game that brings realistic racing environments and interactive gameplay together. Players can train, breed, and compete with virtual dogs in dynamic races, creating engaging experiences through advanced game mechanics, real-time interactions, and visually rich virtual worlds."
+    },
+    {
+     "title": "Bright farm: mystery roleplay adventure",
+     "text": "Cubix developed Bright Farm, an immersive roleplay game that blends mystery-solving with interactive farm management. Players explore richly detailed environments, uncover hidden clues, solve challenging puzzles, and cultivate their farms, creating a captivating experience that combines storytelling, exploration, and strategic gameplay."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our seamless AR/VR development journey",
+   "text": [
+    "Great immersive experiences are not built by chance. As an AR/VR studio, we transform concepts into interactive realities through a streamlined process that balances creativity, technology, and user engagement."
+   ],
+   "items": [
+    {
+     "title": "Discovery",
+     "text": "We uncover your vision, understand user expectations, and identify the right AR/VR opportunities to create a solid foundation.",
+     "num": "01"
+    },
+    {
+     "title": "Design",
+     "text": "We map interactions, craft immersive environments, and design intuitive experiences that feel natural and engaging.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "We bring digital worlds to life using advanced AR/VR technologies, ensuring seamless performance and scalability.",
+     "num": "03"
+    },
+    {
+     "title": "Testing",
+     "text": "We fine-tune every interaction, environment, and movement to deliver realistic, responsive, and reliable experiences.",
+     "num": "04"
+    },
+    {
+     "title": "Launch",
+     "text": "We launch your AR/VR solution, monitor performance, and continuously refine experiences as user needs evolve.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries we serve with AR/VR app development services",
+   "text": [
+    "Every industry has its own challenges. We just happen to solve them with immersive technology. From healthcare to retail, our AR/VR solutions are built from the ground up to fit the way your industry actually works."
+   ],
+   "items": [
+    {
+     "title": "Education",
+     "text": "Transform learning through interactive AR and VR experiences."
+    },
+    {
+     "title": "Logistics",
+     "text": "Improve warehouse efficiency with immersive operational guidance."
+    },
+    {
+     "title": "Agritech",
+     "text": "Enable smarter farming with real-time field visualization"
+    },
+    {
+     "title": "Retail & E-Commerce",
+     "text": "Enhance shopping through virtual try-ons and previews."
+    },
+    {
+     "title": "Healthtech",
+     "text": "Train medical professionals in realistic virtual environments."
+    },
+    {
+     "title": "Fintech",
+     "text": "Simplify financial insights through immersive data visualization."
+    },
+    {
+     "title": "Food & Beverage",
+     "text": "Elevate dining experiences with interactive digital engagement."
+    },
+    {
+     "title": "Travel",
+     "text": "Help travelers explore destinations before they arrive."
+    },
+    {
+     "title": "Banking",
+     "text": "Streamline customer experiences through intelligent AR solutions."
+    },
+    {
+     "title": "Real Estate",
+     "text": "Showcase properties through immersive virtual walkthrough experiences."
+    },
+    {
+     "title": "Hospitality",
+     "text": "Let guests experience accommodations before booking confidently."
+    },
+    {
+     "title": "B2B Software",
+     "text": "Improve product demonstrations, onboarding, and team training."
+    },
+    {
+     "title": "Enterprise",
+     "text": "Empower teams with collaborative virtual work environments."
+    },
+    {
+     "title": "Fitness",
+     "text": "Create engaging workouts through immersive training experiences."
+    },
+    {
+     "title": "Automotive",
+     "text": "Deliver virtual test drives and vehicle exploration."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Cubix is your ideal AR/VR development partner?",
+   "text": [
+    "As a trusted AR/VR app development company, we don’t just build immersive applications; we architect future-ready digital realities. By blending technical mastery with creative innovation, we transform complex spatial concepts into high-impact business solutions that captivate audiences and drive measurable results."
+   ],
+   "items": [
+    {
+     "title": "Full-Lifecycle AR/VR Expertise",
+     "text": "From the first spark of inspiration and conceptual design to rigorous testing, seamless deployment, and continuous optimization, our team manages the entire development lifecycle so you can focus on your vision."
+    },
+    {
+     "title": "Next-Gen Technology Stack",
+     "text": "Leveraging Unity, Unreal Engine, ARKit, ARCore, and OpenXR, we engineer high-performance, scalable, and visually stunning applications tailored for any device."
+    },
+    {
+     "title": "Collaborative Partnership",
+     "text": "From day one, you get dedicated experts who provide proactive problem-solving, strategic guidance, and personalized support at every twist and turn of the project."
+    },
+    {
+     "title": "Human-Centric, Intuitive Design",
+     "text": "Our design philosophy puts the user first, crafting seamless, intuitive UX that eliminates friction, maximizes engagement, and keeps users coming back."
+    },
+    {
+     "title": "Transparent Communication",
+     "text": "We keep you firmly in the loop with regular updates, clear milestones, and open channels, ensuring total project visibility and seamless alignment from kickoff to launch."
+    },
+    {
+     "title": "Enterprise-Grade Security",
+     "text": "We embed stringent security protocols into every layer of our development process, delivering robust, reliable, and fully compliant AR/VR environments."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "The business value of our AR/VR development services",
+   "text": [
+    "We build AR and VR experiences that solve practical business bottlenecks. By shifting your digital presence from flat screens to three-dimensional spaces, we help you capture full user attention, cut training costs, and close deals faster."
+   ],
+   "items": [
+    {
+     "title": "Stronger Decision-Making",
+     "text": "AR/VR lets you step inside your data, visualizing complex logistics, architectural blueprints, or market simulations at scale. When your team can physically see how variables interact in real-time, guessing disappears, and decision-making becomes fast and accurate."
+    },
+    {
+     "title": "Higher User Engagement",
+     "text": "AR/VR captures full attention through interactive 3D environments, which directly increases user engagement time. By letting users actively experience your products rather than just looking at a screen, it eliminates distractions and create a much stronger emotional connection with your brand."
+    },
+    {
+     "title": "Faster Training & Skill Development",
+     "text": "VR training environments simulate high-stakes scenarios, like operating heavy machinery, mastering technical repairs, or handling intense customer interactions. Your team builds genuine muscle memory and confidence in a safe sandbox, drastically reducing onboarding time and training overhead."
+    },
+    {
+     "title": "Better Product Visualization",
+     "text": "Whether you’re letting a buyer walk through a real estate property or helping an engineer test how a component fits into an industrial assembly, exact 3D visualization proves your value upfront. It shortens the sales cycle and gives buyers the confidence to say yes."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The tech stack behind your app success",
+   "text": [
+    "Our immersive solutions are built using industry-leading spatial engines, frameworks, and tracking APIs. We combine high-performance real-time 3D rendering with robust cloud infrastructure to ensure your AR/VR applications run seamlessly across all target hardware."
+   ],
+   "tags": [
+    "Swift",
+    "Objective-C",
+    "Kotlin",
+    "Java",
+    "Dart",
+    "JavaScript",
+    "PHP",
+    "Android SDK",
+    "iOS SDK",
+    "Flutter",
+    "React Native",
+    "Jetpack Compose",
+    "Firebase",
+    "SQLite",
+    "Realm",
+    "MongoDB",
+    "PostgreSQL",
+    "Amazon RDS",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions",
+    "Jenkins",
+    "Azure DevOps",
+    "AWS CodePipeline",
+    "RESTful APIs",
+    "GraphQL",
+    "Google Maps",
+    "Payment Gateways",
+    "Bluetooth APIs",
+    "Appium",
+    "XCTest",
+    "TestFlight",
+    "Espresso",
+    "JUnit",
+    "Selenium",
+    "Firebase Crashlytics",
+    "New Relic",
+    "Datadog",
+    "Grafana"
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Omar Khaled",
+     "role": "CPO at Glamic Inc",
+     "title": "Highly Professional Team Delivering Quality at Speed with Clear Expectations",
+     "quote": "Team at Cubix are very professional. They are capable of developing anything and in high quality in a short amount of time. However, you need to be very clear with your expectations to avoid any delays.",
+     "project": "Social Networking App for Beauty Professionals",
+     "country": "Canada"
+    },
+    {
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC",
+     "title": "DEW is a blockchain-powered global domino platform for playing, hosting tournaments, and earning real rewards, built with Cubix.",
+     "quote": "The Domino NFT Game, also known as \"Domino Earning World (DEW)\", is a decentralized blockchain-based gaming platform that will bring together millions of domino enthusiasts in a community where you can buy, make your own, host games and tournaments at domino centers, with rewards such as real cash prizes, and morCubix, With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "project": "Blockchain-Based Dominoes Mobile Gaming App",
+     "country": "Florida"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently asked questions",
+   "text": [],
+   "items": [
+    {
+     "q": "What is the difference between AR, VR, and Mixed Reality (MR)?",
+     "a": "Augmented reality (AR) overlays digital data or 3D objects onto the real world using a smartphone screen. Virtual Reality (VR) completely shuts out the physical world using a headset to plunge the user into a fully simulated environment. Mixed Reality (MR) blends both, allowing real-world and digital objects to interact dynamically in real-time."
+    },
+    {
+     "q": "What industries does Cubix serve for AR/VR services?",
+     "a": "Cubix provides AR/VR development services across industries such as healthcare, real estate, education, retail, manufacturing, gaming, and entertainment. These immersive solutions are used for training simulations, virtual product experiences, interactive learning, and realistic 3D visualization tailored to industry-specific needs."
+    },
+    {
+     "q": "Which development engines and frameworks does Cubix use?",
+     "a": "We use Unity and Unreal Engine to build high-performance AR/VR applications with immersive visuals and real-time interaction. For mobile AR, we leverage ARKit for iOS and ARCore for Android to ensure accurate tracking and realism. OpenXR is used to maintain cross-platform compatibility across multiple AR/VR devices and headsets."
+    },
+    {
+     "q": "Can an AR/VR app integrate with our existing enterprise software?",
+     "a": "Yes, we build AR/VR solutions that integrate seamlessly with existing systems such as ERPs, CRMs, and cloud platforms. Using secure APIs, we enable real-time data exchange between physical operations and virtual environments. This helps improve workflows, visualization, and enterprise decision-making."
+    },
+    {
+     "q": "How much does custom AR/VR development cost?",
+     "a": "AR/VR development costs vary based on complexity and functionality: Basic applications with simple features typically start from $25,000-$60,000. Mid-level immersive solutions range from $60,000-$150,000 depending on complexity and functionality. Advanced enterprise-grade AR/VR systems can exceed $150,000+."
+    },
+    {
+     "q": "How long does it take to build and deploy an AR/VR application?",
+     "a": "Development timelines depend on scale, features, and complexity: Simple AR/VR applications or prototypes usually take 2-4 months to develop and deploy. Mid-level immersive solutions require around 4-6 months, including design, development, and testing. Complex enterprise AR/VR systems can take 6-12+ months, depending on scale and features."
+    },
+    {
+     "q": "Does Cubix handle 3D asset creation, optimization, and post-launch support?",
+     "a": "Yes, we provide complete AR/VR development support including 3D modeling, texturing, and optimization for performance. Our team also handles spatial audio and real-time experience tuning. Post-launch, we ensure continuous updates, maintenance, and compatibility with evolving devices."
+    }
+   ]
+  }
+ ]
+}

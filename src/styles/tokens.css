@@ -1,0 +1,337 @@
+/* ==========================================================================
+   DESIGN TOKENS: the single source of truth for the whole site.
+   Change a value here and every component that uses it updates.
+
+   Breakpoints (CSS variables cannot be used inside @media, so they are
+   written as plain numbers in component CSS; keep them in sync with these):
+     mobile   : < 810px
+     tablet   : 810px – 1279px
+     desktop  : >= 1280px
+   ========================================================================== */
+
+:root {
+  /* ---------- 1. Raw palette (only referenced by the semantic tokens below)
+     Midnight navy + electric blue, with a cyan glow (Tessel-style palette). */
+  --palette-ink-950: #020309;
+  --palette-ink-900: #03050d;   /* page background (dark) */
+  --palette-ink-850: #0a0f1f;   /* raised surface */
+  --palette-ink-800: #111833;
+  --palette-paper-0: #ffffff;
+  --palette-paper-50: #f6f7fa;
+  --palette-paper-100: #f2f5fd; /* "paper" sections */
+  --palette-paper-200: #eef0f5;
+  --palette-paper-300: #e4ecff;
+  --palette-blue-500: #2b65f5;  /* primary (buttons, accents) */
+  --palette-blue-600: #1f52e0;  /* hover */
+  --palette-blue-400: #2f6bff;
+  --palette-blue-300: #78a0ff;  /* light blue: tiles, highlights */
+  --palette-cyan-300: #6dffff;  /* glow */
+  --palette-green-500: #3ddc97;
+
+  /* ---------- 2. Brand / accent */
+  --color-accent: var(--palette-blue-500);
+  --color-accent-hover: var(--palette-blue-600);
+  --color-accent-soft: rgb(43 101 245 / 0.12);
+  --color-accent-light: var(--palette-blue-300);
+  --color-glow: var(--palette-cyan-300);
+  --color-on-accent: var(--palette-paper-0);
+  --color-success: var(--palette-green-500);
+  --color-success-soft: rgb(61 220 151 / 0.12);
+  --color-rating: var(--palette-blue-500);
+
+  /* ---------- 3. Typography: families
+     Swap a font: change the Google Fonts <link> in index.html, then the
+     name here. The fallbacks keep the layout stable while fonts load. */
+  --font-display: 'Zalando Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Zalando Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-ui: 'Geist', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* ---------- 4. Typography: weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* ---------- 5. Typography: responsive size scale
+     clamp(min at mobile, fluid, max at desktop) */
+  --fs-display: clamp(3rem, 1.6rem + 5.6vw, 6rem);       /* 48 → 96px */
+  --fs-h1: clamp(2.5rem, 1.5rem + 4vw, 5rem);            /* 40 → 80px */
+  --fs-h2: clamp(2.25rem, 1.45rem + 3.2vw, 4rem);        /* 36 → 64px */
+  --fs-h3: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);      /* 28 → 44px */
+  --fs-h4: clamp(1.5rem, 1.25rem + 1vw, 2rem);           /* 24 → 32px */
+  --fs-h5: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);      /* 20 → 24px */
+  --fs-body-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);/* 17 → 20px */
+  --fs-body: 1rem;                                        /* 16px */
+  --fs-small: 0.875rem;                                   /* 14px */
+  --fs-label: 0.8125rem;                                  /* 13px mono labels */
+  --fs-micro: 0.75rem;                                    /* 12px */
+
+  /* ---------- 6. Typography: line-heights */
+  --lh-tight: 0.95;
+  --lh-heading: 1.1;
+  --lh-snug: 1.2;
+  --lh-body: 1.5;
+  --lh-relaxed: 1.6;
+
+  /* ---------- 7. Typography: letter-spacing */
+  --ls-display: -0.04em;
+  --ls-heading: -0.03em;
+  --ls-subheading: -0.02em;
+  --ls-body: -0.01em;
+  --ls-label: 0.02em;
+
+  /* ---------- 8. Spacing scale (4px base) */
+  --space-1: 0.25rem;  /* 4  */
+  --space-2: 0.5rem;   /* 8  */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 */
+  --space-5: 1.5rem;   /* 24 */
+  --space-6: 2rem;     /* 32 */
+  --space-7: 2.5rem;   /* 40 */
+  --space-8: 3rem;     /* 48 */
+  --space-9: 4rem;     /* 64 */
+  --space-10: 5rem;    /* 80 */
+  --space-11: 7.5rem;  /* 120 */
+  --space-12: 10rem;   /* 160 */
+
+  /* ---------- 9. Layout */
+  --container-max: 1600px;
+  --container-narrow: 960px;
+  --container-pad: clamp(1rem, 0.4rem + 2.6vw, 2.5rem);   /* page side gutter */
+  --grid-gap: clamp(1rem, 0.6rem + 1.6vw, 2rem);
+  --section-pad-y: clamp(4.5rem, 2.8rem + 6.5vw, 10rem);   /* 72 → 160px */
+  --section-pad-y-sm: clamp(3rem, 2rem + 4vw, 6rem);
+  --nav-height: 72px;
+  --menu-link-min: 12rem;                                  /* min column width of compact menu link lists */
+  --nav-bg-scrolled: rgb(3 5 13 / 0.82);
+  --hero-min-height: 100svh;
+
+  /* ---------- 10. Radius (the design is mostly square; pills for buttons) */
+  --radius-none: 0;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 500px;
+  --radius-card: var(--radius-none);
+  --radius-media: var(--radius-none);
+  --radius-button: var(--btn-radius);  /* all buttons share the square corner */
+
+  /* ---------- 11. Borders & elevation */
+  --border-width: 1px;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow-md: 0 8px 24px rgb(0 0 0 / 0.08);
+  --shadow-lg: 0 24px 64px rgb(0 0 0 / 0.18);
+  --shadow-accent: 0 8px 28px rgb(30 70 180 / 0.35);   /* blue glow under primary buttons */
+  --overlay-backdrop: rgb(2 3 9 / 0.6);
+
+  /* ---------- 12. Motion: timing, easing, distance
+     All CSS transitions and the JS reveal/counter logic read these values.
+     See also src/config/motion.js for the JS side. */
+  --motion-duration-fast: 160ms;
+  --motion-duration-base: 320ms;
+  --motion-duration-slow: 700ms;
+  --motion-duration-reveal: 900ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --motion-reveal-distance: 40px;
+  --motion-reveal-scale: 0.98;
+  --motion-stagger: 80ms;
+
+  /* ---------- 13. Hero (reference-style full-bleed hero) */
+  --hero-height: 100svh;
+  --hero-min-height-px: 640px;
+  --hero-pad-top: clamp(1.5rem, 0.6rem + 3.6vw, 3rem);      /* 24 → 48px */
+  --hero-pad-bottom: clamp(2.5rem, 1.5rem + 4vw, 4rem);     /* 40 → 64px */
+  --hero-content-gap: clamp(2.5rem, 1rem + 6vw, 5rem);      /* 40 → 80px */
+  --hero-columns: 4;                                        /* grid lines + layout */
+  --hero-line-color: rgb(255 255 255 / 0.07);
+  --hero-marker-size: 6px;
+  --hero-marker-color: rgb(255 255 255 / 0.2);
+  --hero-grain-opacity: 0.15;
+  --hero-overlay: linear-gradient(180deg, rgb(3 5 13 / 0.15) 0%, rgb(3 5 13 / 0) 35%, rgb(3 5 13 / 0.45) 100%);
+  /* Wordmark is sized from its row (100cqi) so it never outgrows the content width
+     (font-size = row width × scale; 0.13 leaves breathing room for CREATIVEDGE) */
+  --hero-wordmark-scale: 0.14;          /* mobile */
+  --hero-wordmark-scale-tablet: 0.13;
+  --hero-wordmark-scale-desktop: 0.13;
+  --hero-tagline-size: clamp(0.9375rem, 0.88rem + 0.15vw, 1.0625rem); /* 15 → 17px */
+  /* Hero motion */
+  --hero-intro-duration: 1800ms;      /* background zoom-out on load */
+  --hero-intro-scale: 1.2;            /* starting zoom (reference uses 1.2) */
+  --hero-text-delay: 500ms;           /* when the text starts appearing */
+  --hero-text-stagger: 90ms;
+  --hero-bg-loop: 22s;                /* generated background drift cycle */
+  --hero-grain-speed: 0.9s;           /* film-grain flicker cycle */
+  --hero-parallax: 0.35;              /* background scroll speed (0 = none) */
+  /* Hero tile staircase (animated background, see HeroTiles.jsx) */
+  --hero-tile-size: clamp(2.75rem, 1.6rem + 4.6vw, 6rem);  /* 44 → 96px */
+  --hero-tile-start: 0;               /* where the staircase begins (share of width) */
+  --hero-tile-base: 1;                /* rows in the first (lowest) step */
+  --hero-tile-safe: 0.7;              /* icons/card stay above this share of the height (the text) */
+  /* Light: one accent colour drives the whole hero (sky, tiles, glows) */
+  --hero-light: var(--color-accent);
+  --hero-light-cyan: #b2ffff;         /* mixed into tiles and the highlighted tile */
+  --hero-sky:                          /* near-black base, faintly blue toward the bottom */
+    linear-gradient(
+      color-mix(in srgb, var(--hero-light) 3%, #010101),
+      color-mix(in srgb, var(--hero-light) 4%, #010101) 25%,
+      color-mix(in srgb, var(--hero-light) 5.5%, #010101) 50%,
+      color-mix(in srgb, var(--hero-light) 8%, #010101) 75%,
+      color-mix(in srgb, var(--hero-light) 12%, #020202)
+    );
+  --hero-haze-strength: 0.35;         /* soft white-blue bloom, centre right */
+  --hero-pool-strength: 0.45;         /* bright pool, bottom right */
+  --hero-sky-drift: 100s;             /* slow drift of the light layers */
+  /* Tiles: thin panes tinted with the light; only top and left edges drawn */
+  --hero-tile-tint-min: 10%;          /* tint strength, darkest tile … */
+  --hero-tile-tint-range: 34%;       /* … plus this much toward the bottom-right */
+  --hero-tile-edge-left: rgb(255 255 255 / 0.085);
+  --hero-tile-edge-top: rgb(255 255 255 / 0.075);
+  --hero-tile-edge-outline: rgb(255 255 255 / 0.42);  /* top edge of each step */
+  --hero-tile-icon: rgb(255 255 255 / 0.74);
+  --hero-tile-icon-size: 28%;         /* solid glyph size inside a tile */
+  --hero-tile-trail: 700ms;           /* fade-out after the cursor leaves a tile */
+  --hero-cursor-glow-size: 900px;     /* soft light that follows the cursor */
+  --hero-cursor-glow-strength: 0.6;   /* on the blocks */
+  --hero-cursor-glow-soft: 0.22;      /* over the sky and the text */
+  /* Floating status card (glass) */
+  --hero-card-bg: linear-gradient(180deg, rgb(255 255 255 / 0.1), rgb(255 255 255 / 0.04));
+  --hero-card-border: rgb(255 255 255 / 0.14);
+  --hero-card-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 10px 30px -12px rgb(0 8 40 / 0.55);
+  --hero-card-radius: 12px;
+  --hero-tile-build: 900ms;           /* each tile's intro */
+  --hero-tile-step-delay: 55ms;       /* block-by-block stagger */
+  --hero-tile-ambient: 1100ms;        /* a random tile lights up this often */
+
+  /* ---------- 14. Navbar (reference-style) */
+  --nav-control-height: 50px;
+  --nav-cta-bg: var(--palette-ink-900);
+
+  /* ---------- 15. Section system (reference layout) */
+  --section-title-size: clamp(2.75rem, 1.6rem + 4.6vw, 5.25rem);   /* 44 → 84px uppercase */
+  --section-title-lh: 0.92;
+  --caps-size: clamp(0.9375rem, 0.88rem + 0.15vw, 1.0625rem);     /* uppercase two-tone copy */
+  --label-square: 6px;                 /* orange square before labels */
+  --card-accent-border: 3px;           /* orange top border on highlighted cards */
+  --sticky-top: calc(var(--nav-control-height) + var(--hero-pad-top) + var(--space-6));
+  --cell-pad: clamp(1.25rem, 0.8rem + 1.6vw, 2.5rem);             /* padding inside grid cells */
+  --block-btn-height: 50px;
+
+  /* ---------- 15b. Buttons (soft-rounded, rim highlight + blue glow) */
+  --btn-radius: 0;                               /* square, sharp corners */
+  --btn-height: 48px;
+  --btn-pad-x: 1.375rem;
+  --btn-font-size: 0.875rem;                     /* 14px */
+  --btn-lift: -1px;                              /* hover rise */
+  /* Primary: glossy blue: lighter top, thin light rim, top highlight, blue glow */
+  --btn-primary-bg: linear-gradient(180deg, #4d88ff 0%, var(--palette-blue-500) 55%, #2358e8 100%);
+  --btn-primary-bg-hover: linear-gradient(180deg, #5f94ff 0%, var(--palette-blue-400) 55%, #2a60f0 100%);
+  --btn-primary-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16), inset 0 1px 0 rgb(255 255 255 / 0.38), inset 0 -1px 0 rgb(0 20 80 / 0.25), 0 8px 22px -8px rgb(47 107 255 / 0.85);
+  --btn-primary-shadow-hover: inset 0 0 0 1px rgb(255 255 255 / 0.22), inset 0 1px 0 rgb(255 255 255 / 0.45), inset 0 -1px 0 rgb(0 20 80 / 0.25), 0 12px 30px -10px rgb(47 107 255 / 0.95);
+  /* Secondary: same art in dark glass */
+  --btn-secondary-bg: linear-gradient(180deg, rgb(255 255 255 / 0.1), rgb(255 255 255 / 0.03));
+  --btn-secondary-bg-hover: linear-gradient(180deg, rgb(255 255 255 / 0.15), rgb(255 255 255 / 0.06));
+  --btn-secondary-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14), inset 0 1px 0 rgb(255 255 255 / 0.18), 0 8px 22px -10px rgb(0 8 40 / 0.6);
+  --btn-dark-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12), 0 10px 30px -12px rgb(0 8 40 / 0.55);
+  --btn-light-shadow: inset 0 1px 0 #fff, 0 12px 32px -14px rgb(30 70 180 / 0.35);
+
+  /* Hero copy (left-aligned headline composition) */
+  --hero-title-size: clamp(2.5rem, 1.5rem + 3.3vw, 4.25rem);      /* 40 → 68px */
+  --work-title-size: clamp(2.125rem, 1.4rem + 2.6vw, 3.5rem);     /* 34 → 56px, a step under the hero */
+  --hero-title-lh: 1;
+  --hero-title-ls: -0.045em;
+  --hero-lead-size: 1rem;                                         /* 16px */
+  --hero-lead-max: 37em;              /* wide paragraph, 3 lines on desktop */
+  --hero-copy-max: 40rem;             /* wide headline: 2 lines on desktop */
+  --about-stat-bg-dark: #141416;      /* stat cards once the About section turns dark */
+  --about-theme-fade: 600ms;          /* About section light → dark fade when the stat cards arrive */
+  --hero-copy-bottom: 112px;          /* gap from the buttons to the bottom of the hero (tablet/desktop) */
+  --hero-rule-gap-top: var(--space-7);  /* headline → divider */
+  --hero-rule-color: linear-gradient(90deg, rgb(255 255 255 / 0.28), rgb(255 255 255 / 0.06));
+
+  /* ---------- 16. Generated backdrop tones (hero, case studies, studios)
+     Each tone = base gradient (a → b → c) + glow colours. */
+  /* Names kept for compatibility; all tones now sit in the blue family. */
+  --tone-ember-a: #1e46b4; --tone-ember-b: #12296e; --tone-ember-c: #060c22;
+  --tone-ember-glow-1: rgb(109 255 255 / 0.5); --tone-ember-glow-2: rgb(47 107 255 / 0.75); --tone-ember-glow-3: rgb(120 160 255 / 0.5);
+  --tone-forest-a: #0f4a5c; --tone-forest-b: #0a2a38; --tone-forest-c: #04121a;
+  --tone-forest-glow-1: rgb(109 255 255 / 0.45); --tone-forest-glow-2: rgb(61 220 151 / 0.35); --tone-forest-glow-3: rgb(200 230 255 / 0.3);
+  --tone-ocean-a: #1a3a8a; --tone-ocean-b: #0e1f4d; --tone-ocean-c: #050a1e;
+  --tone-ocean-glow-1: rgb(120 160 255 / 0.55); --tone-ocean-glow-2: rgb(43 101 245 / 0.5); --tone-ocean-glow-3: rgb(200 220 255 / 0.35);
+  --tone-night-a: #141a2e; --tone-night-b: #0a0f1f; --tone-night-c: #03050d;
+  --tone-night-glow-1: rgb(47 107 255 / 0.5); --tone-night-glow-2: rgb(120 160 255 / 0.4); --tone-night-glow-3: rgb(178 255 255 / 0.25);
+  --tone-plum-a: #2e2a7a; --tone-plum-b: #1a1748; --tone-plum-c: #0a0920;
+  --tone-plum-glow-1: rgb(150 140 255 / 0.5); --tone-plum-glow-2: rgb(47 107 255 / 0.45); --tone-plum-glow-3: rgb(210 220 255 / 0.3);
+
+  /* ---------- 17. Z-index */
+  --z-nav: 50;
+  --z-menu: 80;
+  --z-modal: 100;
+}
+
+/* ==========================================================================
+   SEMANTIC THEMES
+   A <Section tone="dark|light|paper"> sets data-theme; every component reads
+   these semantic names, never the raw palette.
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  --color-bg: var(--palette-paper-50);
+  --color-surface: var(--palette-paper-0);
+  --color-surface-2: var(--palette-paper-200);
+  --grid-line: rgb(10 15 31 / 0.06);
+  --color-text: var(--palette-ink-850);
+  --color-text-muted: rgb(10 15 31 / 0.62);
+  --color-text-subtle: rgb(10 15 31 / 0.42);
+  --color-border: rgb(10 15 31 / 0.1);
+  --color-border-strong: rgb(10 15 31 / 0.2);
+  --color-hover: rgb(43 101 245 / 0.06);
+  --color-active: rgb(43 101 245 / 0.12);
+  --color-invert-bg: var(--palette-ink-900);
+  --color-invert-text: var(--palette-paper-0);
+  --color-placeholder-a: #e4e8f2;
+  --color-placeholder-b: #d3d9e8;
+}
+
+[data-theme='paper'] {
+  --color-bg: var(--palette-paper-100);
+  --color-surface: var(--palette-paper-0);
+}
+
+[data-theme='dark'] {
+  --color-bg: var(--palette-ink-900);
+  --color-surface: var(--palette-ink-850);
+  --color-surface-2: var(--palette-ink-800);
+  --grid-line: rgb(255 255 255 / 0.06);
+  --color-text: var(--palette-paper-0);
+  --color-text-muted: rgb(255 255 255 / 0.62);
+  --color-text-subtle: rgb(255 255 255 / 0.4);
+  --color-border: rgb(255 255 255 / 0.1);
+  --color-border-strong: rgb(255 255 255 / 0.2);
+  --color-hover: rgb(120 160 255 / 0.08);
+  --color-active: rgb(120 160 255 / 0.14);
+  --color-invert-bg: var(--palette-paper-0);
+  --color-invert-text: var(--palette-ink-900);
+  --color-placeholder-a: #0f1528;
+  --color-placeholder-b: #161e38;
+}
+
+/* Reduced motion: collapse every duration; JS also checks this media query. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 0ms;
+    --motion-duration-base: 0ms;
+    --motion-duration-slow: 0ms;
+    --motion-duration-reveal: 0ms;
+    --motion-reveal-distance: 0px;
+    --motion-reveal-scale: 1;
+    --motion-stagger: 0ms;
+    --hero-intro-duration: 0ms;
+    --hero-intro-scale: 1;
+    --hero-text-delay: 0ms;
+    --hero-text-stagger: 0ms;
+    --hero-parallax: 0;
+  }
+}

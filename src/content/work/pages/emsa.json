@@ -1,0 +1,102 @@
+{
+ "slug": "emsa",
+ "source": "https://www.cubix.co/work/emsa/",
+ "label": "EMSA",
+ "metaTitle": "EMSA - Emergency Healthcare Services Provider App - Cubix",
+ "description": "Cubix has developed a medical emergency application to enhance emergency response and ensure timely medical attention when it requires.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Emergency Medical Services & Information Platform",
+   "text": [
+    "Healthcare, Emergency Services"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "EMSA connects over 4000 emergency responders and paramedics in Tulsa and Oklahoma City, facilitating quick access to evolving pre-hospital procedures and ensuring top-notch emergency care through a comprehensive mobile application."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Streamline emergency Responses",
+   "text": [
+    "The EMSA app offers a robust platform for emergency responders to access vital pre-hospital information, connect with professionals, and stay updated on medical news. Features include an in-app document viewer, notifications on updates, and a platform for asking questions directly to medical experts.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React",
+    "Firebase"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Developing a user-friendly platform that provides immediate access to updated emergency medical protocols and facilitates real-time communication among professionals."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Gather requirements for emergency medical information access and communication.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Design a solution that delivers quick protocol access and expert connectivity.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Create a comprehensive app supporting diverse content formats and notifications.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Ensure the app's reliability for emergency responders' critical needs.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch on multiple platforms to ensure widespread accessibility.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Empower paramedics with advanced tools",
+   "text": [
+    "EMSA is engineered to enhance emergency care, featuring an in-app document viewer, real-time notifications, and direct queries to medical experts, for elevating patient care standards.",
+    "Comprehensive Doc Access: Manuals and protocols at your fingertips.",
+    "Expert Communication: Send questions and get expert advice quickly.",
+    "Dynamic Content Updates: Stay informed with the latest medical news."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Essential medical Support access",
+   "text": [
+    "EMSA revolutionizes emergency medical responses by offering immediate access to critical treatment protocols and connects medical professionals, enhancing the delivery of pre-hospital care."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your digital ems assistant",
+   "text": [
+    "EMSA revolutionizes emergency medical response in Tulsa and Oklahoma City by offering a digital bridge between knowledge and application. With its user-centric design, EMSA ensures that over 4000 emergency responders have instant access to the latest treatment protocols, educational content, and direct lines to medical professionals. The app's comprehensive features, including a rich library of documents and videos, real-time updates, and interactive engagement methods, transform emergency responses and access to information.",
+    "EMSA's commitment to improving pre-hospital care through technology demonstrates Cubix's expertise in developing applications that meet the critical needs of healthcare professionals, making it an indispensable tool in the realm of emergency medical services."
+   ]
+  }
+ ]
+}

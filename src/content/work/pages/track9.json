@@ -1,0 +1,108 @@
+{
+ "slug": "track9",
+ "source": "https://www.cubix.co/work/track9/",
+ "label": "TracK9",
+ "metaTitle": "TracK9 - Play-to-Earn Dog Racing Game - Cubix",
+ "description": "Cubix partners with TracK9 for a revolutionary play-to-earn dog racing game, combining NFT-based dogs with blockchain technology.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Play-to-Earn Dog Racing Game with Crypto Assets",
+   "text": [
+    "Video Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "TracK9 introduces a new era of play-to-earn gaming with its innovative dog racing experience. Players immerse themselves in competitive races, breeding, and betting on NFT-based dogs. This Unity-engine-powered game blends the thrill of real-time racing with the lucrative prospects of blockchain technology."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Epic Gameplay with realistic dog racing dynamics",
+   "text": [
+    "TracK9 offers a unique gaming experience combining dog racing excitement with strategic gameplay elements and an exciting play-to-earn model. Players can breed, train, and race their NFT dogs, making strategic decisions that impact their performance in races.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "Node.js",
+    "JavaScript",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "An adrenaline-fueled NFT racing experience",
+   "text": [
+    "Enter TracK9, and experience the rush of guiding your NFT-powered canine to victory in this adrenaline-pumping adventure.",
+    "Innovative breeding & training Gameplay mechanics",
+    "Beyond racing, TracK9 offers a unique breeding and training system. Hone your dogs' abilities, breed champions, and build a virtual dog racing legacy."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "A new realm of Play-to-earn Dog racing",
+   "text": [
+    "TracK9 isn't just a game; it's a platform that merges the excitement of dog racing with earning opportunities. Race, bet, and win amazing prizes."
+   ],
+   "tags": [
+    "Collaborative Vision with Track9",
+    "Crafting Immersive Gameplay",
+    "Blockchain Integration for Play-to-earn",
+    "Pioneering Multi-chain Gaming Experience"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The thrill and strategy of Track9",
+   "text": [
+    "TracK9 stands out with its unique combination of racing excitement and strategic depth. Notable features include:"
+   ],
+   "tags": [
+    "Realistic 3D Dog Racing Tracks",
+    "NFT-Based Dog Breeding and Training",
+    "Engaging Play-to-Earn Mechanics",
+    "Trade valuable racing NFT collectibles",
+    "Community-Driven Events and Updates",
+    "Varied Competitive Racing Formats"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale dev teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  }
+ ]
+}

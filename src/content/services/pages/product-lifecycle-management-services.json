@@ -1,0 +1,233 @@
+{
+ "slug": "product-lifecycle-management-services",
+ "source": "https://www.cubix.co/product-lifecycle-management-services/",
+ "label": "Product",
+ "metaTitle": "Product Lifecycle Management (PLM) Solutions | Cubix",
+ "description": "Our product lifecycle management solutions enable you to leverage insights and drive smooth collaboration between cross-functional teams effectively.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Product Lifecycle Management Solutions",
+   "text": [
+    "We equip you with custom product lifecycle management solutions that enable you to build cutting-edge products that resonate with your target audiences and launch them rapidly, ensuring faster time to market and better product-market fit."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Product lifecycle management Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Product Design & Prototyping",
+     "text": "We refine your product ideas and convert them into intuitive, clickable prototypes. Our design-thinking approach sets up your products for success."
+    },
+    {
+     "title": "Product Development & Testing",
+     "text": "Cubix’s development teams take your product lifecycle from prototype to a successful launch. Our agile approach gets working software in front of users fast for feedback."
+    },
+    {
+     "title": "Deployment & Launch Support",
+     "text": "When your product is market-ready, we make sure it gets launched smoothly. Our launch support services span final user acceptance testing all the way through deployment."
+    },
+    {
+     "title": "Ongoing Maintenance & DevOps",
+     "text": "Cubix provides ongoing maintenance, support, and continuous delivery solutions. We monitor your product’s performance and fix issues without disrupting functionality."
+    },
+    {
+     "title": "Product Enhancement & Scaling",
+     "text": "Over time, products must evolve to support business growth. We assess needs and gaps to engineer new features and help your product scale."
+    },
+    {
+     "title": "Digital Marketing Analytics",
+     "text": "We monitor the outcomes of your campaigns and create strategies for better conversions and sales. You can count on our end-to-end product lifecycle management solutions."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix’s Product lifecycle management Solutions?",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Thinking",
+     "text": "Cubix takes a design-centric approach to product lifecycle management. This means we focus on understanding user needs and designing intuitive solutions."
+    },
+    {
+     "title": "Collaborative Approach",
+     "text": "Our product lifecycle management services enable collaboration across your organization. We provide secure cloud tools for managing all product data in one place."
+    },
+    {
+     "title": "Cloud-based Solutions",
+     "text": "We build and host your product lifecycle management software in the cloud. This makes your systems and data easily accessible for your globally distributed teams."
+    },
+    {
+     "title": "Unmatched Speed-to-market",
+     "text": "Our teams drive AI-enabled automation to accelerate your product’s overall lifecycle and help you save time and costs across planning, prototyping, testing, and launch."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our Product lifecycle management Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery",
+     "text": "Our discovery phase involves deep user research and analysis. We explore gaps to identify opportunities for product innovation. This allows us to design products that delight users.",
+     "num": "01"
+    },
+    {
+     "title": "Design",
+     "text": "Our human-centric design process leads to intuitive, useful products that instantly resonate with your target audience and provide experiences people want and value.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "Once all designs are approved, our development teams bring them to life in the form of market-ready builds that get tested iteratively until perfection is achieved.",
+     "num": "03"
+    },
+    {
+     "title": "Launch",
+     "text": "Once the client is satisfied with the end product, we proceed with processes like acceptance testing, deployment, and launch. At Cubix, we always aim to achieve faster time-to-market.",
+     "num": "04"
+    },
+    {
+     "title": "Growth",
+     "text": "We offer ongoing product lifecycle management services to keep your products up and running and help them scale to keep pace with usage spikes and new innovations.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

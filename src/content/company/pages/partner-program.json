@@ -1,0 +1,310 @@
+{
+ "slug": "partner-program",
+ "source": "https://www.cubix.co/partner-program/",
+ "label": "Partner Program",
+ "metaTitle": "Exclusive Partner Program | Cubix",
+ "description": "Join the Cubix partner ecosystem and unlock limitless opportunities, open new revenue streams, expand reach across sectors and grow your business.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Empowering Enterprises with Next-Gen Solutions",
+   "text": [
+    "Your partner in innovation. At Cubix, we are not just creating the next generation of enterprise technology; we are on a mission to make an impact. Since our inception, we have positioned ourselves as an \"innovation-first\" company that works to improve lives and drive positive change in society."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Our Cross-Industry Excellence",
+   "text": [],
+   "stats": [
+    {
+     "value": "600+",
+     "label": "Clients Served Across 70 Countries"
+    },
+    {
+     "value": "1300+",
+     "label": "Projects Finished & Delivered"
+    },
+    {
+     "value": "350+",
+     "label": "Cubix Employees Worldwide"
+    },
+    {
+     "value": "50+",
+     "label": "Partners in Our Ecosystem"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "label": "Partnership",
+   "heading": "Become a Partner",
+   "text": [
+    "We're looking for partners who share our values and can bring unique expertise, resources, or market access to the table, helping us expand our reach and offerings."
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Why Cubix",
+   "heading": "We Offer a Range of Enterprise Solutions",
+   "text": [],
+   "items": [
+    {
+     "title": "Enterprise Services",
+     "list": [
+      "Consultation",
+      "Support",
+      "Administration",
+      "Implementation",
+      "Development",
+      "Customization",
+      "Integration",
+      "Training",
+      "Migration",
+      "On-Demand",
+      "Managed"
+     ]
+    },
+    {
+     "title": "Artificial Intelligence",
+     "list": [
+      "AI Fashion Tagging",
+      "AI Object Detection",
+      "Visual Search",
+      "Image Similarity",
+      "AI Image Processing",
+      "Image Segmentation",
+      "Image Analytics",
+      "Video Analytics",
+      "Solar Panel Inspection",
+      "Search & Rescue",
+      "Wind Turbine Inspection",
+      "Terrain Mapping"
+     ]
+    },
+    {
+     "title": "Custom Solutions",
+     "list": [
+      "HR & Payroll",
+      "Retail",
+      "ERP",
+      "Loyality Management",
+      "Order Management System",
+      "Warehouse Management",
+      "Distribution",
+      "Inventory Management",
+      "Finance & Operations",
+      "E-Commerce Solution",
+      "Azure Devops"
+     ]
+    },
+    {
+     "title": "Machine Learning",
+     "list": [
+      "Pre-Built Models",
+      "Vehicle Detection",
+      "Face Recognition",
+      "Food Detection",
+      "Apparel Detection",
+      "Animal Detection",
+      "ATM Cash Forecasting",
+      "Fraud Detection Solutions"
+     ]
+    },
+    {
+     "title": "Our Platforms",
+     "list": [
+      "Salesforce",
+      "Dynamics",
+      "Netsuite",
+      "Adobe Commerce",
+      "Amazon",
+      "Sharepoint",
+      "Google"
+     ]
+    },
+    {
+     "title": "DevOps Services",
+     "list": [
+      "Consulting",
+      "Cloud Management",
+      "Transformation",
+      "Platform Engineering",
+      "DevSecOps",
+      "CI/CD",
+      "Containerization",
+      "Logging & Monitoring",
+      "Data Migration",
+      "AWS",
+      "Azure",
+      "GCP",
+      "OpenStack",
+      "VMware",
+      "Cloud Foundry"
+     ]
+    },
+    {
+     "title": "Software Services",
+     "list": [
+      "Enterprise Software",
+      "Consulting",
+      "System Integration",
+      "Legacy Software Modernization",
+      "Design",
+      "Testing",
+      "Maintenance & Support",
+      "Digital Products",
+      "SaaS",
+      "Web",
+      "Custom API",
+      "Cloud",
+      "IoT"
+     ]
+    },
+    {
+     "title": "App Development",
+     "list": [
+      "Native",
+      "iOS",
+      "Android",
+      "Cross Platform",
+      "Flutter",
+      "React Native",
+      "Ionic",
+      "Xamarin",
+      "Sencha",
+      "Nativescript",
+      "Html5",
+      "Elearning"
+     ]
+    },
+    {
+     "title": "Game Development",
+     "list": [
+      "iOS Games",
+      "Android Games",
+      "Unity Games",
+      "Unreal Games",
+      "3D Games",
+      "2D Games",
+      "NFT Games",
+      "NFT Marketplaces",
+      "Blockchain based Games",
+      "Metaverse Games",
+      "Web3 Games",
+      "Educational Game Development",
+      "MMPORG Game Development",
+      "Slots Game Development",
+      "AR/VR Game Development"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Journey",
+   "heading": "Your Partnership Journey",
+   "text": [
+    "At Cubix, we're devoted to fostering meaningful partnerships through our well-structured strategy for shared success."
+   ],
+   "items": [
+    {
+     "num": "01",
+     "title": "Shaking Hands",
+     "text": "30-45 days for exploration, assessment, and benefits access upon authorization"
+    },
+    {
+     "num": "02",
+     "title": "Onboarding Project",
+     "text": "We prioritize training your specialists independently in our partnership"
+    },
+    {
+     "num": "03",
+     "title": "Ongoing Support",
+     "text": "Ongoing partnership: planning, marketing, lead generation, regular meetings"
+    },
+    {
+     "num": "04",
+     "title": "Partner Dashboard",
+     "text": "Partner Dashboard tracks software lifecycle with support and analytics"
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Programs",
+   "heading": "Cubix Partnership Programs",
+   "text": [
+    "Choose the model that suits your project dynamics."
+   ],
+   "items": [
+    {
+     "title": "Extended White Label",
+     "list": [
+      "Resell Cubix solutions discreetly. Enjoy rates 5x lower than North America & Western Europe, boosting ROI",
+      "Works best for: Established companies",
+      "Pricing model: Fixed price on Time & Material"
+     ]
+    },
+    {
+     "title": "Regional Representatives",
+     "list": [
+      "Leverage our technology synergy for added revenue. Gain transparency and scale up with us",
+      "Works best for: Individuals interested in representing Cubix part-time or full-time, as well as businesses looking to expand their services and solutions",
+      "Pricing model: Transparent commissions on revenues"
+     ]
+    },
+    {
+     "title": "Joint-Venture Partnership",
+     "list": [
+      "Partner with us for market access, sharing risks and expertise to develop a competitive servicing business",
+      "Works best for: Entrepreneurs and cross-business companies who wants to start their own software services",
+      "Pricing model: Profit Sharing, Convertible Notes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "label": "Dashboard",
+   "heading": "Partnership Dashboard",
+   "text": [
+    "Streamlines all the Pre and post-RFP activities and make sure they progress as expected using an all-inclusive dashboard"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Our Promise",
+   "heading": "Promise to Our Partners",
+   "text": [
+    "At Cubix, we promise to always be there for you. Whether we're creating a minimum viable product (MVP), conducting a test run, or implementing a large-scale project, we'll work closely with you every step of the way."
+   ],
+   "items": [
+    {
+     "title": "Comprehensive Support",
+     "text": "We provide you with the resources you need to explore referral opportunities in your network, such as exclusive marketing collateral, training materials, and more."
+    },
+    {
+     "title": "Customer-First Approach",
+     "text": "Our process puts our customers at the center, prioritizing clear communication, availability across time zones, and collaborative marketing efforts, ensuring reliable mutual growth."
+    },
+    {
+     "title": "High-Quality Project Delivery",
+     "text": "We ensure high-quality delivery in every project, thanks to our rigorous quality assurance processes that allow us to exceed expectations and foster long-term success."
+    },
+    {
+     "title": "Transparency & Trust",
+     "text": "We have built a partner portal for transparency and building trust with our partners. Partners can see their projects, progress, and earning on real-time."
+    },
+    {
+     "title": "Innovation-First",
+     "text": "We take pride in our tech-forward expertise in AI, ML, NLP, and AR/VR, offering our partners access to cutting-edge development solutions for sustained market growth."
+    },
+    {
+     "title": "Expansive Reach",
+     "text": "Diversify your reach, attract more customers to your offerings, and tap into profitable revenue streams with our expertise in industries and technologies."
+    }
+   ]
+  }
+ ]
+}

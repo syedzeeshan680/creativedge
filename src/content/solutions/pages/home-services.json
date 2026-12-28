@@ -1,0 +1,212 @@
+{
+ "slug": "home-services",
+ "source": null,
+ "label": "Home Services",
+ "metaTitle": "Home Services App Development Solution | Cubix",
+ "description": "Launch an on-demand home services marketplace for cleaning, repairs, beauty and more, with customer, provider and admin apps that handle booking, dispatch, payments and reviews.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Home Services App Solution",
+   "text": [
+    "Launch an on-demand home services marketplace for cleaning, repairs, beauty and more, with customer, provider and admin apps that handle booking, dispatch, payments and reviews."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Service Businesses",
+   "text": [
+    "Phone bookings, no-shows and unclear pricing stop service businesses from scaling."
+   ],
+   "items": [
+    {
+     "title": "Manual Scheduling",
+     "text": "Customers book open slots online and jobs are assigned to available providers automatically."
+    },
+    {
+     "title": "Trust and Quality",
+     "text": "Verified providers, ratings and photo proof of work build confidence on both sides."
+    },
+    {
+     "title": "Late Payments",
+     "text": "In-app payments and automated payouts remove cash collection and chasing invoices."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Three Connected Apps",
+   "text": [
+    "Customers, service professionals and operators share one live system."
+   ],
+   "items": [
+    {
+     "title": "Customer App",
+     "text": "Choose a service, get an upfront price, book a slot, track the provider, pay in-app and leave a review."
+    },
+    {
+     "title": "Provider App",
+     "text": "Set availability and skills, accept jobs, navigate to the customer, add extras and track earnings."
+    },
+    {
+     "title": "Admin Panel",
+     "text": "Manage services, pricing, providers, zones, commissions, disputes and performance reports."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Home Services Features",
+   "text": [
+    "Built for multi-category, on-demand service marketplaces."
+   ],
+   "items": [
+    {
+     "title": "Booking",
+     "list": [
+      "Service catalogue and packages",
+      "Upfront and quote-based pricing",
+      "Instant and scheduled bookings",
+      "Recurring services"
+     ]
+    },
+    {
+     "title": "Providers",
+     "list": [
+      "Onboarding and document checks",
+      "Skills, zones and availability",
+      "Smart job assignment",
+      "Ratings and performance"
+     ]
+    },
+    {
+     "title": "Job Tracking",
+     "list": [
+      "Live provider location",
+      "Status updates and chat",
+      "Before and after photos",
+      "Extra work approvals"
+     ]
+    },
+    {
+     "title": "Payments",
+     "list": [
+      "Cards, wallets and cash",
+      "Tips and promo codes",
+      "Commission and payouts",
+      "Invoices and receipts"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How a Service Job Works",
+   "text": [
+    "From booking to five-star review."
+   ],
+   "items": [
+    {
+     "title": "Book",
+     "text": "The customer chooses a service, slot and address and sees the price upfront."
+    },
+    {
+     "title": "Assign",
+     "text": "The nearest qualified provider receives and accepts the job."
+    },
+    {
+     "title": "Arrive",
+     "text": "The customer tracks the provider and chats if needed."
+    },
+    {
+     "title": "Complete",
+     "text": "Work is done, photos are logged and any extras are approved in-app."
+    },
+    {
+     "title": "Pay and Review",
+     "text": "Payment is captured, the provider is paid out and both sides rate each other."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Reliable scheduling, location and payments."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "Google Maps",
+    "Stripe Connect",
+    "Twilio",
+    "OneSignal",
+    "Calendar Sync"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "What a home services platform unlocks."
+   ],
+   "items": [
+    {
+     "title": "More Jobs per Provider",
+     "text": "Smart assignment and routing fill each provider's day."
+    },
+    {
+     "title": "Higher Customer Trust",
+     "text": "Verified pros, reviews and upfront pricing increase repeat bookings."
+    },
+    {
+     "title": "Lower Operating Cost",
+     "text": "Automated booking, dispatch and payouts replace manual coordination."
+    },
+    {
+     "title": "Easy Category Expansion",
+     "text": "Add new services and cities from the admin panel."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Questions service companies and marketplace founders ask."
+   ],
+   "items": [
+    {
+     "q": "Can we offer many service categories?",
+     "a": "Yes. Cleaning, repairs, beauty, pest control and any other category can be added with its own pricing and providers."
+    },
+    {
+     "q": "Does it support quote-based jobs?",
+     "a": "Yes. Providers can send quotes for larger jobs, which customers approve in the app before work begins."
+    },
+    {
+     "q": "Can we run it with our own staff instead of freelancers?",
+     "a": "Yes. It works for in-house teams as well as freelance provider marketplaces."
+    },
+    {
+     "q": "How are providers paid?",
+     "a": "Payouts are calculated automatically after each job, with commission deducted, and sent on your chosen schedule."
+    }
+   ]
+  }
+ ]
+}

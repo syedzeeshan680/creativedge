@@ -1,0 +1,267 @@
+{
+ "slug": "nativescript-development-company",
+ "source": "https://www.cubix.co/nativescript-development-company/",
+ "label": "nativescript-development-company",
+ "metaTitle": "NativeScript Development Company | Mobile & Web Apps",
+ "description": "Our NativeScript development services enable you to deliver truly cross-platform mobile app experiences that create an impact.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "NativeScript Development Services",
+   "text": [
+    "As a trusted NativeScript development company, we create easy-to-navigate, high-performance web platforms that help your business drive innovation and stay competitive."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "NativeScript Development Services We Offer",
+   "text": [],
+   "items": [
+    {
+     "title": "Nativescript Development Consulting",
+     "text": "Our NativeScript consultants analyze your requirements and current digital infrastructure to provide a practical app solution."
+    },
+    {
+     "title": "Custom Nativescript Development",
+     "text": "We develop native-like mobile apps using the framework for iOS, Android, and the web from a single JavaScript codebase."
+    },
+    {
+     "title": "Nativescript App Design",
+     "text": "Our skilled UI/UX designers craft intuitive interfaces for your NativeScript app with the native look and feel of iOS and Android."
+    },
+    {
+     "title": "Support and Maintenance",
+     "text": "We provide ongoing support for NativeScript apps, including new feature integration and performance optimization, and we ensure compatibility with the latest OS versions."
+    },
+    {
+     "title": "Nativescript App Migration",
+     "text": "We migrate your existing native iOS/Android mobile apps to NativeScript to simplify cross-platform development and maintenance."
+    },
+    {
+     "title": "Security and Performance Testing",
+     "text": "Our QA teams validate your NativeScript app against our performance and security standards, fixing every bug and system vulnerability."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix’s NativeScript Development Services?",
+   "text": [],
+   "items": [
+    {
+     "title": "Rapid Delivery",
+     "text": "Our cross-functional NativeScript development teams accelerate delivery schedules and launch apps that meet business needs."
+    },
+    {
+     "title": "Agile Development",
+     "text": "We develop NativeScript apps using agile sprints to show regular progress previews, quickly adapt to change, and deliver the highest-priority features first."
+    },
+    {
+     "title": "Industry Expertise",
+     "text": "Boasting 10+ years of app development brilliance and 1300+ successful projects, we have all the expertise you need to build a successful NativeScript app."
+    },
+    {
+     "title": "Cross-Platform App Solutions",
+     "text": "Using a single JavaScript codebase, we build NativeScript apps that run natively on iOS and Android, lowering development costs."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our NativeScript App Development Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Planning",
+     "text": "We start by understanding your business objectives, target audiences, and requirements and then create a practical project roadmap.",
+     "num": "01"
+    },
+    {
+     "title": "Design & Prototyping",
+     "text": "Our UI/UX designers shape the interfaces of your NativeScript app while ensuring an overall native-like user experience.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "Our expert NativeScript developers build cross-platform mobile apps with native APIs, dynamic data connectivity, and smooth functionality.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Launch",
+     "text": "Before launch, we test your NativeScript apps on real devices and find and eliminate all issues and vulnerabilities.",
+     "num": "04"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "After you launch your NativeScript app, we provide continuous support to implement new features, optimize feeds, and ensure compatibility.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "items": [
+    {
+     "q": "Why Choose Cubix’s NativeScript Development Services?",
+     "a": "Rapid Delivery Our cross-functional NativeScript development teams accelerate delivery schedules and launch apps that meet business needs. Agile Development We develop NativeScript apps using agile sprints to show regular progress previews, quickly adapt to change, and deliver the highest-priority features first. Industry Expertise Boasting 10+ years of app development brilliance and 1300+ successful projects, we have all the expertise you need to build a successful NativeScript app. Cross-Platform App Solutions Using a single JavaScript codebase, we build NativeScript apps that run natively on iOS and Android, lowering development costs. Our NativeScript App Development Process 01 Discovery & Planning We start by understanding your business objectives, target audiences, and requirements and then create a practical project roadmap. 02 Design & Prototyping Our UI/UX designers shape the interfaces of your NativeScript app while ensuring an overall native-like user experience. 03 Development Our expert NativeScript developers build cross-platform mobile apps with native APIs, dynamic data connectivity, and smooth functionality. 04 Testing & Launch Before launch, we test your NativeScript apps on real devices and find and eliminate all issues and vulnerabilities. 05 Ongoing Support After you launch your NativeScript app, we provide continuous support to implement new features, optimize feeds, and ensure compatibility. Industries We serve Automotive B2B Healthcare Education Ecommerce Food Manufacturing Fashion CRM Logistics Travel Legal Agriculture Finance Real Estate Our success stories Digitizing Pediatric Pre-Operative Workflows Intelligently PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience. AR-Powered Golf Training App for Improving Skills 4par is an AR-powered golf training app that helps players improve their skills and performance. Global E-Learning App Bridging Learners & Tutors Horof is an online learning platform that brings together talented tutors and motivated learners. Emergency Response & Safety Awareness Mobile App SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response. Our clients simply love What we do Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand. “Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.” CK Cleitn Kimberly A. Dalius, Founder \"Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.\" JD Jackie Dallas, Director “The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.” HA Hamed Al Zadjal, Digital Manager “Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.” GA Geoffrey Anderson, Co-Founder and CEO Recent Blogs View All Software . 14 Dec, 2026"
+    },
+    {
+     "q": "What Features Should Hospital Management Software Include?",
+     "a": "Software . 14 Dec, 2026 How to Build Fleet Management Software in 2027: Features, Tech Stack, Cost and Build vs Buy Software . 11 Dec, 2026"
+    },
+    {
+     "q": "What Is the Difference Between EHR and EMR?",
+     "a": "Frequently Asked Questions"
+    },
+    {
+     "q": "What is NativeScript?",
+     "a": "NativeScript is an open-source framework for building truly native iOS and Android apps with Angular, TypeScript or JavaScript from a single codebase. It provides native APIs and performance, not web views."
+    },
+    {
+     "q": "Is NativeScript better than React Native?",
+     "a": "Both have pros and cons. NativeScript allows code reuse across web and mobile and uses web programming technologies like Angular and TypeScript. React Native has a larger community but more technical complexity."
+    },
+    {
+     "q": "Is NativeScript really native?",
+     "a": "Yes, NativeScript compiles JavaScript to platform native languages, enabling direct access to iOS/Android APIs and native components."
+    },
+    {
+     "q": "When was NativeScript released?",
+     "a": "NativeScript was first released in 2014 by Progress Software to simplify building cross-platform iOS/Android apps using web development languages like JavaScript and CSS."
+    }
+   ]
+  }
+ ]
+}

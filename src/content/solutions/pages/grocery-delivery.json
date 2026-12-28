@@ -1,0 +1,217 @@
+{
+ "slug": "grocery-delivery",
+ "source": null,
+ "label": "Grocery Delivery",
+ "metaTitle": "Grocery Delivery App Development Solution | Cubix",
+ "description": "Take your store online with a grocery ordering platform that handles large catalogues, live inventory, picking, delivery slots and payments in one connected system.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Grocery Delivery App Solution",
+   "text": [
+    "Take your store online with a grocery ordering platform that handles large catalogues, live inventory, picking, delivery slots and payments in one connected system."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Grocers",
+   "text": [
+    "Grocery is harder than food delivery: thousands of items, substitutions and tight delivery windows."
+   ],
+   "items": [
+    {
+     "title": "Out-of-Stock Orders",
+     "text": "Live inventory sync from your store or warehouse stops customers from ordering items you no longer have."
+    },
+    {
+     "title": "Slow, Error-Prone Picking",
+     "text": "A picker app groups items by aisle and confirms each scan, so baskets are packed faster and more accurately."
+    },
+    {
+     "title": "Missed Delivery Windows",
+     "text": "Slot-based scheduling and capacity limits keep promises realistic and routes efficient."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Four Connected Apps",
+   "text": [
+    "Shoppers, pickers, drivers and managers all work from the same live data."
+   ],
+   "items": [
+    {
+     "title": "Customer App",
+     "text": "Search and filter a large catalogue, build repeat lists, choose a delivery slot, approve substitutions and pay in-app."
+    },
+    {
+     "title": "Picker App",
+     "text": "See orders by aisle, scan items, suggest replacements and mark baskets ready for dispatch."
+    },
+    {
+     "title": "Driver App",
+     "text": "Receive batched routes, navigate between stops, collect payments and capture proof of delivery."
+    },
+    {
+     "title": "Store and Admin Panel",
+     "text": "Manage products, prices, stock, slots, zones, promotions and store performance in one dashboard."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Features Built for Grocery",
+   "text": [
+    "Everything a modern grocery shopper expects, and the tools your team needs to deliver it."
+   ],
+   "items": [
+    {
+     "title": "Catalogue",
+     "list": [
+      "Categories, brands and smart search",
+      "Weight-based and unit pricing",
+      "Bulk upload and price sync",
+      "Personalised recommendations"
+     ]
+    },
+    {
+     "title": "Orders",
+     "list": [
+      "Delivery and click-and-collect slots",
+      "Substitution approvals",
+      "Recurring baskets and lists",
+      "Minimum order and delivery fees"
+     ]
+    },
+    {
+     "title": "Operations",
+     "list": [
+      "Multi-store and dark-store support",
+      "Batch picking and routing",
+      "Stock alerts and auto-hide",
+      "Returns and refunds"
+     ]
+    },
+    {
+     "title": "Engagement",
+     "list": [
+      "Coupons and bundles",
+      "Loyalty points and wallet",
+      "Push offers by purchase history",
+      "Ratings and feedback"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How a Grocery Order Flows",
+   "text": [
+    "From basket to doorstep in a few clear steps."
+   ],
+   "items": [
+    {
+     "title": "Basket Built",
+     "text": "The customer adds items, picks a delivery slot and pays securely."
+    },
+    {
+     "title": "Order Picked",
+     "text": "A picker collects items by aisle and confirms substitutions with the customer."
+    },
+    {
+     "title": "Packed and Batched",
+     "text": "Ready orders are grouped into efficient delivery routes."
+    },
+    {
+     "title": "Out for Delivery",
+     "text": "Customers track the driver and get an alert before arrival."
+    },
+    {
+     "title": "Delivered",
+     "text": "Proof of delivery, payment and feedback close the order."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Built to sync with the systems your stores already run."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "Elasticsearch",
+    "Google Maps",
+    "Stripe",
+    "ERP Integrations",
+    "POS Integrations",
+    "Barcode Scanning"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "How a dedicated grocery platform pays back."
+   ],
+   "items": [
+    {
+     "title": "Bigger Baskets",
+     "text": "Recommendations, lists and bundles raise the value of each order."
+    },
+    {
+     "title": "Fewer Refunds",
+     "text": "Live stock and picker confirmations cut missing-item complaints."
+    },
+    {
+     "title": "Lower Cost per Drop",
+     "text": "Batched routes let each driver complete more deliveries per shift."
+    },
+    {
+     "title": "Loyal Repeat Shoppers",
+     "text": "Saved lists and recurring orders turn one-time buyers into weekly customers."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Common questions from supermarkets, chains and grocery startups."
+   ],
+   "items": [
+    {
+     "q": "Can it handle thousands of products?",
+     "a": "Yes. The catalogue, search and import tools are built for large assortments with frequent price and stock changes."
+    },
+    {
+     "q": "Does it support dark stores and multiple branches?",
+     "a": "Yes. Each store or dark store has its own stock, zones and slots, all managed from one admin panel."
+    },
+    {
+     "q": "Can we sync with our ERP or POS?",
+     "a": "Yes. We integrate with your existing ERP or POS so prices and inventory stay accurate automatically."
+    },
+    {
+     "q": "How do substitutions work?",
+     "a": "Pickers suggest a replacement in the app and the customer approves or rejects it in real time."
+    }
+   ]
+  }
+ ]
+}

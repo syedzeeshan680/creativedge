@@ -1,0 +1,126 @@
+{
+ "slug": "oomco",
+ "source": "https://www.cubix.co/work/oomco/",
+ "label": "OOMCO",
+ "metaTitle": "OOMCO - Oil Marketing & Distribution App - Cubix",
+ "description": "Cubix has developed oil marketing and distribution applications  to provide digital solutions For fuel to the lubricant products.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Fuel Management App for Marketing & Distribution",
+   "text": [
+    "Oil Marketing and Distribution"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "OOMCO, Oman’s leading oil marketing and distribution company, provides a wide range of services, including retail, direct sales to the government and commercial sectors, and lubricant products. They approached Cubix to develop an innovative app, OOMCO World, to enhance their digital presence and customer interaction"
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Immersive digital integration for fuel Services",
+   "text": [
+    "OOMCO World was conceptualized as a comprehensive digital solution for fuel and lubricant services. The app aimed to integrate various customer services, from locating gas stations to managing fuel payments and loyalty programs",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "JavaScript",
+    "Node.js",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "Cubix’s task was to transform OOMCO’s traditional service model into a modern, digital-first approach. The challenge was integrating various services into one seamless app"
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Business Analysis",
+     "text": "Evaluating OOMCO’s services for digital transformation",
+     "num": "01"
+    },
+    {
+     "title": "Customer Experience Strategy",
+     "text": "Developing a plan focused on user convenience and engagement",
+     "num": "02"
+    },
+    {
+     "title": "Technical Development",
+     "text": "Building and integrating various features into the app",
+     "num": "03"
+    },
+    {
+     "title": "Quality Assurance",
+     "text": "Ensuring the reliability and smooth functioning of the app",
+     "num": "04"
+    },
+    {
+     "title": "Deployment and Feedback Loop",
+     "text": "Launching the app and incorporating user feedback for improvements",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Elevating oomco’s service delivery through design",
+   "text": [
+    "Cubix’s strategy centered on a user-friendly design that facilitated easy access to OOMCO’s services",
+    "Creating an intuitive interface for hassle-free user navigation"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Revolutionizing oil service digitalization",
+   "text": [
+    "OOMCO World exemplifies digital innovation in the oil industry, seamlessly integrating Cubix's design expertise to create a user-friendly, comprehensive app for fuel and lubricant services"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Digitizing the oil Industry",
+   "text": [
+    "OOMCO World, Oman’s leading oil marketing app, developed by Cubix, simplifies fuel and lubricant services. The app provides a seamless digital experience for finding gas stations, managing payments, and accessing loyalty programs, revolutionizing customer interaction in the oil industry.",
+    "Cubix's technological expertise is evident in OOMCO World’s interface, reflecting a commitment to user-friendly digital solutions. This partnership ensures that OOMCO remains a pioneer in digitizing the oil marketing industry, setting new standards in customer experience.",
+    "Our collaboration focuses on blending OOMCO’s industry knowledge with Cubix’s digital acumen, enhancing every aspect of the fuel service experience. From station discovery to payment processing"
+   ]
+  },
+  {
+   "label": "Challenge",
+   "type": "text",
+   "heading": "Project Challenges",
+   "text": [
+    "Developing OOMCO World involved transforming traditional oil services into a user-centric digital platform. The challenge lay in integrating diverse functionalities like station locating, payment processing, and loyalty management into one seamless, intuitive app.",
+    "Cubix addressed these challenges by creating a unified app with user-friendly navigation and comprehensive features. This approach led to the successful integration of services like the Virtual Basma Card and loyalty points system, enhancing the user experience.",
+    "The collaboration resulted in OOMCO World, a landmark digital platform in the oil industry. Cubix's input was crucial in exceeding user expectations, establishing OOMCO World as a benchmark for digital innovation in oil marketing and distribution services"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Project results",
+   "text": [],
+   "tags": [
+    "Unified Digital Platform for All Services",
+    "Enhanced Customer Engagement with Loyalty Features",
+    "Seamless and Intuitive User Interface",
+    "Streamlined Fuel and Lubricant Service Access",
+    "Integrated Customer Service and Payment Features",
+    "Advanced Data Visualization for User Convenience"
+   ]
+  }
+ ]
+}

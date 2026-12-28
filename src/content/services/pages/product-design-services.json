@@ -1,0 +1,233 @@
+{
+ "slug": "product-design-services",
+ "source": "https://www.cubix.co/product-design-services/",
+ "label": "Product Design",
+ "metaTitle": "Product Design Services | Cubix",
+ "description": "Our product design services enable you to bring your vision to life through clickable, interactive interfaces and prototypes powered by design thinking.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Product Design Services",
+   "text": [
+    "We're Cubix, an agile product design company that uses design thinking and a unique, human-centric approach to create products users love."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Product design Services",
+   "text": [],
+   "items": [
+    {
+     "title": "Product Discovery",
+     "text": "Our designs are mostly centered around the problems your product intends to solve. We dive into customer needs, frustrations, preferences, and behaviors to create the perfect product design strategy."
+    },
+    {
+     "title": "UX Audit",
+     "text": "We perform UX audits on existing digital products to identify usability issues, technical debt, performance constraints, and features that your product and its users can live without."
+    },
+    {
+     "title": "Product Wireframing",
+     "text": "After performing in-depth UX research and understanding your product, we sketch out site maps, product flows, user journeys, personas, and layouts in the form of low-fidelity wireframes."
+    },
+    {
+     "title": "UI/UX Design",
+     "text": "We use information architectures and wireframes to create custom UI/UX designs for your product that reflect your brand's ethos. Our visual designs are interactive, intuitive, and easy to navigate."
+    },
+    {
+     "title": "Product Redesign",
+     "text": "If you have failed your MVP, Cubix can help revive it by redesigning your product based on previous feedback and usage insights. Our redesign solutions help your product unlock its true potential."
+    },
+    {
+     "title": "MVP Development",
+     "text": "We build clickable and functional minimal viable products (MVPs) to demonstrate product ideas with real users and clients without committing to full-cycle development."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "What Makes Cubix a Leading Product design Company?",
+   "text": [],
+   "items": [
+    {
+     "title": "Design Thinking",
+     "text": "We use proven design thinking principles to solve complex problems and build great user experiences. Our approach values empathy, rapid iterative cycles, A/B testing, and a complete understanding of your brand."
+    },
+    {
+     "title": "Collaborative Approach",
+     "text": "Our culture enables unmatched collaboration between designers, UX researchers, and development leads, driving unity, clarity, and the best possible results."
+    },
+    {
+     "title": "Superior Creative Expertise",
+     "text": "Our product design teams boast impressive creative expertise and experience working with leading brands worldwide, delivering product designs that create an impact."
+    },
+    {
+     "title": "Talented Design Teams",
+     "text": "At Cubix, we have the best design talent spanning UX research, visual design, copywriting, and prototyping. We create experiences that benefit clients exponentially and drive business value."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our Product designing Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Consulting",
+     "text": "We start by deeply understanding your business objectives and customer pain points by researching target users and market segments.",
+     "num": "01"
+    },
+    {
+     "title": "Ideation",
+     "text": "Our teams collaborate and come up with unique ideas and prioritize important features and pain points for an actionable design strategy.",
+     "num": "02"
+    },
+    {
+     "title": "Design",
+     "text": "Once we have a strategy, our teams rapidly and iteratively translate product ideas into wireframes, visual UI, and fully interactive prototypes.",
+     "num": "03"
+    },
+    {
+     "title": "User Testing",
+     "text": "Before investing in extensive development, we test clickable prototypes with clients, project stakeholders, and real users for valuable feedback.",
+     "num": "04"
+    },
+    {
+     "title": "Delivery",
+     "text": "After validating product designs, we hand over front-end blueprints to your teams or, if needed, develop them into feature-rich applications or software platforms.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

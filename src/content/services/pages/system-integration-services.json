@@ -1,0 +1,406 @@
+{
+ "slug": "system-integration-services",
+ "source": "https://www.cubix.co/system-integration-services/",
+ "label": "system-integration-services",
+ "metaTitle": "Enterprise System Integration Services",
+ "description": "Connect your business systems with expert system integration services. We integrate ERP, CRM, APIs, and cloud platforms into one unified ecosystem.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "System Integration Services for Business",
+   "text": [
+    "Your ERP, CRM, and cloud apps run in data silos, and that costs you time and money. Cubix's system integration services connect your systems into one unified digital ecosystem, so your teams work from accurate, real-time data across every department."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Core system integration Services at Cubix",
+   "text": [
+    "Our enterprise system integration services help businesses connect applications, automate data exchange, and unify critical business systems. We build scalable integration solutions that improve collaboration, increase visibility, and support long-term digital growth."
+   ],
+   "items": [
+    {
+     "title": "Legacy System Integration",
+     "text": "We connect legacy and on-premises systems to modern platforms, even without native APIs. Your finance, HR, and operations tools stop working in isolation and start working together."
+    },
+    {
+     "title": "API Integration Services",
+     "text": "We build REST and GraphQL APIs that let your systems exchange data in real time. Your apps, platforms, and third-party tools communicate without manual data entry."
+    },
+    {
+     "title": "Cloud Integration Services",
+     "text": "We link your on-premises systems with cloud platforms like AWS, Azure, and Google Cloud. Your business gets a secure hybrid IT environment without losing existing infrastructure."
+    },
+    {
+     "title": "Data Integration Services",
+     "text": "We consolidate data from multiple sources into a single source of truth. Your teams get one accurate view of customers, inventory, and operations instead of scattered spreadsheets."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Trusted Enterprise integration Solutions provider",
+   "text": [
+    "Connecting enterprise systems requires proven expertise, careful planning, and a deep understanding of complex technology environments. Cubix has spent more than 18 years helping businesses integrate applications, automate workflows, and build connected digital ecosystems that scale with confidence."
+   ],
+   "stats": [
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "1,300+",
+     "label": "Projects Delivered"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "350+",
+     "label": "Team Members"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Technology We work with for systems integration",
+   "text": [
+    "Our integration team works across modern and legacy technology stacks to connect business systems securely and efficiently. We use proven technologies that enable seamless data exchange, improve operational efficiency, and support long-term business growth."
+   ],
+   "items": [
+    {
+     "title": "Apis & Microservices",
+     "text": "We design REST, SOAP, and GraphQL APIs and build microservices architectures that let applications communicate independently. This approach keeps your systems flexible, improves scalability, and enables data exchange across your technology ecosystem."
+    },
+    {
+     "title": "Cloud Platforms",
+     "text": "We integrate AWS, Microsoft Azure, and Google Cloud with your existing infrastructure. Your business gains scalable storage, computing power, disaster recovery, and centralized management without disrupting operations or replacing existing systems."
+    },
+    {
+     "title": "Enterprise Middleware",
+     "text": "We implement iPaaS and middleware platforms like MuleSoft, Dell Boomi, and IBM App Connect to simplify communication between enterprise apps. These solutions manage data flow efficiently, reduce custom development, and make future integrations easier."
+    },
+    {
+     "title": "Data Integration",
+     "text": "We use ETL and ELT pipelines to move, transform, and synchronize data across business systems with accuracy. Your reports, dashboards, and analytics tools always reflect reliable information that supports faster and more informed decision-making."
+    },
+    {
+     "title": "AI & Automation Platforms",
+     "text": "We connect systems using AI-driven automation tools like Zapier, Workato, and Microsoft Power Automate. Repetitive manual tasks disappear, reducing errors, improving productivity, and letting your teams focus on higher-value business activities."
+    },
+    {
+     "title": "Security & Compliance",
+     "text": "We build integrations that meet HIPAA, PCI DSS, GDPR, and SOC 2. Every integration includes secure authentication, encrypted data transfer, access controls, and compliance-focused practices to protect sensitive business and customer information."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Real system integration Success Stories",
+   "text": [
+    "Strong integrations create stronger businesses. Explore how Cubix has helped organizations connect critical systems, eliminate manual processes, and build scalable technology ecosystems that support long-term growth."
+   ],
+   "items": [
+    {
+     "title": "NPI shield: Real-Time healthcare identity monitoring platform",
+     "text": "Cubix integrated NPI Shield with the CMS NPPES public registry to bring physician credential data into one secure platform. We streamlined data synchronization, automated monitoring workflows, and enabled real-time alerts for suspicious NPI activity. The result is a centralized system that helps healthcare professionals track their credentials with greater accuracy while reducing manual monitoring efforts."
+    },
+    {
+     "title": "Wedisphere: AI-Powered professional networking platform",
+     "text": "Wedisphere integrated multiple platform components into a unified ecosystem for wedding professionals. By connecting AI-powered recommendations, mentorship management, networking features, subscription services, and content discovery, we created a seamless user experience that simplified collaboration, improved engagement, and brought fragmented workflows together in one connected platform."
+    },
+    {
+     "title": "Telemetryx: financial forecasting & planning platform",
+     "text": "Cubix transformed complex Excel-based financial models into a centralized web platform that integrates financial data, automated calculations, and reporting workflows. By replacing disconnected spreadsheets with a unified system, we improved data accuracy, simplified long-term forecasting, and enabled stakeholders to collaborate through a single, reliable source of financial information."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Client Success starts with Trusted partnerships",
+   "text": [
+    "The success of every integration project is reflected in our clients' experience. Discover how organizations across healthcare, finance, logistics, retail, and other industries have partnered with Cubix to connect business systems, streamline operations, and achieve lasting results through enterprise system integration.",
+    "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with."
+   ],
+   "tags": [
+    "Vanessa Osbourne",
+    "Founder, CEO of Smart Emergency Solutions",
+    "600+",
+    "SATISFIED CLIENTS"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "From discovery to deployment: Our integration Process",
+   "text": [
+    "Every integration project follows a proven methodology designed to align with your business goals and technology landscape. From discovery to deployment, we ensure every connection is secure, scalable, and built for long-term success."
+   ],
+   "items": [
+    {
+     "title": "Discovery and Systems Audit",
+     "text": "We review your current applications, data flows, and infrastructure. This step identifies where silos exist and which integrations will deliver the most value.",
+     "num": "01"
+    },
+    {
+     "title": "API & Middleware Development",
+     "text": "Our engineers build the APIs, connectors, and middleware needed to link your systems. Each connection is built to handle your data volume and business logic.",
+     "num": "02"
+    },
+    {
+     "title": "Data Mapping and Migration",
+     "text": "We map data fields across systems and migrate information without loss or duplication. Your data stays accurate and consistent across every connected platform.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "We test every integration point under real-world conditions before launch. This catches issues early and confirms your systems communicate correctly.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment & Ongoing Support",
+     "text": "We deploy the integration with minimal disruption to daily operations. Our team monitors performance and provides ongoing support as your systems evolve.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "System integration Solutions for Every Industry",
+   "text": [
+    "Every industry relies on multiple business systems to operate efficiently. We build secure, scalable integration solutions that connect applications, automate workflows, and improve data visibility while supporting the unique operational needs of your business."
+   ],
+   "items": [
+    {
+     "title": "Healthcare",
+     "text": "We connect EHR, billing, and scheduling systems while maintaining HIPAA compliance."
+    },
+    {
+     "title": "Financial Services",
+     "text": "We integrate core banking, compliance, and reporting platforms securely."
+    },
+    {
+     "title": "Logistics & Supply Chain",
+     "text": "We link inventory, dispatch, and order management systems in real time."
+    },
+    {
+     "title": "Retail & E-Commerce",
+     "text": "We connect POS, inventory, and online storefronts into one system."
+    },
+    {
+     "title": "Manufacturing",
+     "text": "We integrate production, supply chain, and ERP platforms for accurate planning."
+    },
+    {
+     "title": "Insurance",
+     "text": "We connect policy management, claims, and customer service systems."
+    },
+    {
+     "title": "Real Estate",
+     "text": "We integrate property management, CRM, and financial reporting tools."
+    },
+    {
+     "title": "Education",
+     "text": "We link student information systems with learning and administrative platforms."
+    },
+    {
+     "title": "Telecommunications",
+     "text": "We connect billing, customer service, and network management systems."
+    },
+    {
+     "title": "Government",
+     "text": "We integrate public service platforms while meeting strict security standards."
+    },
+    {
+     "title": "Hospitality",
+     "text": "We connect booking, property management, and payment systems."
+    },
+    {
+     "title": "Energy & Utilities",
+     "text": "We integrate monitoring, billing, and asset management platforms."
+    },
+    {
+     "title": "Legal Services",
+     "text": "We connect case management, billing, and document systems."
+    },
+    {
+     "title": "Nonprofit Organizations",
+     "text": "We integrate donor management, finance, and reporting tools."
+    },
+    {
+     "title": "Transportation",
+     "text": "We link fleet management, scheduling, and customer-facing systems."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Businesses Choose Cubix as their system integrator",
+   "text": [
+    "Successful system integration is more than connecting platforms. It requires deep technical expertise, careful planning, and a clear understanding of your business. Cubix delivers reliable integrations that improve efficiency while minimizing risk."
+   ],
+   "items": [
+    {
+     "title": "Integration Expertise",
+     "text": "Our engineers integrate ERP, CRM, cloud platforms, databases, APIs, and legacy systems, delivering reliable connections across complex enterprise environments."
+    },
+    {
+     "title": "Platform Connectivity",
+     "text": "We connect your business applications, APIs, cloud platforms, and legacy systems to improve data flow, streamline operations, and maximize existing investments."
+    },
+    {
+     "title": "Security-First Design",
+     "text": "Every integration is built with security and compliance in mind, protecting sensitive data while meeting industry standards and reducing business risk."
+    },
+    {
+     "title": "Minimal Disruptions",
+     "text": "Our structured integration process minimizes downtime, preserves data integrity, and keeps critical business operations running throughout implementation."
+    },
+    {
+     "title": "Long-Term Support",
+     "text": "We provide continuous monitoring, maintenance, and optimization to keep your integrations secure, reliable, and aligned with evolving business needs."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "heading": "Technologies Powering system integrations",
+   "text": [
+    "We use modern integration technologies, APIs, cloud platforms, and enterprise tools to build secure, scalable, and reliable system integrations."
+   ],
+   "items": [
+    {
+     "title": "Integration Platforms",
+     "list": [
+      "MuleSoft",
+      "Boomi",
+      "Apache Camel",
+      "Azure Logic Apps"
+     ]
+    },
+    {
+     "title": "Cloud Platforms",
+     "list": [
+      "AWS",
+      "Microsoft Azure",
+      "Google Cloud Platform",
+      "Kubernetes"
+     ]
+    },
+    {
+     "title": "Databases",
+     "list": [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Microsoft SQL Server"
+     ]
+    },
+    {
+     "title": "DevOps",
+     "list": [
+      "Docker",
+      "Prometheus",
+      "GitHub Actions",
+      "Jenkins"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Business Growth through Enterprise integration",
+   "text": [
+    "As a system integration company, Cubix delivers enterprise integration solutions that connect your business applications, cloud platforms, APIs, and legacy systems into one seamless ecosystem. We help you build a scalable infrastructure that grows with your business."
+   ],
+   "items": [
+    {
+     "title": "Unified Business Operations",
+     "text": "When your systems talk to each other, your departments stop working around gaps in information. Sales, finance, and operations teams access the same accurate data, which reduces errors and speeds up decision-making across the entire organization."
+    },
+    {
+     "title": "Better Data Visibility",
+     "text": "Integrated systems give you one accurate view of your business instead of scattered reports. Leadership gets real-time insight into performance, and teams stop wasting time reconciling conflicting numbers from different platforms."
+    },
+    {
+     "title": "Improved Productivity",
+     "text": "Manual data entry between systems wastes hours every week. Integration automates these tasks, freeing your team to focus on higher-value work instead of copying information between disconnected tools."
+    },
+    {
+     "title": "Scalable Digital Infrastructure",
+     "text": "As your business grows, disconnected systems become harder to manage. A properly integrated infrastructure lets you add new tools, locations, or business units without rebuilding your entire technology stack."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Jackie Dallas",
+     "role": "CEO at Hotset",
+     "title": "They have also been easily accessible and responsive with my questions and concerns along the way.",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "Cubix developed a mobile application for a startup entrepreneur.",
+     "country": "China"
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager at Oman Oil Marketing Company",
+     "title": "They come up with really creative ideas and are always willing to give more than is required of them.",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "Cubix developed a mobile app and software for an oil marketing company.",
+     "country": "Muscat, Oman"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "Considering a system integration project?",
+     "a": "Here are answers to the most common questions businesses ask before engaging Cubix to integrate enterprise applications, automate workflows, and build connected technology ecosystems. Talk to the Team Talk to the Team"
+    },
+    {
+     "q": "How much do system integration services cost?",
+     "a": "System integration services generally cost anywhere from $15,000 to over $1,500,000+, depending on the number of systems, integration complexity, data volume, security requirements, and implementation scope. Most mid-market enterprise integration projects typically range between $50,000 and $300,000."
+    },
+    {
+     "q": "What are system integration services?",
+     "a": "System integration services connect separate business applications, databases, and platforms so they share data and work as one unified system. This eliminates data silos, automates workflows, and gives teams a single, accurate view of business operations."
+    },
+    {
+     "q": "What are the different types of integration services?",
+     "a": "The main types include enterprise application integration (EAI), API integration, cloud integration, data integration, and legacy system integration. Each connects different parts of your technology stack, from business apps and cloud platforms to older, on-premises systems."
+    },
+    {
+     "q": "Can you integrate legacy software?",
+     "a": "Yes. We connect legacy systems to modern platforms using custom connectors and middleware, even when the legacy software lacks native API support. Your existing investment stays functional while gaining new capabilities."
+    },
+    {
+     "q": "Do you support API integration?",
+     "a": "Yes. We design, build, and manage REST, SOAP, and GraphQL APIs that let your applications exchange data securely and in real time. We also maintain and update APIs as your systems evolve."
+    },
+    {
+     "q": "How long does integration take?",
+     "a": "Simple integrations between two systems take a few weeks. Enterprise-wide integrations across multiple departments and platforms take two to six months, depending on data complexity and the number of systems involved."
+    },
+    {
+     "q": "What skills are needed for system integration?",
+     "a": "Successful system integration requires expertise in API development, middleware platforms, cloud architecture, data mapping, and security compliance (HIPAA, GDPR, SOC 2). It also demands strong project management to minimize downtime during implementation."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "space-pirates",
+ "source": "https://www.cubix.co/work/space-pirates/",
+ "label": "Space Pirates",
+ "metaTitle": "Space Pirates - MMORPG Video Game - Cubix",
+ "description": "Cubix has developed Space Pirates, a multiplayer game that allows players to explore the Pirate Galaxy and collect monsters from each planet.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Space RPG Adventure Game for Strategy Fans",
+   "text": [
+    "Mobile Games & Entertainment"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Game",
+   "text": [
+    "Space Pirates takes players into a universe that combines exquisite gameplay with a vibrant UI, offering a unique blend of action, strategy, and personalization. In this real-time strategy game, players face over 1200 different monsters in a fight for survival, forging alliances and evolving through challenges."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Strategic Gameplay in a universe of monsters",
+   "text": [
+    "Space Pirates immerses players in a cosmic battleground where strategy is key. With over 1200 monsters to confront, players must choose their battles wisely, leveraging customized avatars and alliances. The game's evolving challenges and immersive environments push players to adapt, strategize, and thrive in the battle for cosmic survival.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Unity",
+    "C#",
+    "GAMESPARK"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Exquisite Gameplay With a daring User interface",
+   "text": [
+    "Master intuitive swipe controls and pulse-pounding special abilities to outmaneuver 1200+ exotic alien threats across randomly generated planets.",
+    "Brave the frontier of Aliens & humans",
+    "Chart mysterious new worlds teeming with dangerous beasts, forging alliances among human pioneers and gruesome alien races to establish your dominion."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Customize your captain for Interstellar victory",
+   "text": [
+    "Craft a uniquely skilled avatar from hundreds of assets representing your champion’s rise to glory through alliance-building and fighting off foes."
+   ],
+   "tags": [
+    "Collaborative Vision with Baby Dragon",
+    "Crafting Immersive Gameplay",
+    "Innovative Control and Reward Mechanics",
+    "A Panorama of Cultural Celebrations"
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "The strategy and adventure of Space pirates",
+   "text": [
+    "\"Space Pirates\" stands out with its strategic depth, character customization, and intense combat. Notable features include:"
+   ],
+   "tags": [
+    "Over 1200 Unique Monsters",
+    "Extensive Avatar Customization Options",
+    "Exploration of Multiple Alien Worlds",
+    "Evolving Gameplay and Monster Challenges",
+    "Engaging Resource Management and Strategy",
+    "Intuitive Controls and Thrilling UI"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cubix: Your ultimate Game dev hub",
+   "text": [],
+   "items": [
+    {
+     "title": "Cutting-edge Game Engines and Tools",
+     "text": "We leverage the latest game engines and development tools to create immersive and interactive gaming experiences, from Unity to Unreal Engine."
+    },
+    {
+     "title": "Advanced Ar, Vr, and Metaverse Integration",
+     "text": "Cubix specializes in integrating advanced AR, VR, and Metaverse technologies to elevate your game projects with innovative and immersive features."
+    },
+    {
+     "title": "Next-gen Graphics and Animation",
+     "text": "Our team excels in delivering AAA-level game development with stunning visuals, lifelike animations, and seamless mechanics across all platforms."
+    },
+    {
+     "title": "Fortified Data Protection Measures",
+     "text": "With a decade-long commitment to data security, Cubix implements industry-leading standards to safeguard your valuable gaming assets and user data."
+    },
+    {
+     "title": "Agile and Scalable Development Teams",
+     "text": "Our flexible outsourcing services allow you to scale dev teams based on project requirements, optimizing resources for efficient game development."
+    },
+    {
+     "title": "Multi-platform Game Optimization",
+     "text": "We specialize in crafting high-quality games optimized for multiple platforms, ensuring top-tier performance and user experience across devices."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Game Assets",
+   "text": [
+    "Elevate your gaming experience with a stunning and diverse collection of meticulously crafted assets.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

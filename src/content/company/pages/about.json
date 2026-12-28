@@ -1,0 +1,165 @@
+{
+ "slug": "about",
+ "source": "https://www.cubix.co/about/",
+ "label": "About",
+ "metaTitle": "About Us | Cubix",
+ "description": "Cubix is an innovative partner to global brands & specializes in delivering cutting-edge solutions using the latest technologies, ensuring exceptional outcomes.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Brilliant Tech Minds, Together!",
+   "text": [
+    "We are a team of visionary leaders and problem-solvers utilizing our agile processes to build solutions for lasting value."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Building software for global leaders",
+   "text": [
+    "Since 2008, Cubix has been setting new quality benchmarks every year. We equip you with solutions that create impact with purpose while generating business value."
+   ],
+   "stats": [
+    {
+     "value": "1,300+",
+     "label": "Completed Projects"
+    },
+    {
+     "value": "350+",
+     "label": "Designers & Developers"
+    },
+    {
+     "value": "600+",
+     "label": "Satisfied Clients"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "label": "Vision",
+   "heading": "Our vision for the future",
+   "text": [
+    "Creativity · Excellence · Team Work · Openness · Ethics",
+    "Igniting Ideas That Inspire",
+    "At our company, we are driven by a passion for creativity, constantly seeking fresh ideas.",
+    "Imagination and the thrill of bringing new-age ideas to reality set our team.",
+    "It is a culture of inquisitiveness, experimentation and the courage to breach frontiers.",
+    "Our creative mindset helps us conceive innovative products that change the dynamics of industries and exceed expected levels.",
+    "To us, creativity is a skillset, an outlook on life that steers us toward a future filled with possibilities.",
+    "Amazing outcomes emerge when our talented team collaborates with passion and purpose."
+   ]
+  },
+  {
+   "type": "quotes",
+   "label": "Leadership",
+   "heading": "A Word From Our CEO",
+   "text": [],
+   "items": [
+    {
+     "quote": "Great Things Happen when Our Talented Teams Work Together to Achieve your Goals. at Cubix, We Focus on Solving Real Business Problems Because That’s Where True Value Lies.",
+     "name": "Salman Lakhani",
+     "role": "CEO at Cubix"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Values",
+   "heading": "What we Believe In",
+   "text": [],
+   "items": [
+    {
+     "title": "Customer Focus",
+     "text": "We put our clients at the center to build trust and build innovative software that exceeds expectations."
+    },
+    {
+     "title": "Integrity",
+     "text": "Our teams embody integrity at all levels, serving as role models and ambassadors of our valued principles."
+    },
+    {
+     "title": "Innovation",
+     "text": "We utilize the latest technologies to build what’s next and ensure rapid delivery to help you always be first to market."
+    },
+    {
+     "title": "Quality",
+     "text": "From custom software to mobile apps, we are committed to delivering excellence in everything we build for you."
+    },
+    {
+     "title": "Transparency",
+     "text": "While we move your project forward, we ensure you never lose control of its outcomes by keeping you updated."
+    },
+    {
+     "title": "Collaboration",
+     "text": "Our teams work, learn, succeed, grow, and develop exceptional solutions for your business – together."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Recognition",
+   "heading": "Global awards and recognitions",
+   "text": [],
+   "tags": [
+    "Top Blockchain Company",
+    "Top Software Development Company",
+    "Best Companies Mobile App Development",
+    "Fastest Growing Companies",
+    "Top Mobile App Development Company",
+    "Soft Suggest Highly Recommended",
+    "Tech Cares 2026",
+    "Top Rated Blockchain Service Providers",
+    "Top Mobile App Developers 2026",
+    "Top Game Development Company",
+    "Top Software Developers 2026"
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Partners",
+   "heading": "We partner with the world’s technology leaders",
+   "text": [],
+   "tags": [
+    "Adobe Solution Partner",
+    "Google Developer Agency",
+    "Microsoft",
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Media",
+   "heading": "Media mentions",
+   "text": [
+    "We stay in the news for our incredible tech achievements to make the world a better place."
+   ],
+   "items": [
+    {
+     "title": "There's Finally a Dating App for People With Disabilities"
+    },
+    {
+     "title": "A New App Just Launched To Make Online Dating More Inclusive."
+    },
+    {
+     "title": "This startup helps you donate to charity when you see an infuriating tweet"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Leadership",
+   "heading": "Leadership at Cubix",
+   "text": [
+    "At Cubix, our leadership isn’t just about steering a business; it’s about shaping ideas into real solutions, inspiring teams, and creating lasting impact for our clients and the communities we serve."
+   ],
+   "items": [
+    {
+     "title": "Our management team",
+     "text": "Our Management Team sets the direction for Cubix with clarity and purpose, turning vision into action and ensuring every decision supports growth, innovation, and long-term value."
+    },
+    {
+     "title": "The Product strategy team",
+     "text": "At Cubix, our Product Strategist goes beyond closing deals. They focus on understanding client needs, building trust, and creating long-term relationships that support sustainable business growth."
+    }
+   ]
+  }
+ ]
+}

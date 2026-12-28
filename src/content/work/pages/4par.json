@@ -1,0 +1,122 @@
+{
+ "slug": "4par",
+ "source": "https://www.cubix.co/work/4par/",
+ "label": "4Par",
+ "metaTitle": "4Par - AR Golf Practice App - Cubix",
+ "description": "Cubix developed an AR app for golfers to practice putting and chipping with actual clubs against virtual targets and competing friends anywhere.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "AR-Powered Golf Training App for Improving Skills",
+   "text": [
+    "Sports, Games"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "4Par is an innovative augmented reality app that enables golfers to develop and enhance their short game skills. Using the phone's camera combined with AR technology, 4Par digitally places targets on any flat surface. This allows users to practice chipping or putting at home, work, or anywhere with the same skills training as a real green."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "quotes",
+   "heading": "Experience the joy of golf from Your living room",
+   "text": [],
+   "items": [
+    {
+     "name": "Tech Stack:",
+     "role": "",
+     "title": "",
+     "quote": "4Par acknowledges difficulties practicing short skills indoors. With intuitive AR, golfers can improve putting & chipping on scanned surfaces with precise cup placement. Consistency strengthens as stats capture performance analysis, competitive play, and measurable advancement, assisting all abilities to reach golfing goals in the comfort of home.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The challenge was to combine AR and golf mechanics and create an engaging mobile app with a seamless AR interface to practice and track game progress for the ultimate indoor golf simulation."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Conducted player surveys to understand core short game training needs and preferences.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization",
+     "text": "Brainstormed innovative AR and game design solutions for immersive gameplay.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development",
+     "text": "Crafted user-friendly interfaces merging AR target scanning with engaging game mechanics.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance",
+     "text": "Extensive testing for functionality and stability on various devices and AR settings.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment",
+     "text": "Launched 4Par on the App Store and Google Play, integrating continuous user feedback.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Level-up Your golf Game with innovative AR design",
+   "text": [
+    "4Par's strategy centers on delivering a captivating AR golf experience. Users scan flat surfaces to overlay digital targets for skill practice and friendly competitions seamlessly.",
+    "At-a-glance Performance Overview: Snapshot for quick session stats.",
+    "Detailed Game Metrics: View putting & chipping data, shot patterns.",
+    "Practice Analysis: Track time on skills for planning via reporting."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Immersive golf practice experience from anywhere",
+   "text": [
+    "4Par allows users to immerse themselves in virtual golf indoors. With a simple scan of any flat surface, golfers can hone their short game and compete against others - anywhere, anytime."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Your personally tailored training companion",
+   "text": [
+    "During 4Par's development, Cubix turned the vision of flexible improvement options into reality. They refined the concept by integrating AR technology and remote coaching insights, creating an intuitive experience for users worldwide. Cubix's expertise empowered dedication by offering tailored solutions and enhancing the platform. Their collaboration led to an Instructor Profile revolutionizing coaching with valuable insights into student performance.",
+    "This partnership enabled remote access to data, progress tracking, and strategy refinement, enhancing coaching efficiency. Cubix's contributions were crucial in 4Par's success as a premier training resource, expanding its reach and engaging more users through dynamic analysis and interactive challenges."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Project results",
+   "text": [
+    "Integrated profiles for 30+ top instructors with tailored lesson plans",
+    "Remote monitoring of student performance data and progress tracking"
+   ],
+   "items": [
+    {
+     "title": "Facilitated monthly ranked amateur 4Par Tour tournaments",
+     "text": "25 minute average session time with 85% monthly user retention rate"
+    },
+    {
+     "title": "Expanded performance analytics database accessible online",
+     "text": "Introduced AI-powered coaching and shot recommendation features"
+    }
+   ]
+  }
+ ]
+}

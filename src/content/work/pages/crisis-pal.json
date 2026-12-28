@@ -1,0 +1,115 @@
+{
+ "slug": "crisis-pal",
+ "source": "https://www.cubix.co/work/crisis-pal/",
+ "label": "Crisis Pal",
+ "metaTitle": "Crisis Pal - Safety and Utility Application - Cubix",
+ "description": "Cubix has developed a critical crises informing application that helps the users to inform their loved ones whenever they are in need.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Crisis Management Platform with Real-Time Tools",
+   "text": [
+    "Safety & Utility"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Crisis Pal revolutionizes emergency communication by enabling users to swiftly inform their social circle during critical situations. This innovative app ensures that loved ones are never left wondering about your safety, providing peace of mind in moments of uncertainty."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Empowering rapid response",
+   "text": [
+    "Crisis Pal excels in providing a reliable platform for sharing urgent updates and emergency situations. It simplifies the process of alerting friends and family, combining geolocation, user-generated content, and social media connectivity to spread authentic news quickly and effectively.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "Swift",
+    "Java",
+    "PHP",
+    "MySQL"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "To develop an intuitive app that facilitates immediate communication in emergencies, ensuring users can quickly inform their social circle of their safety status."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Explore the essential features for effective emergency communication.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Design an app that integrates with social networks for rapid information dissemination.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Build a user-friendly interface with robust geolocation and notification systems.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Validate the app's reliability for sending alerts and sharing updates in real time.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Release the app, making it accessible to audiences seeking security and connectivity.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Emergency connectivity, simplified by crisis pal",
+   "text": [
+    "Crisis Pal transforms urgent communication, making it swift and reliable for those in critical situations. This app is a game-changer for:",
+    "Instant Alert Broadcasts: Quickly inform your circle in emergencies.",
+    "Geolocation Features: Share exact location for immediate assistance.",
+    "User-Specific Alerts: Contribute to a community-driven safety network."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Revolutionizing safety communication",
+   "text": [
+    "Crisis Pal empowers users to disseminate verified information quickly with emergency alerts, merging user contributions with cutting-edge technology and ensuring that help is always within reach."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Bridging gaps in emergency readiness",
+   "text": [
+    "Cubix has masterfully designed Crisis Pal to offer peace of mind in tumultuous times, ensuring users can instantly connect with their social circles and emergency services when it matters most. Integrating sophisticated geolocation tracking, social media sharing, and a robust validation system for user-generated alerts, Crisis Pal stands out as a beacon of innovation in safety and communication technologies.",
+    "This app not only facilitates timely and accurate emergency alerts but also fosters a community of support and vigilance. Through Crisis Pal, Cubix showcases its prowess in creating solutions that not only meet user needs but also contribute to a safer, more connected world."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Achieved a 98% accuracy rate in emergency location reporting.",
+    "Significant reduction in misinformation through user confirmations.",
+    "Formed partnerships with emergency services for real-time updates.",
+    "Received accolades for innovation in safety and utility applications."
+   ]
+  }
+ ]
+}

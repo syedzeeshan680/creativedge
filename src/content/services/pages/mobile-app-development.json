@@ -1,0 +1,659 @@
+{
+ "slug": "mobile-app-development",
+ "source": "https://www.cubix.co/mobile-app-development/",
+ "label": "Application Development",
+ "metaTitle": "Custom Mobile App Development Company & Services",
+ "description": "Cubix is a mobile app development company in the USA. Our expert app developers build iOS and Android mobile apps with end-to-end development services.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Custom Mobile App Development Company",
+   "text": [
+    "Cubix is a mobile app development company with 18+ years of experience building reliable, scalable, and high-performance apps for businesses across industries."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Your Trusted Mobile App Development Company",
+   "text": [],
+   "stats": [
+    {
+     "value": "18+",
+     "label": "Years of Experience"
+    },
+    {
+     "value": "1,300+",
+     "label": "Products Delivered"
+    },
+    {
+     "value": "600+",
+     "label": "Global Clients"
+    },
+    {
+     "value": "350+",
+     "label": "Skilled Individuals"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Mobile App Development Challenges Cubix Solves",
+   "text": [
+    "Mobile apps have technical challenges that can affect usability, compatibility, and maintenance. Cubix addresses these details during mobile application development services to build more dependable mobile products."
+   ],
+   "items": [
+    {
+     "title": "Smart Offline Functionality",
+     "text": "Unreliable connectivity can disrupt critical app features. Cubix uses local data storage and synchronization to keep essential functionality available offline."
+    },
+    {
+     "title": "Device & Os Fragmentation",
+     "text": "Different devices, screen sizes, hardware, and OS versions can affect app behavior. Cubix accounts for these variations during development and testing."
+    },
+    {
+     "title": "Maintainable App Architecture",
+     "text": "Poor architecture can make every new feature harder to implement. Cubix structures app code into modular components that are easier to update and maintain."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Mobile App Development Services We Offer",
+   "text": [
+    "Cubix delivers mobile app development services that cover the product, architecture, backend, and connected systems behind the interface."
+   ],
+   "items": [
+    {
+     "title": "Custom Mobile App Development",
+     "text": "Custom applications built around specific workflows, user roles, business logic, and product requirements. Our services handle the architecture, frontend, backend, and core functionality under one team."
+    },
+    {
+     "title": "Mobile App MVP Development",
+     "text": "Turn an app concept into a functional MVP with the essential features needed to validate the product with real users. We helped define the core feature set, develop the first release, and establish a technical foundation for future iterations."
+    },
+    {
+     "title": "Enterprise Mobile App Development",
+     "text": "We provide enterprise mobile application development to internal teams, customers, and distributed operations, with support for complex workflows, role-based access, enterprise systems, and large data volumes."
+    },
+    {
+     "title": "Mobile App Modernization",
+     "text": "Modernize legacy mobile applications without unnecessarily rebuilding the entire product. We can refactor outdated code, replace legacy components, improve architecture, and introduce new functionality where it delivers the most value."
+    },
+    {
+     "title": "API & Backend Development",
+     "text": "Build the backend services that power mobile applications, including REST and GraphQL APIs, databases, authentication, business logic, and third-party integrations for reliable data exchange between the app and connected systems."
+    },
+    {
+     "title": "Connected & IoT Mobile Apps",
+     "text": "Mobile apps that communicate with IoT devices, sensors, and platforms. Our IoT app development services provide interfaces, data flows, and device integrations needed to monitor and control connected products."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Mobile App Development Features for Connected Business Solutions",
+   "text": [
+    "Our mobile application development services include features that address customer needs, automate business workflows, and connect mobile applications with the systems behind them."
+   ],
+   "items": [
+    {
+     "title": "In-app Payments Systems",
+     "text": "Integrate purchases, subscriptions, bookings, and recurring payments directly into the mobile experience."
+    },
+    {
+     "title": "Push Notifications",
+     "text": "Deliver timely updates, reminders, offers, alerts, and transaction notifications based on user activity."
+    },
+    {
+     "title": "Location-based Features",
+     "text": "Implement GPS, maps, and geofencing for navigation, delivery tracking, nearby services, and location-aware experiences."
+    },
+    {
+     "title": "Real-time Messaging",
+     "text": "Enable chat, live updates, status changes, and time-sensitive communication between users and teams."
+    },
+    {
+     "title": "Offline Data Access",
+     "text": "Support essential app functions without connectivity through local storage and reliable data synchronization."
+    },
+    {
+     "title": "Third-party Integrations",
+     "text": "Connect mobile applications with CRMs, ERPs, payment gateways, cloud services, and external APIs."
+    },
+    {
+     "title": "Analytics & Event Tracking",
+     "text": "Capture user actions, transactions, and engagement events to support product decisions and business analysis."
+    },
+    {
+     "title": "IoT & Device Connectivity",
+     "text": "Connect mobile apps with sensors, wearables, smart devices, and IoT platforms for monitoring and control."
+    },
+    {
+     "title": "Connect your Customers, Data, and Business Operations in One App",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Mobile App Development Solutions We Offer",
+   "text": [
+    "We offer tailored mobile app solutions across native, cross-platform, hybrid, and web technologies, selecting the right technology based on your product requirements, target platforms, performance needs, and budget."
+   ],
+   "items": [
+    {
+     "title": "Android Mobile App Development",
+     "text": "Our Android app solutions use Kotlin and Java to build applications that work across a broad range of Android devices while taking advantage of platform-specific capabilities."
+    },
+    {
+     "title": "iOS Mobile App Development",
+     "text": "Our iOS app solutions use Swift and Objective-C to build high-performance applications with native Apple features, consistent interface behavior, and integration across the iOS ecosystem."
+    },
+    {
+     "title": "Cross-Platform App Development",
+     "text": "We use Flutter and React Native to develop applications for iOS and Android from a shared codebase, reducing duplicated development work while maintaining access to native device capabilities."
+    },
+    {
+     "title": "Hybrid Mobile App Development",
+     "text": "Our hybrid app solutions use technologies such as Ionic and Cordova to combine web technologies with native device capabilities, making them suitable for applications that prioritize broad platform coverage and efficient development."
+    },
+    {
+     "title": "Progressive Web App Development",
+     "text": "Our mobile app developers develop progressive web apps that combine web accessibility with app-like capabilities, including responsive interfaces, installability, offline functionality, and support for modern browser features."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Clients Say About Our Mobile App Development Services",
+   "text": [
+    "Clients choose Cubix as a top mobile app development company for its technical expertise, reliable delivery, and proven ability to transform complex product requirements into high-quality mobile applications."
+   ],
+   "items": [
+    {
+     "quote": "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with.",
+     "name": "Vanessa Osbourne",
+     "role": "Founder, CEO of Smart Emergency Solutions"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "A Showcase of Our Capabilities as a Mobile Application Development Company",
+   "text": [
+    "Explore selected projects that demonstrate how our custom mobile app development company tackles different product requirements, technical challenges, industries, and user experiences."
+   ],
+   "items": [
+    {
+     "title": "LMCC: Construction Compliance App Development",
+     "text": "Cubix developed LMCC, a mobile and web platform that helps construction teams monitor labor compliance, document inspections, manage cases, and coordinate with contractors and agencies. The solution improves data visibility and supports adherence to prevailing wage laws at scale."
+    },
+    {
+     "title": "PreOps: Pediatric Healthcare App Development",
+     "text": "Cubix developed PreOpApp™ Kids, a pediatric healthcare app that helps children prepare for surgery through interactive games, educational storybooks, and automated reminders. Its child-friendly design supports caregivers, reduces pre-surgery anxiety, and makes preparation simpler across iOS and Android."
+    },
+    {
+     "title": "SES Live Safety: Enterprise App Development for Safety",
+     "text": "Cubix developed SES Live Safety, a mobile app that helps businesses create and share emergency response plans. With GPS-guided routes to safe exits, instant alerts, and voice-led instructions, it gives employees and visitors clear guidance before and during emergencies for teams."
+    },
+    {
+     "title": "Wedisphere: A Social App developed for Creative Wedding Professionals",
+     "text": "Cubix developed Wedisphere, an AI-powered mobile platform that connects wedding professionals through personalized mentorship, networking, workshops, and career opportunities. With intelligent recommendations, verified profiles, and advanced search, it helps creative professionals collaborate and grow."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "How Our Mobile App Development Company Builds Apps",
+   "text": [
+    "We use Agile practices to structure mobile app development into iterative cycles, with requirements, design, development, testing, and releases continuously refined through feedback and validation."
+   ],
+   "items": [
+    {
+     "title": "Technical Discovery",
+     "text": "We define functional requirements, user flows, technical constraints, integrations, and product priorities, then organize them into a prioritized backlog for Agile development.",
+     "num": "01"
+    },
+    {
+     "title": "UI/UX Prototyping",
+     "text": "Our design services map information architecture, interaction flows, and interface components before development. Interactive prototypes help validate usability and identify changes before implementation.",
+     "num": "02"
+    },
+    {
+     "title": "Sprint Development",
+     "text": "Our engineers develop prioritized features in Agile sprints, using modular architecture, version control, code reviews, and continuous integration throughout implementation.",
+     "num": "03"
+    },
+    {
+     "title": "QA & Compatibility Testing",
+     "text": "We perform functional, integration, performance, security, and compatibility testing across supported devices and OS versions, tracking and resolving defects throughout each cycle.",
+     "num": "04"
+    },
+    {
+     "title": "Release & Deployment",
+     "text": "We prepare production builds, configure release environments, and manage App Store and Google Play submissions. Post-release monitoring and feedback inform subsequent development cycles.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Specialized Mobile App Development Services for Every Industry",
+   "text": [
+    "As a custom mobile app development company, we build industry-specific applications around real business requirements, combining domain knowledge with the technical capabilities each sector demands."
+   ],
+   "items": [
+    {
+     "title": "Education",
+     "text": "Build engaging learning experiences with LMS platforms, tutoring apps, progress tracking, and personalized content that improve learner outcomes."
+    },
+    {
+     "title": "Logistics",
+     "text": "Improve delivery visibility, fleet coordination, and operational efficiency with real-time tracking and connected logistics workflows."
+    },
+    {
+     "title": "Agritech",
+     "text": "Support smarter farming with crop monitoring, farm management, and connected supply chain tools that improve planning and productivity."
+    },
+    {
+     "title": "Retail & E-commerce",
+     "text": "Increase conversions with secure payments, personalized recommendations, smooth checkout, and real-time order tracking across the customer journey."
+    },
+    {
+     "title": "Healthtech",
+     "text": "Create accessible healthcare experiences through telemedicine, patient engagement, secure communication, and health-tracking solutions."
+    },
+    {
+     "title": "Fintech",
+     "text": "Build secure financial experiences for banking, payments, digital wallets, and investments with reliable, user-friendly mobile journeys."
+    },
+    {
+     "title": "Food",
+     "text": "Streamline ordering, delivery, and restaurant operations with real-time tracking, simple checkout, and on-demand customer experiences."
+    },
+    {
+     "title": "Travel",
+     "text": "Simplify travel planning with personalized booking, itinerary management, real-time updates, and connected experiences from search to arrival."
+    },
+    {
+     "title": "Real Estate",
+     "text": "Accelerate property discovery with virtual tours, smart search, listing management, and instant communication between buyers and agents."
+    },
+    {
+     "title": "Hospitality",
+     "text": "Improve guest experiences with real-time bookings, service requests, loyalty features, and connected communication across every stay."
+    },
+    {
+     "title": "B2B Software",
+     "text": "Streamline complex workflows with secure B2B applications that connect teams, automate processes, and improve productivity across operations."
+    },
+    {
+     "title": "Enterprise",
+     "text": "Build enterprise applications with role-based access, advanced analytics, strong security, and workflows tailored to complex business needs."
+    },
+    {
+     "title": "Fitness",
+     "text": "Increase engagement with personalized workout plans, progress tracking, wellness tools, and actionable insights that support lasting habits."
+    },
+    {
+     "title": "Automotive",
+     "text": "Improve vehicle ownership with service booking, maintenance tracking, connected management tools, and personalized customer engagement."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Our Mobile App Development Tech Stack",
+   "text": [
+    "Our custom mobile app solutions use proven programming languages, frameworks, SDKs, cloud platforms, databases, and development tools selected around each product's requirements."
+   ],
+   "tags": [
+    "Swift",
+    "Objective-C",
+    "Kotlin",
+    "Java",
+    "Dart",
+    "JavaScript",
+    "PHP",
+    "Android SDK",
+    "iOS SDK",
+    "Flutter",
+    "React Native",
+    "Jetpack Compose",
+    "Firebase",
+    "SQLite",
+    "Realm",
+    "MongoDB",
+    "PostgreSQL",
+    "Amazon RDS",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions",
+    "Jenkins",
+    "Azure DevOps",
+    "AWS CodePipeline",
+    "RESTful APIs",
+    "GraphQL",
+    "Google Maps",
+    "Payment Gateways",
+    "Bluetooth APIs",
+    "Appium",
+    "XCTest",
+    "TestFlight",
+    "Espresso",
+    "JUnit",
+    "Selenium",
+    "Firebase Crashlytics",
+    "New Relic",
+    "Datadog",
+    "Grafana"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Post-launch Mobile App Services You can Count on",
+   "text": [
+    "At Cubix, launch is the beginning of ongoing product management. Our post-launch mobile app development services cover maintenance, optimization, user engagement, iteration, security, and performance monitoring to keep your app reliable as requirements evolve."
+   ],
+   "items": [
+    {
+     "num": "01",
+     "title": "Maintenance & Support",
+     "text": "We resolve post-release issues, apply updates, and maintain core functionality to keep your application stable across supported devices and operating system versions."
+    },
+    {
+     "num": "02",
+     "title": "Performance Optimization",
+     "text": "We analyze app performance and optimize code, API calls, memory usage, loading times, and other bottlenecks that can affect responsiveness."
+    },
+    {
+     "num": "03",
+     "title": "User Engagement",
+     "text": "We improve retention through feature updates, personalized experiences, push notifications, and targeted enhancements informed by user behavior."
+    },
+    {
+     "num": "04",
+     "title": "Feature Iteration",
+     "text": "We turn user feedback, analytics, and changing requirements into prioritized feature updates that continuously improve the product."
+    },
+    {
+     "num": "05",
+     "title": "Security Updates",
+     "text": "We address vulnerabilities, update dependencies, strengthen application security, and monitor emerging threats to protect user data and application integrity."
+    },
+    {
+     "num": "06",
+     "title": "Performance Monitoring",
+     "text": "We monitor crashes, errors, response times, and application health to identify issues early and maintain reliable performance in production."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "AI-Driven Custom Mobile App Development",
+   "text": [
+    "As a mobile app development company, Cubix delivers AI development services to create smarter user experiences, automate in-app tasks, and personalize how users interact with your product."
+   ],
+   "items": [
+    {
+     "title": "NLP Integration",
+     "text": "Add natural language processing to mobile apps for intelligent chat, text classification, sentiment analysis, contextual responses, and personalized in-app communication."
+    },
+    {
+     "title": "Generative AI",
+     "text": "Integrate generative AI and large language models into mobile apps for content generation, summarization, recommendations, conversational assistants, and other AI-powered features."
+    },
+    {
+     "title": "Predictive Analytics",
+     "text": "Use machine learning to analyze in-app behavior, identify usage patterns, forecast user actions, and deliver more relevant recommendations and experiences."
+    },
+    {
+     "title": "Workflow Automation",
+     "text": "Automate repetitive tasks within mobile apps, including document processing, data classification, information extraction, onboarding workflows, and other rule-based processes."
+    },
+    {
+     "title": "Voice Experiences",
+     "text": "Add speech recognition, natural language understanding, and text-to-speech capabilities to support voice commands, conversational interactions, accessibility, and hands-free app usage."
+    },
+    {
+     "title": "AI-Powered Recommendations",
+     "text": "Deliver personalized products, content, search results, or next-best actions by applying machine learning models to user behavior and contextual app data."
+    },
+    {
+     "title": "Use AI to Make Your App Faster, Smarter, and More Personal",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Security & Compliance for Mobile App Development",
+   "text": [
+    "Security and compliance are considered throughout mobile app development, from architecture and data handling to testing and release. Cubix applies appropriate security practices, industry requirements, and platform guidelines based on your app’s functionality, data, and regulatory needs."
+   ],
+   "items": [
+    {
+     "title": "HIPAA",
+     "text": "For healthcare applications, we design workflows around the protection of protected health information (PHI), with appropriate access controls, encryption, auditability, and secure data handling."
+    },
+    {
+     "title": "ISO 9001",
+     "text": "Quality management practices help us maintain consistent development processes, documentation, testing, and delivery standards across mobile app projects."
+    },
+    {
+     "title": "PCI DSS",
+     "text": "For apps that process card payments, we follow applicable payment security requirements to help protect cardholder data and reduce payment-related security risks."
+    },
+    {
+     "title": "ISO 27001",
+     "text": "We apply information security management principles to help protect sensitive data, strengthen security processes, and reduce risks throughout the app development lifecycle."
+    },
+    {
+     "title": "GDPR",
+     "text": "For apps serving users in the European Economic Area, we consider privacy requirements around consent, personal data processing, user rights, data retention, and deletion."
+    },
+    {
+     "title": "SOC 2",
+     "text": "For enterprise applications and platforms, we consider SOC 2-aligned security and operational controls covering areas such as security, availability, confidentiality, and data protection."
+    },
+    {
+     "title": "CCPA/CPRA",
+     "text": "For apps serving California users, we incorporate applicable privacy controls around personal information, consumer rights, disclosure, and data-sharing preferences."
+    },
+    {
+     "title": "Google Play Policies",
+     "text": "For Android applications, we account for Google Play requirements covering app quality, privacy, permissions, security, content, and user data."
+    },
+    {
+     "title": "Apple App Store Guidelines",
+     "text": "We develop and prepare iOS applications according to Apple's current App Store requirements, helping address privacy, security, content, functionality, and submission requirements."
+    },
+    {
+     "title": "WCAG 2.1",
+     "text": "Accessibility considerations help make mobile experiences easier to use for people with different abilities, including users who rely on assistive technologies."
+    },
+    {
+     "title": "NIST Security",
+     "text": "For projects with advanced security requirements, NIST-based practices can help structure how risks are identified, protected against, detected, responded to, and recovered from."
+    },
+    {
+     "title": "OWASP Mobile Security",
+     "text": "We use OWASP mobile security guidance to identify common app vulnerabilities, including insecure storage, weak authentication and other mobile-specific risks."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why do Businesses Choose Our Mobile App Development Company?",
+   "text": [
+    "Businesses choose Cubix as their mobile app development company for experienced product teams, technical expertise, transparent delivery, and full-cycle support across the mobile app development lifecycle."
+   ],
+   "items": [
+    {
+     "title": "300+ Product Specialists",
+     "text": "Our 300+ designers, developers, and strategists bring specialized expertise across mobile engineering, UI/UX, backend development, AI, and emerging technologies."
+    },
+    {
+     "title": "Cross-Industry Experience",
+     "text": "We have experience building mobile applications across industries, business models, and use cases, giving our teams the context to address different product and technical requirements."
+    },
+    {
+     "title": "User-Centered App Experiences",
+     "text": "We design intuitive mobile experiences that reduce friction, simplify key interactions, and help users complete important actions with less effort."
+    },
+    {
+     "title": "Full-Cycle Development",
+     "text": "From product discovery and UI/UX to development, testing, deployment, and post-launch support, our teams can manage the complete mobile app development lifecycle."
+    },
+    {
+     "title": "Agile Delivery",
+     "text": "Our app development process keeps priorities visible, enables regular feedback, and allows teams to refine features throughout without losing sight of quality and timelines."
+    },
+    {
+     "title": "Security-Focused Engineering",
+     "text": "We apply secure development practices, data protection measures, encryption, and appropriate security controls based on your application's functionality and data requirements."
+    },
+    {
+     "title": "Transparent Communication",
+     "text": "Clear milestones, regular progress updates, and direct communication keep stakeholders informed and involved throughout the mobile app development process."
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "heading": "Mobile App Development Cost Breakdown",
+   "text": [
+    "How much does it cost to develop a mobile app? The cost depends on your app's functionality, design, technology, target platforms, integrations, and development requirements. Cubix provides clear cost estimates based on the scope and complexity of each project."
+   ],
+   "rows": [
+    {
+     "label": "Basic App",
+     "value": "$30,000 – $60,000"
+    },
+    {
+     "label": "Standard App",
+     "value": "$70,000 – $150,000"
+    },
+    {
+     "label": "Advanced App",
+     "value": "$200,000+"
+    }
+   ],
+   "items": [
+    {
+     "title": "App Functionality",
+     "text": "Feature complexity directly affects development time, testing, and overall cost."
+    },
+    {
+     "title": "Technology Stack",
+     "text": "The technologies, infrastructure, and development approach can influence implementation and maintenance costs."
+    },
+    {
+     "title": "Design & User Experience",
+     "text": "Custom user flows, animations, and interactive elements can increase design and development effort."
+    },
+    {
+     "title": "Third-Party Integrations",
+     "text": "APIs, payment gateways, CRMs, maps, and other integrations add development and testing requirements."
+    },
+    {
+     "title": "Target Platforms & Development Approach",
+     "text": "Building for iOS, Android, or both affects development, testing, and maintenance requirements."
+    },
+    {
+     "title": "Development Team Structure",
+     "text": "The required mix of developers, designers, QA engineers, and other specialists influences project costs."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "What should Your App Actually Cost?",
+   "text": [
+    "A free guide breaking down real 2026 app development pricing by platform, by feature, and by build partner so you can budget with numbers, not guesswork.",
+    "FREE DOWNLOAD 2026 EDITION A free guide breaking down real 2026 app development pricing by platform, by feature, and by build partner so you can budget with numbers, not guesswork. Cost ranges by app complexity Phase-by-phase budget breakdown In-house vs. agency vs. freelancer Hidden costs most founders miss Instant PDF. No spam just Cubix cost insights. Takes 10 seconds. Unsubscribe anytime."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from More of Our valued Clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Omar Khaled",
+     "role": "CPO at Glamic Inc",
+     "title": "Highly Professional Team Delivering Quality at Speed with Clear Expectations",
+     "quote": "Team at Cubix are very professional. They are capable of developing anything and in high quality in a short amount of time. However, you need to be very clear with your expectations to avoid any delays.",
+     "project": "Social Networking App for Beauty Professionals",
+     "country": "Canada"
+    },
+    {
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC",
+     "title": "DEW is a blockchain-powered global domino platform for playing, hosting tournaments, and earning real rewards, built with Cubix.",
+     "quote": "The Domino NFT Game, also known as \"Domino Earning World (DEW)\", is a decentralized blockchain-based gaming platform that will bring together millions of domino enthusiasts in a community where you can buy, make your own, host games and tournaments at domino centers, with rewards such as real cash prizes, and morCubix, With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "project": "Blockchain-Based Dominoes Mobile Gaming App",
+     "country": "Florida"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions About Mobile App Development",
+   "text": [
+    "Mobile app development services built for growth",
+    "Mobile app development services cover the full process of planning, designing, building, testing, and launching apps for iOS and Android. As a mobile app development company in USA, we start with strategy and design, move through coding and QA, then deploy to the App Store and Google Play. After launch, ongoing updates keep your app secure, optimized, and aligned with user needs."
+   ],
+   "items": [
+    {
+     "q": "How much does it cost to develop a mobile app?",
+     "a": "The cost of mobile app development typically ranges from $30,000 to $200,000+, depending on features, platforms, integrations, design, and technical complexity."
+    },
+    {
+     "q": "How long does it take to develop a mobile app?",
+     "a": "The mobile app development timeline can range from 3–6 months for simpler applications to 6–18 months or more for complex products with advanced features and integrations."
+    },
+    {
+     "q": "Does Cubix develop mobile apps for both iOS and Android?",
+     "a": "Yes, Cubix develops mobile apps for iOS and Android using native or cross-platform technologies based on your project requirements."
+    },
+    {
+     "q": "What technologies do you use for mobile app development?",
+     "a": "Cubix uses Swift, SwiftUI, Kotlin, Flutter, and React Native, along with suitable backend technologies, databases, and cloud services."
+    },
+    {
+     "q": "Can you integrate third-party APIs and services into mobile apps?",
+     "a": "Yes, Cubix integrates APIs for payments, maps, authentication, CRM platforms, analytics, push notifications, and other third-party services."
+    },
+    {
+     "q": "How do you ensure mobile app security and data privacy?",
+     "a": "Cubix incorporates secure authentication, encryption, access controls, API security, and vulnerability testing to help protect mobile apps and user data."
+    },
+    {
+     "q": "Can you help startups build and scale an MVP?",
+     "a": "Yes, Cubix helps startups build MVPs with essential features, validate ideas with users, and expand functionality based on feedback and business needs."
+    },
+    {
+     "q": "Do you handle App Store and Google Play deployment?",
+     "a": "Yes, Cubix assists with app preparation, store listings, submission requirements, and deployment to the Apple App Store and Google Play."
+    },
+    {
+     "q": "Do you provide post-launch support and app maintenance?",
+     "a": "Yes, Cubix provides app maintenance, bug fixes, security updates, performance improvements, compatibility updates, and feature enhancements."
+    },
+    {
+     "q": "Who owns the source code and intellectual property after development?",
+     "a": "Ownership is defined in the project agreement. Clients receive source code and agreed project assets according to the contract and applicable third-party licenses."
+    }
+   ]
+  }
+ ]
+}

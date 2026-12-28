@@ -1,0 +1,152 @@
+{
+ "slug": "careers",
+ "source": "https://www.cubix.co/careers/",
+ "label": "Careers",
+ "metaTitle": "Careers | Cubix",
+ "description": "Cubix is one of the top companies people wish and love to work with ease and comfort. You can apply now to get on the path to ultimate success. If you are a developer, designer, animator, engineer, or marketer, email your resume to hr@cubixlabs.com to make your dream career into reality.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Be part of something great",
+   "text": [
+    "Join the ranks of visionaries, innovators, and creators, combining talent and technology to craft a future that is dynamic, inclusive, and groundbreaking."
+   ]
+  },
+  {
+   "type": "text",
+   "label": "Culture",
+   "heading": "Experience a culture of empowerment and inclusion",
+   "text": [
+    "We prioritize a culture where every individual is empowered to innovate, contribute, and make decisions that matter.",
+    "Our inclusive and collaborative work culture inspires innovation, drives excellence, and unlocks a team member’s true potential through focused development and a sense of community. We believe in promoting a value-based leadership style that guides our behavior and is the foundation of Cubix's company culture."
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Hiring",
+   "heading": "Our Hiring Process",
+   "text": [
+    "Cubix makes hiring easier by breaking down the steps to working with us below. Our process evaluates candidates for technical knowledge, IQ, communications skills, and ability to work in a team environment."
+   ],
+   "items": [
+    {
+     "title": "Application",
+     "text": "Submit your online application through our website. Our Talent Acquisition talent will access your skills and experience."
+    },
+    {
+     "title": "Interview",
+     "text": "A face-to-face interview will follow so that we can familiarize you with your expertise and experience in the field."
+    },
+    {
+     "title": "Decision & Offer",
+     "text": "Congratulations! You have been selected. Sign the agreement and begin the on-boarding process with us"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Perks",
+   "heading": "Our perks",
+   "text": [
+    "Let us help you build your ideal work-life balance with our amazing perks."
+   ],
+   "items": [
+    {
+     "title": "Vehicle",
+     "text": "The company’s maintained car."
+    },
+    {
+     "title": "Insurance",
+     "text": "We ensure all your healthcare needs, including maternity coverage."
+    },
+    {
+     "title": "Training",
+     "text": "We have mentors to guide and support you along with the training programs to polish your skills."
+    },
+    {
+     "title": "EOBI",
+     "text": "We plan your retirement because we care for our people."
+    },
+    {
+     "title": "Gratuity",
+     "text": "A company-sponsored fund that enables you to maximize benefits."
+    },
+    {
+     "title": "Bonuses",
+     "text": "Pay rise, promotions, and top opportunities for professional development."
+    },
+    {
+     "title": "Leaves",
+     "text": "Sick, casual, annual, parental, marriage, hajj."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Open Roles",
+   "heading": "Your dream career begins here!",
+   "text": [
+    "We are on a mission to bring some of the best minds out there to join us in revolutionizing the world of innovation. Come join us!"
+   ],
+   "items": [
+    {
+     "title": "Software Engineering",
+     "text": "Web, Mobile, SaaS, AI, and Emerging Tech Developers."
+    },
+    {
+     "title": "Game Development & Design",
+     "text": "Game Designers, Artists, Animators."
+    },
+    {
+     "title": "Creative & UI/UX",
+     "text": "Graphic Designers, UI/UX Experts, Motion Designers."
+    },
+    {
+     "title": "DevOps & Infrastructure",
+     "text": "DevOps Engineers, Cloud Specialists, System Admins."
+    },
+    {
+     "title": "QA & Testing",
+     "text": "Manual Testers, Automation Engineers, QA Analysts."
+    },
+    {
+     "title": "Business & Leadership",
+     "text": "Project Managers, Product Owners, Business Development Leaders."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "label": "Our Team",
+   "heading": "Why Our Team Members Love Cubix",
+   "text": [],
+   "items": [
+    {
+     "quote": "Being at Cubix is like joining a big, warm family that's all about supporting each other. It’s the kind of place you look forward to coming to every day.",
+     "name": "Sumbla Emraan",
+     "role": "Senior Project Manager"
+    },
+    {
+     "quote": "The best thing about Cubix is the culture of innovation and teamwork. Working here means being part of a family that supports and inspires you every day.",
+     "name": "Toofiq Taqi",
+     "role": "Principal Designer"
+    },
+    {
+     "quote": "For me, Cubix is about pushing boundaries and achieving together. The opportunities for growth and the collaborative spirit here are truly unparalleled",
+     "name": "Ali Mohtashim",
+     "role": "Associate Vice President"
+    },
+    {
+     "quote": "At Cubix, the focus is always on empowering employees. This is a place where you can see the impact of your work and feel truly valued.",
+     "name": "Sohail Yaseen",
+     "role": "Associate Vice President"
+    },
+    {
+     "quote": "For me, Cubix is not just a workplace. It's a community of driven professionals who are passionate about making a difference through technology.",
+     "name": "Syed Maroof",
+     "role": "Principal Designer"
+    }
+   ]
+  }
+ ]
+}

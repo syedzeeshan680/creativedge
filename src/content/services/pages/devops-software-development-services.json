@@ -1,0 +1,242 @@
+{
+ "slug": "devops-software-development-services",
+ "source": "https://www.cubix.co/devops-software-development-services/",
+ "label": "DevOps",
+ "metaTitle": "Professional DevOps Software Development Company Cubix",
+ "description": "Cubix is a leading DevOps software development company offering expert services for reliable systems, efficient workflows, and scalable business solutions.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "DevOps Software Development Services",
+   "text": [
+    "Accelerate cloud operations and workloads by minimizing costs, increasing efficiency, and speeding releases with Cubix's DevOps software development service, delivering resilient systems and deployment."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our DevOps Software Development Services",
+   "text": [],
+   "items": [
+    {
+     "title": "DevOps Consulting & Strategy",
+     "text": "Our experts work with organizations to implement best practices, optimize processes, and create a workflow that delivers measurable results consistently."
+    },
+    {
+     "title": "CI/CD Pipeline",
+     "text": "We help organizations implement continuous integration, testing, and deployment, so the results are faster, more reliable, and free from unexpected errors."
+    },
+    {
+     "title": "Infrastructure as Code",
+     "text": "Our team uses infrastructure as code to create environments that are reproducible, scalable, and that reduce manual errors, making development smoother."
+    },
+    {
+     "title": "Cloud Migration & Management",
+     "text": "We assist in transitioning your applications to cloud or hybrid setups, improving flexibility, system performance, and keeping operational costs under control."
+    },
+    {
+     "title": "Monitoring & Analytics",
+     "text": "With our monitoring and analytics services, we help you spot issues early, ensure high system reliability, and maintain smooth operations."
+    },
+    {
+     "title": "Security & Compliance",
+     "text": "We integrate security and compliance checks directly into your workflows, so your deployments stay safe without slowing your development cycles."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Cubix for DevOps Software Services?",
+   "text": [
+    "Cubix, with 350+ expert developers, delivers trusted DevOps software development company solutions that improve efficiency, reliability, and business outcomes."
+   ],
+   "items": [
+    {
+     "title": "Faster Software Delivery",
+     "text": "We implement automated pipelines and continuous integration, helping your projects move faster while maintaining quality and reducing time-to-market."
+    },
+    {
+     "title": "Reliable and Scalable Systems",
+     "text": "Our DevOps solutions minimize downtime and production errors while building infrastructure capable of handling growth and evolving operational demands."
+    },
+    {
+     "title": "Collaborative Teams",
+     "text": "We align development and operations teams, ensuring smooth communication, shared goals, and efficient delivery for every project."
+    },
+    {
+     "title": "Proven Global Expertise",
+     "text": "With 1300+ successful projects delivered across 20+industries, Cubix’s skilled developers provide a devOps framework that drives measurable results and lasting impact."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our DevOps Software Development Process",
+   "text": [
+    "Cubix follows a proven DevOps process, combining expert planning, automation, and monitoring to deliver high-performing and resilient software for every project."
+   ],
+   "items": [
+    {
+     "title": "Discovery & Alignment",
+     "text": "We assess goals, workflows, and delivery challenges through focused workshops, defining a clear DevOps direction within the first few weeks.",
+     "num": "01"
+    },
+    {
+     "title": "Process & Pipeline Design",
+     "text": "Our team designs CI/CD workflows that reduce handoffs, improve release consistency, and support up to 40% faster delivery cycles.",
+     "num": "02"
+    },
+    {
+     "title": "Automation & Integration",
+     "text": "We automate builds, testing, and releases, reducing manual effort and improving consistency across development and operational environments.",
+     "num": "03"
+    },
+    {
+     "title": "Infrastructure Management",
+     "text": "Code-driven infrastructure improves environmental stability, simplifies scaling, and reduces configuration issues across cloud and on-premise systems.",
+     "num": "04"
+    },
+    {
+     "title": "Monitoring & Performance Insights",
+     "text": "We implement logging, alerts, and performance tracking to identify risks early, improve visibility, and support stable system behavior.",
+     "num": "05"
+    },
+    {
+     "title": "Continuous Improvement & Support",
+     "text": "We perform regular improvement cycles, refining workflows and providing ongoing support to keep delivery aligned with changing business needs.",
+     "num": "06"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Success Stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

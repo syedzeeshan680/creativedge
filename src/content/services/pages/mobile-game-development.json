@@ -1,0 +1,338 @@
+{
+ "slug": "mobile-game-development",
+ "source": "https://games.cubix.co/mobile-game-development/",
+ "label": "Mobile Game Development",
+ "metaTitle": "Mobile Game Development Company for iOS and Android | Cubix",
+ "description": "Looking for a top mobile game development company? Cubix builds iOS and Android games that players love. From casual fun to epic RPGs, we make it happen.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Mobile Game Development Company",
+   "text": [
+    "Your game idea deserves better than average. We build mobile games that feel great, play smoothly, and keep players glued to their screens. iOS, Android, or both, studios across the USA trust us to get it done right."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Your Trusted Mobile Game Development Company",
+   "text": [],
+   "stats": [
+    {
+     "value": "200",
+     "label": "Designed Projects"
+    },
+    {
+     "value": "30",
+     "label": "Effective Redesign"
+    },
+    {
+     "value": "26",
+     "label": "Awards Won"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Mobile Game Development Services",
+   "text": [
+    "From casual and hyper-casual titles to mid-core and social games, we cover mobile game development services for iOS and Android."
+   ],
+   "items": [
+    {
+     "title": "Android Game Development",
+     "text": "We build fast, fun, polished Android games. Our team handles design, development, and launch so it runs great on every device."
+    },
+    {
+     "title": "iOS Game Development",
+     "text": "Want to reach iPhone and iPad players? We build smooth iOS games built to App Store standards, ready to wow your audience."
+    },
+    {
+     "title": "Game Porting Service",
+     "text": "Already have a great game? We port it to new platforms without losing quality or feel. More platforms means growth."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "We Port Games to These Key Platforms",
+   "text": [
+    "Do you have a game you love? We help you take it further. We port games to major platforms, zero compromise on performance."
+   ],
+   "items": [
+    {
+     "title": "Android",
+     "text": "Reach billions of Android users with a port that performs well on every device, from budget phones to flagships, big or small."
+    },
+    {
+     "title": "PC / Steam",
+     "text": "Bring your mobile game to desktop with full keyboard, mouse, and controller support built in, plus achievements and cloud saves."
+    },
+    {
+     "title": "Console",
+     "text": "Take your game to the big screen with console-grade performance, sharp visuals, tight controls, and full trophy support built in."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Types of Mobile Games We Develop",
+   "text": [
+    "From chill casual games to deep RPGs, we develop all kinds of mobile games. Whatever genre you have in mind, our team has the range and skill to bring your full vision to life on any device you choose."
+   ],
+   "items": [
+    {
+     "title": "RPG Mobile Games",
+     "text": "Epic worlds. Powerful stories. Unforgettable characters. We build RPG games that pull players in for hours on end."
+    },
+    {
+     "title": "Social Mobile Games",
+     "text": "Games are better with friends. We develop social games built around multiplayer, competition, and real, lasting community."
+    },
+    {
+     "title": "Casual Mobile Games",
+     "text": "Simple to pick up, hard to put down. We build casual games that are fun for everyone and keep players coming back."
+    },
+    {
+     "title": "Educational Mobile Games",
+     "text": "Learning never has to be boring. We create educational games that make tough topics fun and easy to grasp for players."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Success Stories",
+   "text": [
+    "Here is a look at mobile games our team has built and shipped for studios and brands, turning ideas into games players love."
+   ],
+   "items": [
+    {
+     "title": "Unity-Based Merge-3 Puzzle Adventure Game",
+     "text": "Mobile Games & Entertainment"
+    },
+    {
+     "title": "Tower Defense Multiplayer RPG Game",
+     "text": ""
+    },
+    {
+     "title": "Blockchain Based Dominoes Mobile Gaming App",
+     "text": "Mobile Games & Entertainment"
+    },
+    {
+     "title": "Play-to-Earn Dog Racing Game with Crypto Assets",
+     "text": "Video Games & Entertainment"
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Technologies We Work with",
+   "text": [
+    "We use the tools best suited for your game, not just the ones that are easiest for us. Our team has hands-on experience across all the leading game engines."
+   ],
+   "tags": [
+    "C-Sharp",
+    "Unity",
+    "Unreal",
+    "Nakama",
+    "AWS",
+    "Godot",
+    "Jenkins",
+    "Photon",
+    "Spine",
+    "Cryengine"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our Mobile Game Development Process",
+   "text": [
+    "We follow a structured process at every stage, from the first conversation to post-launch updates, designed to reduce risk, maintain quality, and keep development moving forward."
+   ],
+   "items": [
+    {
+     "title": "Discovery and Planning",
+     "text": "We start by learning all about your idea, your audience, and your goals, then map out gameplay concepts, target platforms, technical requirements, and the full project scope in careful, honest detail.",
+     "num": "1"
+    },
+    {
+     "title": "We Shape the Player Experience",
+     "text": "Our designers create the game concept, core mechanics, levels, and visual style, and build reward structures that give players a real reason to keep coming back for just one more round.",
+     "num": "2"
+    },
+    {
+     "title": "Our Art and Asset Creation",
+     "text": "Our artists bring the game world to life with characters, environments, and animations that look genuinely stunning on every single mobile screen out there.",
+     "num": "3"
+    },
+    {
+     "title": "Development Gets Underway",
+     "text": "Our developers build the game using Unity, Unreal, or the best engine for your project, writing clean code that runs smooth, fast, and stable on every single device it ships to.",
+     "num": "4"
+    },
+    {
+     "title": "We Test, Refine, and Polish",
+     "text": "We test your game hard throughout development. Bugs get caught, performance gets carefully tuned, and the experience gets polished until it feels just right. Small improvements here matter most in the weeks after launch.",
+     "num": "5"
+    },
+    {
+     "title": "Launch and Ongoing Support",
+     "text": "We help you ship to the App Store or Google Play and stick around long after launch to monitor, fix issues, and push meaningful updates over time as your player base steadily grows.",
+     "num": "6"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "The Team Behind Your Game",
+   "text": [
+    "Every game we build is made by people who love making games. Our team brings real experience and passion to every project we take on."
+   ],
+   "items": [
+    {
+     "title": "Game Designers",
+     "text": "Our game designers craft gameplay that feels great. They think hard about fun, flow, and what keeps players coming back for just one more round, day after day."
+    },
+    {
+     "title": "Game Developers",
+     "text": "Our developers write the code that powers your game. They are true pros at Unity, Unreal, iOS, and Android, so your game runs perfectly on every device it ships to."
+    },
+    {
+     "title": "Game Artists",
+     "text": "Our artists create the visuals that make your game unforgettable. From 2D illustration to 3D modeling, they do it all with real care and craft every day."
+    },
+    {
+     "title": "Multiplayer Engineers",
+     "text": "Our multiplayer and backend engineers build the systems that keep players connected. From matchmaking to live services, they create scalable experiences."
+    },
+    {
+     "title": "QA Specialists",
+     "text": "Our QA specialists test every part of your game to find bugs, fix issues, and improve performance. They make sure every feature works smoothly and efficiently."
+    },
+    {
+     "title": "Technical Leads",
+     "text": "Our technical leads guide the development process, and solve complex challenges. They make sure your game is built on strong technical foundations."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why Choose Us as Your Mobile Game Partner",
+   "text": [
+    "We are not just a development shop. We are a team of genuine game lovers who care about your success just as much as you do, with full transparency at every single step of the way."
+   ],
+   "items": [
+    {
+     "title": "Veteran Game Developers, For Real",
+     "text": "Our team has shipped 200+ games across mobile, console, and PC, not as experiments, but as market-ready titles with real players, real reviews, and real retention numbers. We bring that record to every new project we take on."
+    },
+    {
+     "title": "We Build for Players, Not Just Specs",
+     "text": "Anyone can build what is on a spec sheet. We build what players actually want because we understand game psychology, player behavior, and what keeps someone coming back for session after session."
+    },
+    {
+     "title": "A Full-Service Game Studio",
+     "text": "As a custom game development company, we handle design, art, development, QA, and launch support under one roof. No juggling separate agencies, just one streamlined workflow with zero wasted time."
+    },
+    {
+     "title": "Built for the US Mobile Game Market",
+     "text": "We understand exactly what US players expect. We build games that meet App Store and Google Play standards and genuinely connect with American audiences from the very first day of launch and long beyond."
+    },
+    {
+     "title": "Transparent Process, Always",
+     "text": "You always know exactly what is happening. Regular updates, clear milestones, and honest communication at every single step of the whole project timeline, so nothing catches you off guard."
+    },
+    {
+     "title": "On-Time Delivery, No Surprises",
+     "text": "We respect your deadline above all else. Our project managers keep everything on track so you get your game exactly when you need it, with post-launch support to help it grow and thrive long term."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "What Our Clients Say About Us",
+   "text": [],
+   "items": [
+    {
+     "quote": "Our clients consistently commend our talent for turning ideas into high-impact mobile apps. We've earned a reputation for technical excellence, reliability, and a steadfast commitment to quality at every stage of development.",
+     "name": "“",
+     "role": ""
+    },
+    {
+     "quote": "Cubix took the time to truly understand our needs and built custom solutions around our workflows. For over 5 years, they have listened, understood, and delivered every time.",
+     "name": "Andres Posada | LMCC, Executive Director",
+     "role": "“"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear From More of Our Valued Clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Kostas Kroustaloudis",
+     "role": "CO-Founder and COO at WAGMI Games",
+     "title": "One of the rare, truly honest development partners that consistently deliver on time.",
+     "quote": "Cubix has been one of the rare, truly HONEST development partners that consistently deliver ON TIME, at great value, and with a positive, solution-oriented approach every single day.",
+     "project": "Multiplayer P2E Tower Defense Strategy Game",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC",
+     "title": "DEW is a blockchain-powered global domino platform for playing, hosting tournaments, and earning real rewards, built with Cubix.",
+     "quote": "The Domino NFT Game, also known as \"Domino Earning World (DEW)\", is a decentralized blockchain-based gaming platform that will bring together millions of domino enthusiasts in a community where you can buy, make your own, host games and tournaments at domino centers, with rewards such as real cash prizes, and morCubix, With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "project": "Blockchain-Based Dominoes Mobile Gaming App",
+     "country": "Florida"
+    },
+    {
+     "name": "Carole Bardasano",
+     "role": "Head of Marketing at Swatch Group",
+     "title": "A passionate, professional, and organized team that brought our basketball game app to life on iOS and Android.",
+     "quote": "Cubix was very passionate, professional and organized. SocialCubix designed and developed a basketball game app for Swatch Group on iOS and Android.",
+     "project": "Basketball Skills and Performance App for Tissot",
+     "country": "Germany"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [],
+   "items": [
+    {
+     "q": "What does a mobile game development company actually do?",
+     "a": "A mobile game development company handles everything needed to build a game for phones and tablets. That includes game design, art, coding, testing, and publishing to the App Store or Google Play. At Cubix, we do all of this in-house."
+    },
+    {
+     "q": "How long does it take to develop a mobile game?",
+     "a": "It depends on the type of game. A simple casual game can take 3 to 6 months. A more complex game with multiplayer, 3D graphics, or deep mechanics can take 9 to 18 months. We give you a clear timeline before we start."
+    },
+    {
+     "q": "How much does mobile game development cost?",
+     "a": "The cost depends on the size, features, and complexity of your game. A basic casual game starts at a lower budget, while a feature-rich RPG or multiplayer game is a bigger investment. Contact us and we will give you a real estimate based on your idea."
+    },
+    {
+     "q": "Do you build games for both iOS and Android?",
+     "a": "Yes! We develop for both platforms. We can also build your game so it works on both iOS and Android at the same time, which saves you time and money."
+    },
+    {
+     "q": "Can you port my existing game to mobile?",
+     "a": "Absolutely. If you have a PC, console, or web game, we can port it to iOS and Android. We make sure the controls, performance, and experience feel natural on a phone or tablet."
+    },
+    {
+     "q": "What game engines do you use?",
+     "a": "We mainly use Unity and Unreal Engine. Both are industry leaders for mobile game development. The right choice depends on your game type, and we will help you pick the best one."
+    },
+    {
+     "q": "Do you help with publishing to the App Store and Google Play?",
+     "a": "Yes. We guide you through the full publishing process, from setting up your developer account to submitting your game and getting it approved."
+    },
+    {
+     "q": "Will you support the game after it launches?",
+     "a": "Yes, we offer ongoing post-launch support. This includes bug fixes, performance updates, new features, and help with player feedback. We stick with you after launch."
+    }
+   ]
+  }
+ ]
+}

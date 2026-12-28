@@ -1,0 +1,92 @@
+{
+ "slug": "creativedge-hero",
+ "source": "https://www.cubix.co/solutions/cubix-hero/",
+ "label": "Cubix Hero",
+ "metaTitle": "Powerful RPG Solutions Engine - Cubix Hero",
+ "description": "Create immersive RPG experiences with Cubix Hero's RPG development services, offering intuitive engine, dynamic environments, rewards, and engaging battles.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Powerful RPG Solutions Engine",
+   "text": [
+    "Create exciting gaming adventures with our RPG game development services, crafting immersive experiences and captivating worlds."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Create Vibrant worlds With RPG engine solution",
+   "text": [
+    "Create immersive and visually stunning games with our user-friendly RPG engine solution."
+   ],
+   "items": [
+    {
+     "title": "Simple Scripting",
+     "text": "Streamline game development with our intuitive RPG engine solution editor, which makes quest creation and game sequence building a breeze."
+    },
+    {
+     "title": "Map World Engine",
+     "text": "Explore rich and diverse game environments easily by allowing players to traverse expansive worlds of adventure and discovery."
+    },
+    {
+     "title": "Mission Engine",
+     "text": "Craft engaging and interactive storylines without coding and allow developers of all skill levels to create captivating RPG experiences."
+    },
+    {
+     "title": "Easy to Use",
+     "text": "Our RPG development company features an intuitive interface that makes game design accessible through visual editors."
+    },
+    {
+     "title": "Drag & Drop Editor",
+     "text": "The RPG solutions include a scene editor, text editor, cubic model creator, tile map editor, and 2D image animation importer."
+    },
+    {
+     "title": "Talent System",
+     "text": "You can maximize your game's potential with our versatile talent system that provides valuable insights and analytics to optimize player engagement and enjoyment."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Create role playing Game environments",
+     "text": "Craft immersive gaming experiences with Cubix Hero's user-friendly drag-and-drop feature. Shape your RPG world effortlessly and bring your creative ideas to life with powerful tools at your fingertips."
+    },
+    {
+     "title": "Role playing avatar Game engine",
+     "text": "Avatar Game Engine is a whole character creation RPG development solution for designers and developers, allowing them to easily create, import, and customize assets for 2D and 3D character generation."
+    },
+    {
+     "title": "Rewards System",
+     "text": "Drive player engagement with our customizable rewards system that incentivizes compelling role-play experiences, enabling dynamic progression and personalized incentives."
+    },
+    {
+     "title": "Battle Log",
+     "text": "Engage in epic battles with our intuitive battle system that allows for strategic gameplay and thrilling combat encounters."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "A Powerful, Robust Technology Stack",
+   "text": [
+    "Our RPG game solution leverages an advanced tech stack to bring innovation to life."
+   ],
+   "tags": [
+    "Hyperledger",
+    "Parity",
+    "Exonum"
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Witness the Amazing Journey Of Cubix hero",
+   "text": [
+    "Experience the magic of Cubix Hero, a pioneering RPG engine solution that has shaped unforgettable gaming experiences for over a decade. With 12 years of expertise and innovation in RPG game development, Cubix Hero continues to redefine the possibilities of interactive storytelling and immersive gameplay.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

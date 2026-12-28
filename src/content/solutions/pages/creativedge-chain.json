@@ -1,0 +1,95 @@
+{
+ "slug": "creativedge-chain",
+ "source": "https://www.cubix.co/solutions/cubix-chain/",
+ "label": "Cubix Chain",
+ "metaTitle": "Cubix Chain - Robust Blockchain Solutions",
+ "description": "Empower your business with Cubix Chain's robust blockchain solutions for streamlined operations and enhanced security.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "A Blockchain-Driven Robust Solution",
+   "text": [
+    "With dAPP (Distributed App) Builder wizard, our blockchain solutions company helps enterprises to hop on the blockchain bandwagon with minimum effort."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Get Your Business Powered by blockchain Solutions",
+   "text": [
+    "Simplify business and asset registration effortlessly with our user-friendly interface."
+   ],
+   "items": [
+    {
+     "title": "Party Onboarding",
+     "text": "Utilize this blockchain solution to create and manage your wallet to streamline digital address management."
+    },
+    {
+     "title": "Digital Asset Unloading",
+     "text": "Define an Asset by its unique ID, Unique Attributes, and the Asset’s Original Physical File, and the file gets stored in IPFS."
+    },
+    {
+     "title": "Operation",
+     "text": "Leveraging advanced blockchain solutions, transfer can be performed on a digital asset or among registered nodes on the go."
+    },
+    {
+     "title": "Smart Contracts Templates",
+     "text": "Smart Contracts Marketplace can list templates uploaded by other developers, and one can choose a particular template."
+    },
+    {
+     "title": "Drag & Drop Creator",
+     "text": "Modify new rules to an existing contract using the drag-and-drop visual composer of smart contracts."
+    },
+    {
+     "title": "Transactions Explorer",
+     "text": "Track people to see their transactions by transaction ID and to search by Smart Contract ID."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Key Features",
+   "text": [],
+   "items": [
+    {
+     "title": "Smart contract template",
+     "text": "Craft your contract or select a smart contract template from the available options. Ensure accuracy, save time, and benefit from secure storage and backup."
+    },
+    {
+     "title": "Asset",
+     "text": "Upload assets by providing basic details, and you're off to a start!"
+    },
+    {
+     "title": "Cryptocurrency",
+     "text": "Keep your cryptocurrency in your wallet. With Cubix Chain - a robust blockchain solution, you can always create or import your crypto wallet."
+    },
+    {
+     "title": "Crypto transactions",
+     "text": "Cubix chain’s transaction explorer shows all the details needed to handle your crypto transactions. Get detailed insights into your crypto transactions."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "A Powerful, Robust Technology Stack",
+   "text": [
+    "Our blockchain solutions company leverages advanced tech stack to bring innovation to life."
+   ],
+   "tags": [
+    "Hyperledger",
+    "Ethereum",
+    "Parity",
+    "Exonum",
+    "Corda",
+    "multichain"
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Witness the amazing Journey of Cubix chain",
+   "text": [
+    "Experience how our blockchain-powered chain solutions can transform your operations.",
+    "Let's bring your vision to life"
+   ]
+  }
+ ]
+}

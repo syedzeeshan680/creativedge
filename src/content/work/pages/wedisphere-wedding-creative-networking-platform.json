@@ -1,0 +1,106 @@
+{
+ "slug": "wedisphere-wedding-creative-networking-platform",
+ "source": "https://www.cubix.co/work/wedisphere-wedding-creative-networking-platform/",
+ "label": "Wedisphere",
+ "metaTitle": "Wedisphere AI-Powered Platform for Wedding Professionals",
+ "description": "Cubix built Wedisphere, an AI-powered platform that connects wedding professionals through mentorship, networking, referrals, and personalized career growth opportunities.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "A Unified Platform for Creative Wedding Professionals",
+   "text": [
+    "Media and Entertainment"
+   ]
+  },
+  {
+   "label": "Overview",
+   "type": "text",
+   "heading": "About the Client",
+   "text": [
+    "Wedisphere envisioned a unified platform helping wedding creatives collaborate, learn, network, and discover professional opportunities through personalized digital experiences.",
+    "Our team crafted an AI-driven ecosystem simplifying mentorship, networking, and educational discovery while ensuring seamless engagement across scalable mobile platforms."
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "A unified ecosystem for creative professionals",
+   "text": [
+    "Wedisphere transforms how wedding creatives connect, collaborate, and grow. This mobile-first platform combines AI-powered recommendations, mentorship discovery, educational content, and networking experiences. Users can explore workshops, referrals, job opportunities, and curated learning resources within one seamless ecosystem.",
+    "Project duration: 4 months"
+   ],
+   "tags": [
+    "Node.js",
+    "Express js",
+    "Nest js",
+    "React Native"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "The challenge",
+   "text": [
+    "Wedding creatives faced fragmented platforms, weak mentorship access, and poor discovery. We built AI matching, scalable moderation, subscriptions, and advanced search."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "How We Built it",
+   "text": [],
+   "items": [
+    {
+     "title": "Strategy & Market Research",
+     "text": "Analyzed industry behaviors, networking gaps, mentorship expectations, and personalized engagement opportunities for creative professionals globally.",
+     "num": "01"
+    },
+    {
+     "title": "UX & UI Design",
+     "text": "Crafted intuitive user journeys simplifying networking, mentorship discovery, referrals, and educational content accessibility seamlessly across platforms.",
+     "num": "02"
+    },
+    {
+     "title": "AI Recommendation Development",
+     "text": "Developed intelligent recommendation systems delivering personalized mentors, workshops, creatives, and curated educational resources dynamically.",
+     "num": "03"
+    },
+    {
+     "title": "Community & Platform Engineering",
+     "text": "Built a networking infrastructure supporting trusted circles, moderation workflows, referrals, and professional collaboration features.",
+     "num": "04"
+    },
+    {
+     "title": "Testing & Launch",
+     "text": "Performed security validation, usability testing, and successful deployment across mobile and administrative platforms seamlessly.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Building Intuitive creative platforms",
+   "text": [
+    "Our design centered on simplifying complexity while maintaining creative expression and professional credibility. The interface prioritizes discovery, personalization, and community building with intuitive navigation. Every interaction was optimized to reduce friction between users and opportunities",
+    "Personalized feeds deliver relevant workshops and mentorship.",
+    "Trusted Circles system enables authentic professional networking.",
+    "An AI assistant provides contextual guidance throughout the user journey."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Crafting intelligent design flow",
+   "text": [
+    "The design focuses on clarity, personalization, and intuitive discovery, ensuring wedding creatives easily connect, learn, and grow through a smooth, engaging digital experience."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Wedisphere - a comprehensive creative ecosystem",
+   "text": [
+    "Wedisphere is an integrated platform for wedding professionals to discover mentorships, referrals, workshops, jobs, and networking opportunities. AI-powered recommendations personalize experiences, helping creatives build connections, increase visibility, and access learning resources.",
+    "The platform streamlines mentorship discovery through intelligent matching, verified profiles, availability tracking, and feedback systems. Users can explore mentorships, educational content, events, and career opportunities tailored to their goals.",
+    "Trust is reinforced through moderation tools, reporting workflows, mentor approvals, and scalable admin controls. Subscription features, personalized recommendations, referral sharing, and analytics drive engagement, retention, and sustainable platform growth."
+   ]
+  }
+ ]
+}

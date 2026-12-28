@@ -1,0 +1,213 @@
+{
+ "slug": "telemedicine",
+ "source": null,
+ "label": "Telemedicine",
+ "metaTitle": "Telemedicine App Development Solution | Cubix",
+ "description": "Deliver care beyond the clinic with secure video consultations, appointment booking, e-prescriptions and patient records in one connected platform for patients, doctors and administrators.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Telemedicine App Solution",
+   "text": [
+    "Deliver care beyond the clinic with secure video consultations, appointment booking, e-prescriptions and patient records in one connected platform for patients, doctors and administrators."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Healthcare Providers",
+   "text": [
+    "Long waiting rooms, missed appointments and scattered records hold care back."
+   ],
+   "items": [
+    {
+     "title": "Limited Access to Care",
+     "text": "Patients consult doctors from home, reaching people far from your clinics."
+    },
+    {
+     "title": "No-Shows and Admin Load",
+     "text": "Online booking with reminders fills calendars and frees front-desk time."
+    },
+    {
+     "title": "Fragmented Patient Data",
+     "text": "Consultations, prescriptions and reports live in one secure patient record."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Three Connected Apps",
+   "text": [
+    "Patients, clinicians and administrators each get a focused experience."
+   ],
+   "items": [
+    {
+     "title": "Patient App",
+     "text": "Find a doctor, book a slot, join a video consultation, receive prescriptions and view reports and history."
+    },
+    {
+     "title": "Doctor App",
+     "text": "Manage availability, run video or chat consultations, write notes and e-prescriptions, and review patient history."
+    },
+    {
+     "title": "Admin Panel",
+     "text": "Onboard doctors, set specialities and fees, manage payments, monitor consultations and run reports."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Telehealth Features",
+   "text": [
+    "Clinical workflows designed around privacy and ease of use."
+   ],
+   "items": [
+    {
+     "title": "Consultations",
+     "list": [
+      "HD video, audio and chat",
+      "Waiting room and queue",
+      "Screen and file sharing",
+      "Follow-up scheduling"
+     ]
+    },
+    {
+     "title": "Clinical",
+     "list": [
+      "Digital patient records",
+      "E-prescriptions",
+      "Lab and imaging reports",
+      "Consultation notes"
+     ]
+    },
+    {
+     "title": "Booking and Payments",
+     "list": [
+      "Doctor search by speciality",
+      "Calendar and reminders",
+      "Online payments and invoices",
+      "Insurance details capture"
+     ]
+    },
+    {
+     "title": "Security",
+     "list": [
+      "Role-based access",
+      "Encrypted data and calls",
+      "Audit logs",
+      "Consent capture"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How a Virtual Visit Works",
+   "text": [
+    "A clear path from symptom to treatment plan."
+   ],
+   "items": [
+    {
+     "title": "Find and Book",
+     "text": "The patient chooses a doctor and an open slot and pays online."
+    },
+    {
+     "title": "Pre-Visit",
+     "text": "Symptoms, history and files are shared before the call."
+    },
+    {
+     "title": "Consultation",
+     "text": "Doctor and patient meet over secure video, audio or chat."
+    },
+    {
+     "title": "Prescription",
+     "text": "The doctor issues an e-prescription and notes in the patient record."
+    },
+    {
+     "title": "Follow-Up",
+     "text": "Reminders, reports and follow-up bookings keep care continuous."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Secure, standards-friendly technology for healthcare."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "WebRTC",
+    "Twilio Video",
+    "Agora",
+    "HL7 FHIR",
+    "EHR Integrations",
+    "Stripe"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "What a telemedicine platform changes for providers."
+   ],
+   "items": [
+    {
+     "title": "Wider Patient Reach",
+     "text": "Serve patients across cities without opening new clinics."
+    },
+    {
+     "title": "Fuller Calendars",
+     "text": "Online booking and reminders reduce empty slots and no-shows."
+    },
+    {
+     "title": "Lower Admin Cost",
+     "text": "Digital intake, payments and records reduce paperwork."
+    },
+    {
+     "title": "Better Continuity of Care",
+     "text": "Every consultation, prescription and report is in one place."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Questions hospitals, clinics and health startups ask us."
+   ],
+   "items": [
+    {
+     "q": "Is the platform built with healthcare privacy in mind?",
+     "a": "Yes. We design with encryption, access control and audit logs, and align the build with the regulations that apply in your market, such as HIPAA or GDPR."
+    },
+    {
+     "q": "Can it connect to our existing EHR?",
+     "a": "Yes. We integrate with EHR and practice management systems, including FHIR-based APIs where available."
+    },
+    {
+     "q": "Does it support chat and audio as well as video?",
+     "a": "Yes. Doctors can consult by video, audio or secure chat depending on the case and connection."
+    },
+    {
+     "q": "Can we add pharmacy or lab partners?",
+     "a": "Yes. Prescriptions and lab orders can be routed to partner pharmacies and labs as a later module."
+    }
+   ]
+  }
+ ]
+}

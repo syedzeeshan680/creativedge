@@ -1,0 +1,113 @@
+{
+ "slug": "boodle",
+ "source": "https://www.cubix.co/work/boodle/",
+ "label": "Boddle",
+ "metaTitle": "Boddle - A Social Gaming Application - Cubix",
+ "description": "Cubix has developed a social gaming application for the users to transform meaningful connections, mental well-being, and enjoyable experiences.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Fun Gift Cards & Rewards App for Loyalty Programs",
+   "text": [
+    "Entertainment, Social Gaming"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "About the App",
+   "text": [
+    "Boodle is a free mobile app developed by Vesey Studios that allows users to earn gift cards and rewards by playing games and completing offers. From casual games to quick offers, Boodle integrates entertainment with an opportunity to collect prizes. These points can then be redeemed for e-gift cards from brands including Amazon, Nike, and more."
+   ],
+   "label": "Overview"
+  },
+  {
+   "type": "tags",
+   "heading": "Earn rewards through fun activities",
+   "text": [
+    "Acknowledging the need for entertainment and incentives, Boodle connects users with popular brands through rewards. The app features a variety of games and offers points that can be earned. With intuitive interfaces, this app merges enjoyment with a chance to receive real prizes through everyday mobile activities.",
+    "Project duration: 1 Year"
+   ],
+   "tags": [
+    "React Native",
+    "JavaScript",
+    "Node.js",
+    "MongoDB"
+   ],
+   "label": "Tech Stack"
+  },
+  {
+   "type": "text",
+   "heading": "Our challenge",
+   "text": [
+    "The challenge was to build a feature-rich mobile app for Boodle, allowing users to earn rewards through an innovative rewards system gameplay while ensuring security and utmost user satisfaction."
+   ],
+   "label": "Challenge"
+  },
+  {
+   "type": "steps",
+   "heading": "The Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Research & Analysis:",
+     "text": "Study user preferences and gameplay trends to comprehend app requirements.",
+     "num": "01"
+    },
+    {
+     "title": "Conceptualization:",
+     "text": "Brainstorm rewarding gameplay concepts and social sharing ideas.",
+     "num": "02"
+    },
+    {
+     "title": "Design & Development:",
+     "text": "Craft intuitive interfaces prioritizing entertainment and rewards attainment.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Quality Assurance:",
+     "text": "Thoroughly evaluate features, security and crashes.",
+     "num": "04"
+    },
+    {
+     "title": "Deployment:",
+     "text": "Launch the Boodle app, preparing for expansion.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Amazing rewards through fun and interaction",
+   "text": [
+    "For an immersive experience that empowers users, Boodle app seamlessly tracks gameplay across a diverse game catalog, crediting points redeemable for gift cards from popular brands.",
+    "Gameplay Points: Earn points from casual games for amazing gift cards.",
+    "Social Sharing: Share referral links to earn extra game points.",
+    "Rewards Catalog: Redeem accumulated points for brand gift cards."
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Gift card rewards for casual gaming enthusiasts",
+   "text": [
+    "By mapping in-game activities and achievements to real-world rewards, Boodle introduces a novel concept of allowing users to earn gift cards and merchandise incentives through casual mobile gameplay"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Boodle: Your go-to place for fun, play & rewards",
+   "text": [
+    "Boodle is the premier mobile app for enjoying casual games while accumulating points redeemable for gift cards from top brands. Developed by Vesey Studios, Boodle integrates gaming and prizes seamlessly. At Cubix, we focus on creating exceptional digital experiences. For Boodle, our designers crafted intuitive interfaces for smooth reward earning. Users easily accumulate and redeem points through Boodle's unified design.",
+    "Our collaboration with Vesey Studios drives continuous innovation to enhance Boodle's features and boost user engagement. Director Raul Salcedo and his team optimize based on behavior analytics, evolving Boodle into the leading mobile destination for casual gamers seeking real rewards."
+   ]
+  },
+  {
+   "label": "Results",
+   "type": "text",
+   "heading": "Project results",
+   "text": [
+    "Acquired 100K+ active users in the first 3 months post release",
+    "Increased gameplay hours with a diverse catalog of casual games"
+   ]
+  }
+ ]
+}

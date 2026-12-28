@@ -1,0 +1,73 @@
+{
+ "slug": "press-release",
+ "source": "https://www.cubix.co/press-release/",
+ "label": "Press Release",
+ "metaTitle": "Press Release | Cubix",
+ "description": "Official Cubix announcements and awards: industry rankings from Clutch, GoodFirms and Techreviewer for game, mobile app and software development.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Press Releases",
+   "text": [
+    "Official announcements and awards from Cubix."
+   ]
+  },
+  {
+   "type": "links",
+   "label": "Press Release",
+   "heading": "Latest Press Releases",
+   "items": [
+    {
+     "title": "Cubix Named Industry Leader Across Multiple Game Development Categories by GoodFirms",
+     "text": "October 15, 2026",
+     "href": "https://www.cubix.co/press-release/cubix-named-goodfirms-industry-leader-for-game-development/"
+    },
+    {
+     "title": "Cubix Secures #1 Position for Mobile Game App Development on Clutch",
+     "text": "August 28, 2026",
+     "href": "https://www.cubix.co/press-release/cubix-secures-1-position-for-mobile-game-app-development-on-clutch/"
+    },
+    {
+     "title": "Cubix Named Among Top Software Development Companies in the USA for 2026 by Techreviewer.co",
+     "text": "March 26, 2026",
+     "href": "https://www.cubix.co/press-release/cubix-named-among-top-software-development-companies-in-the-usa-for-2026-by-techreviewer-co/"
+    },
+    {
+     "title": "Cubix Named Top Game Development Company Worldwide for 2025 by GoodFirms",
+     "text": "February 13, 2025",
+     "href": "https://www.cubix.co/press-release/cubix-ranked-top-game-development-company-at-goodfirms-for-2025/"
+    },
+    {
+     "title": "Cubix Recognized as One of the Top Mobile App Development Companies by GoodFirms",
+     "text": "June 27, 2024",
+     "href": "https://www.cubix.co/press-release/top-mobile-app-development-company-by-goodfirms-q2-2024/"
+    },
+    {
+     "title": "Cubix Recognized Top Mobile App Development Company of 2024",
+     "text": "May 2, 2024",
+     "href": "https://www.cubix.co/press-release/cubix-recognized-top-mobile-app-development-company/"
+    },
+    {
+     "title": "Cubix Welcomes Aspired Aboard",
+     "text": "September 1, 2023",
+     "href": "https://www.cubix.co/press-release/cubix-welcomes-aspired-aboard/"
+    },
+    {
+     "title": "Empowering Minds: Cubix Summer Internship Program",
+     "text": "June 28, 2023",
+     "href": "https://www.cubix.co/press-release/empowering-minds-cubix-summer-internship-program/"
+    },
+    {
+     "title": "Cubix Collaborates with “College Athlete Influencers” to Launch an Innovative Web Platform Connecting Brands and Athletes",
+     "text": "June 16, 2023",
+     "href": "https://www.cubix.co/press-release/cubix-collaborates-with-cai-to-develop-a-seamless-platform/"
+    },
+    {
+     "title": "Clutch Recognizes Cubix in Its Top 1000 Global Companies for 2022",
+     "text": "December 9, 2022",
+     "href": "https://www.cubix.co/press-release/clutch-recognizes-cubix-its-top-1000-global-companies-2022/"
+    }
+   ]
+  }
+ ]
+}

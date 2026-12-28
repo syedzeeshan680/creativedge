@@ -1,0 +1,351 @@
+{
+ "slug": "web3-development",
+ "source": "https://www.cubix.co/web3-development/",
+ "label": "Web3",
+ "metaTitle": "Web3 Game Development services | Cubix",
+ "description": "Cubix offers Web3 game development services, creating secure, scalable blockchain games for immersive, engaging, and high-performance player experiences.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Web3 Game Development Services",
+   "text": [
+    "We are a leading Web3 game development company, helping you create blockchain-based games where players truly own their assets."
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Our Track Record",
+   "text": [],
+   "stats": [
+    {
+     "value": "100",
+     "label": "Games"
+    },
+    {
+     "value": "15",
+     "label": "Years in Market"
+    },
+    {
+     "value": "350",
+     "label": "Game Designers & Developers"
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Our Recent Projects",
+   "text": [],
+   "items": [
+    {
+     "title": "Track9",
+     "text": "Track9 is a Unity based play-to-earn dog racing game with engaging gameplay and rewards."
+    },
+    {
+     "title": "3D NFT-Based City-Building Game with PvP Strategy",
+     "text": "Second World is a PvP gaming app that transmits players to a world of thrilling combat encounters."
+    },
+    {
+     "title": "Action-Packed Pacman Style Maze Game for Mobile",
+     "text": "Likeman is a Pacman-inspired game that allows players to compete in maze-based levels while networking."
+    },
+    {
+     "title": "Space RPG Adventure Game for Strategy Fans",
+     "text": "Space Pirates is a space RPG game that combines exquisite gameplay with vibrant UI, action, and strategy."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Technologies we work with",
+   "text": [
+    "We have the right skills and technological expertise to bring your Web3 game development vision to life."
+   ],
+   "tags": [
+    "C-Sharp",
+    "Unity",
+    "Unreal",
+    "Nakama",
+    "AWS",
+    "Godot",
+    "Jenkins",
+    "Photon",
+    "Spine",
+    "Cryengine"
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Web3 game development services",
+   "text": [],
+   "items": [
+    {
+     "title": "Game Development",
+     "text": "We offer end-to-end Web3 game development, creating engaging blockchain-based gaming experiences."
+    },
+    {
+     "title": "NFT Marketplace",
+     "text": "Build secure NFT digital marketplaces, enabling smooth trading and ownership within Web3 games."
+    },
+    {
+     "title": "Virtual Character",
+     "text": "Develop AI-powered avatars, enhancing player-owned experiences in Web3 gaming environments."
+    },
+    {
+     "title": "Custom Web3 Game",
+     "text": "Create unique blockchain games, ensuring transparency and security in decentralized ecosystems."
+    },
+    {
+     "title": "Token Economics",
+     "text": "Design strong token economies to enhance player engagement and sustain blockchain systems."
+    },
+    {
+     "title": "Asset Integration",
+     "text": "Integrate blockchain assets for secure ownership, trading, and enhanced gameplay experiences."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Multi-genre Web3 gaming",
+   "text": [
+    "We specialize in high-quality Web3 gaming to elevate user experience."
+   ],
+   "items": [
+    {
+     "title": "Optimized Web3 Game",
+     "text": "Offer high-performance Web3 game development with easy blockchain integration, smart contracts."
+    },
+    {
+     "title": "Decentralized Hosting",
+     "text": "Host Web3 games on decentralized servers for better security, player ownership, and seamless gaming."
+    },
+    {
+     "title": "Tokenized In-Game Assets",
+     "text": "Create tokenized assets that players own, trade globally, and use across different blockchains."
+    },
+    {
+     "title": "Smart Contracts",
+     "text": "Develop secure, high-performance smart contracts to enable equity and automatic transactions."
+    },
+    {
+     "title": "Ready-to-Go Integration",
+     "text": "Integrate robust security with blockchain for tamper-evident transactions and asset ownership in Web3 games."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our Web3 game development process",
+   "text": [
+    "We bring your Web3 game vision to life, from blockchain integration to post-launch, ensuring secure, immersive, and engaging gameplay experiences."
+   ],
+   "items": [
+    {
+     "title": "Game Concept",
+     "text": "We create engaging game ideas, focusing on creativity and player experience.",
+     "num": "1"
+    },
+    {
+     "title": "Creative Design",
+     "text": "Designing unique, visually appealing game elements that enhance user interaction.",
+     "num": "2"
+    },
+    {
+     "title": "Web3 Development",
+     "text": "Building high-performance Web3 games with blockchain integration for secure experiences.",
+     "num": "3"
+    },
+    {
+     "title": "Gameplay Testing",
+     "text": "Conducting thorough testing to ensure gameplay, security, and seamless blockchain integration.",
+     "num": "4"
+    },
+    {
+     "title": "Platform Deployment",
+     "text": "Deploying games on multiple platforms, ensuring smooth performance and player access.",
+     "num": "5"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "The team for creating your ideal Web3 game",
+   "text": [
+    "There's no vision we can't convert into reality, no matter what type of Web3 game development it is."
+   ],
+   "items": [
+    {
+     "title": "Game Designers",
+     "text": "Create innovative game concepts, focusing on engaging mechanics and player experience."
+    },
+    {
+     "title": "Blockchain Developers",
+     "text": "Build secure blockchain systems for seamless asset ownership and game integration."
+    },
+    {
+     "title": "3D Artists",
+     "text": "Design stunning visuals, characters, and environments to enhance the gaming experience."
+    },
+    {
+     "title": "Quality Testers",
+     "text": "Ensure smooth, bug-free gameplay through rigorous testing and performance evaluations."
+    },
+    {
+     "title": "Project Managers",
+     "text": "Oversee the development process, ensuring timely delivery and smooth project execution."
+    },
+    {
+     "title": "AI Designers",
+     "text": "Create intelligent game systems, ensuring engaging, responsive, and adaptive player experiences."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Staff augmentation for Web3 gaming services",
+   "text": [
+    "Our Web3 developers and artists create high-performance games with attention to detail.",
+    "Our specialists craft engaging Web3 games, blending performance and creativity.",
+    "We develop interactive gameplay experiences to enhance user engagement.",
+    "Our services reduce recruitment costs while delivering superior results."
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "TESTIMONIALS",
+   "text": [],
+   "items": [
+    {
+     "quote": "Cubix has been one of the rare, truly HONEST development partners that consistently deliver ON TIME, at great value, and with a positive, solution-oriented approach every single day.",
+     "name": "Kostas Kroustaloudis",
+     "role": "CO-Founder and COO WAGMI Games"
+    },
+    {
+     "quote": "With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC"
+    },
+    {
+     "quote": "Cubix delivered the requirements and managed the project effectively. Their team members were calm, honest, respectful, and highly responsive, which further impressed the client. Overall, the project was highly successful.",
+     "name": "Reiaan Hobson",
+     "role": "CEO at Bull Markets Network"
+    },
+    {
+     "quote": "Cubix was very passionate, professional and organized. SocialCubix designed and developed a basketball game app for Swatch Group on iOS and Android.",
+     "name": "Carole Bardasano",
+     "role": "Head of Marketing at Swatch Group"
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "heading": "Our Expertise",
+   "text": [],
+   "items": [
+    {
+     "title": "Game Engines",
+     "list": [
+      "Unity Game Development",
+      "Unreal Game Development",
+      "Metaverse Development",
+      "C++ Game Development",
+      "C Sharp Game Development",
+      "Html5 Game Development"
+     ]
+    },
+    {
+     "title": "Platforms",
+     "list": [
+      "Mobile Game Development",
+      "iOS Game Development",
+      "Android Game Development",
+      "Web Game Development",
+      "Browser Game Development",
+      "PC Game Development",
+      "Console Game Development"
+     ]
+    },
+    {
+     "title": "Services & Support",
+     "list": []
+    },
+    {
+     "title": "Emerging Tech",
+     "list": []
+    },
+    {
+     "title": "Game Animation",
+     "list": [
+      "2D Animation",
+      "3D Animation",
+      "Motion Graphic Animation"
+     ]
+    },
+    {
+     "title": "Immersive Tech",
+     "list": [
+      "Virtual Reality",
+      "Augmented Reality"
+     ]
+    },
+    {
+     "title": "Game Genres",
+     "list": []
+    },
+    {
+     "title": "Game Art",
+     "list": [
+      "Environment Design",
+      "Character Design",
+      "2D Art",
+      "2D Character Design",
+      "2D Environment Design",
+      "3D Art",
+      "3D Character Design",
+      "3D Environment Design",
+      "3D Game Modeling",
+      "3D Sculpting",
+      "AAA Art Design",
+      "Concept Art",
+      "Game UI/UX Design",
+      "Casual Art",
+      "Hidden Objects",
+      "Illustration Services",
+      "Game Economy Design"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Outstaffing",
+   "text": [
+    "Should you consider outsourcing Web3 Game development services?",
+    "The game development industry is highly competitive. Therefore, it can be economical to outsource for specialized skilled labor in blockchain technology and reduce the time for development. Third parties are used to Web3 Game Development while companies hone on on their core business activities.",
+    "Should you consider outsourcing Web3 Game development services? The game development industry is highly competitive. Therefore, it can be economical to outsource for specialized skilled labor in blockchain technology and reduce the time for development. Third parties are used to Web3 Game Development while companies hone on on their core business activities. How much time does it take to create a Web3 Game? Why do Game development companies outsource the development of Web3 Games? What is the process of Game development on Web3.0 at Cubix?"
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "items": [
+    {
+     "q": "Should you consider outsourcing Web3 Game development services?",
+     "a": "The game development industry is highly competitive. Therefore, it can be economical to outsource for specialized skilled labor in blockchain technology and reduce the time for development. Third parties are used to Web3 Game Development while companies hone on on their core business activities."
+    },
+    {
+     "q": "How much time does it take to create a Web3 Game?",
+     "a": "The timeliness of development for a Web3 Game may differ greatly. A simplistic design will take a few months, while a competitive AAA game with blockchain integration can take several years. These reasons will differ depending on how complex the game is, the scale of the team working on it, and to what extent the blockchain will be utilized."
+    },
+    {
+     "q": "Why do Game development companies outsource the development of Web3 Games?",
+     "a": "With the introduction of blockchain in games, Web3 Games are often outsourced by game companies in an attempt to save money, save time, and gain access to experienced blockchain developers. It gives them the ability to flexibly adjust their development headcount based on project scope, giving them further cost control."
+    },
+    {
+     "q": "What is the process of Game development on Web3.0 at Cubix?",
+     "a": "Cubix emphasizes a well-defined workflow when it comes to Web3 game development, which contains steps such as the idea or concept creation, design that's integration-based on blockchain technology, overall design, development, testing, and finally, launching the product."
+    }
+   ]
+  }
+ ]
+}

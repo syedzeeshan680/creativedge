@@ -1,0 +1,233 @@
+{
+ "slug": "cloud-software-development-services",
+ "source": "https://www.cubix.co/cloud-software-development-services/",
+ "label": "Cloud",
+ "metaTitle": "Cloud Development Services | Cubix",
+ "description": "Our cloud development services empower B2B and SaaS companies to drive real business results with cloud-native software, microservices, and APIs.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Cloud Development Services",
+   "text": [
+    "Power your business’s growth and innovation while increasing operational agility with Cubix, a trusted cloud development company."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Cloud Development Services We Offer",
+   "text": [],
+   "items": [
+    {
+     "title": "Infrastructure Audit",
+     "text": "We analyze your existing systems, data, and infrastructure to map optimal cloud migration plans while keeping your business operations, risks, and costs in consideration."
+    },
+    {
+     "title": "Cloud Migration Services",
+     "text": "Our cloud engineers transition your IT infrastructure to cloud platforms like GCP, Azure, and AWS, taking care of planning, data porting, integration, and security."
+    },
+    {
+     "title": "Cloud Development",
+     "text": "We build cloud-native software solutions, microservices, and serverless applications that scale using agile methodologies, blending reliability with rapid iteration."
+    },
+    {
+     "title": "Cloud Maintenance",
+     "text": "We keep your cloud applications up and running by handling various incidents, requests, enhancements, scaling needs, and technology refreshes, allowing you to focus on innovation."
+    },
+    {
+     "title": "DevOps and Automation",
+     "text": "Our DevOps teams streamline your cloud delivery pipelines by implementing infrastructure-as-code, continuous testing, and intelligent monitoring for rapid iterations."
+    },
+    {
+     "title": "Managed Cloud Services",
+     "text": "By partnering with Cubix, you work with a dedicated cloud team, architecting solutions and optimizing costs by proactively identifying issues before they impact user experience."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "We are a Leading cloud Development Company",
+   "text": [],
+   "items": [
+    {
+     "title": "Superior Technical Expertise",
+     "text": "With cloud architects and software developers boasting expertise across AWS, Azure, and GCP, we create custom cloud solutions that unlock better scalability, cost savings, and reliability."
+    },
+    {
+     "title": "Experience Across Cloud Platforms",
+     "text": "Our cloud developers and DevOps engineers use their experience to deliver unmatched business value and help you innovate, automate, and scale your operations."
+    },
+    {
+     "title": "Custom Cloud Software Solutions",
+     "text": "Our consultants analyze your current IT infrastructure and deliver ideal cloud strategies, solutions, and development teams to accelerate your business initiatives."
+    },
+    {
+     "title": "Agile Mindset and Approach",
+     "text": "As your agile cloud application development partner, we focus on rapid iterations and continuous delivery of feature-rich applications that adapt to evolving environments."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "Our cloud Software Development Process",
+   "text": [],
+   "items": [
+    {
+     "title": "Discovery & Planning",
+     "text": "We start by understanding your business, current IT infrastructure, products, and users to create the perfect cloud application development and migration roadmap.",
+     "num": "01"
+    },
+    {
+     "title": "Design & Prototyping",
+     "text": "Next, our UX experts design user-friendly interfaces while developers build functional prototypes to demonstrate key user journeys for client and user feedback.",
+     "num": "02"
+    },
+    {
+     "title": "Development",
+     "text": "With final designs and prototypes approved, our agile cloud application development teams create a robust backend architecture, cloud data models, and front-end functionality.",
+     "num": "03"
+    },
+    {
+     "title": "Testing & Launch",
+     "text": "Your cloud software solution then undergoes extensive QA, where every feature is validated against our functionality, performance, usability, and security standards.",
+     "num": "04"
+    },
+    {
+     "title": "Ongoing Support",
+     "text": "Once we launch your custom cloud application, our teams continuously manage your environments, monitor usage, streamline performance, and optimize costs and resources.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Industries We serve",
+   "text": [],
+   "items": [
+    {
+     "title": "Automotive",
+     "text": ""
+    },
+    {
+     "title": "B2B",
+     "text": ""
+    },
+    {
+     "title": "Healthcare",
+     "text": ""
+    },
+    {
+     "title": "Education",
+     "text": ""
+    },
+    {
+     "title": "Ecommerce",
+     "text": ""
+    },
+    {
+     "title": "Food",
+     "text": ""
+    },
+    {
+     "title": "Manufacturing",
+     "text": ""
+    },
+    {
+     "title": "Fashion",
+     "text": ""
+    },
+    {
+     "title": "CRM",
+     "text": ""
+    },
+    {
+     "title": "Logistics",
+     "text": ""
+    },
+    {
+     "title": "Travel",
+     "text": ""
+    },
+    {
+     "title": "Legal",
+     "text": ""
+    },
+    {
+     "title": "Agriculture",
+     "text": ""
+    },
+    {
+     "title": "Finance",
+     "text": ""
+    },
+    {
+     "title": "Real Estate",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our success stories",
+   "text": [],
+   "items": [
+    {
+     "title": "Digitizing Pediatric Pre-Operative Workflows Intelligently",
+     "text": "PreOpApp™ Kids is an interactive mobile application simplifying pediatric surgery preparation through an engaging educational experience."
+    },
+    {
+     "title": "AR-Powered Golf Training App for Improving Skills",
+     "text": "4par is an AR-powered golf training app that helps players improve their skills and performance."
+    },
+    {
+     "title": "Global E-Learning App Bridging Learners & Tutors",
+     "text": "Horof is an online learning platform that brings together talented tutors and motivated learners."
+    },
+    {
+     "title": "Emergency Response & Safety Awareness Mobile App",
+     "text": "SES Live Safety is a mobile app that translates complex safety procedures into easy-to-follow guides for faster emergency response."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Our clients simply love What we do",
+   "text": [
+    "Proud to serve as the innovation partner for industry leaders who have experienced our expertise and excellence firsthand."
+   ],
+   "items": [
+    {
+     "name": "Kimberly A. Dalius",
+     "role": "Founder",
+     "title": "",
+     "quote": "Cubix successfully built the application, and the client is waiting for Appstore and Playstore approval. The project manager communicated primarily on Zoom and Slack, frequently providing updates. Above all, their genuine interest in the project and in-depth knowledge in this field were notable.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Jackie Dallas",
+     "role": "Director",
+     "title": "",
+     "quote": "Cubix managed to provide successful support and development in a timely manner. The app is still in preparation for the beta launch, but it has been receiving a lot of positive feedback from the client. The team provided excellent workflow and communication throughout the project.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Hamed Al Zadjal",
+     "role": "Digital Manager",
+     "title": "",
+     "quote": "The engagement met the expectations of the internal team. Cubix successfully worked within the robust scope, often going above and beyond to ensure client satisfaction. The team provides clients with a high level of support while still working quickly and creatively.",
+     "project": "",
+     "country": ""
+    },
+    {
+     "name": "Geoffrey Anderson",
+     "role": "Co-Founder and CEO",
+     "title": "",
+     "quote": "Cubix produced clean code and the app got positive reviews. While there were staffing and language issues, the overall experience was positive. The assigned resources were attentive and fixed problems within a day.",
+     "project": "",
+     "country": ""
+    }
+   ]
+  }
+ ]
+}

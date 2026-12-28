@@ -1,0 +1,213 @@
+{
+ "slug": "e-learning",
+ "source": null,
+ "label": "E-Learning",
+ "metaTitle": "E-Learning App Development Solution | Cubix",
+ "description": "Launch a branded learning platform with courses, live classes, quizzes, certificates and payments, ready for schools, training companies and enterprise academies.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "E-Learning Platform Solution",
+   "text": [
+    "Launch a branded learning platform with courses, live classes, quizzes, certificates and payments, ready for schools, training companies and enterprise academies."
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Challenges",
+   "heading": "Problems We Solve for Educators",
+   "text": [
+    "Scattered tools and low completion rates make online learning hard to run."
+   ],
+   "items": [
+    {
+     "title": "Too Many Disconnected Tools",
+     "text": "Courses, live classes, payments and progress tracking live in one platform instead of five."
+    },
+    {
+     "title": "Low Learner Engagement",
+     "text": "Quizzes, progress tracking, badges and reminders keep learners coming back."
+    },
+    {
+     "title": "Hard to Sell Courses",
+     "text": "Built-in checkout, subscriptions and coupons turn content into revenue."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Ecosystem",
+   "heading": "One Ecosystem, Three Connected Apps",
+   "text": [
+    "Learners, instructors and administrators each get the tools they need."
+   ],
+   "items": [
+    {
+     "title": "Learner App",
+     "text": "Browse and enrol in courses, watch lessons offline, join live classes, take quizzes and earn certificates."
+    },
+    {
+     "title": "Instructor Portal",
+     "text": "Build courses, upload videos and files, run live sessions, grade assignments and track class progress."
+    },
+    {
+     "title": "Admin Panel",
+     "text": "Manage users, courses, pricing, cohorts, payouts and reports across the whole academy."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "label": "Features",
+   "heading": "Core Learning Features",
+   "text": [
+    "A complete learning experience from first lesson to certificate."
+   ],
+   "items": [
+    {
+     "title": "Content",
+     "list": [
+      "Video, PDF and SCORM lessons",
+      "Course and module builder",
+      "Drip release and cohorts",
+      "Offline downloads"
+     ]
+    },
+    {
+     "title": "Live Learning",
+     "list": [
+      "Live classes and webinars",
+      "Chat, Q&A and polls",
+      "Recordings on demand",
+      "Calendar and reminders"
+     ]
+    },
+    {
+     "title": "Assessment",
+     "list": [
+      "Quizzes and assignments",
+      "Auto and manual grading",
+      "Progress tracking",
+      "Certificates on completion"
+     ]
+    },
+    {
+     "title": "Monetisation",
+     "list": [
+      "One-time and subscription plans",
+      "Coupons and bundles",
+      "Instructor revenue share",
+      "Corporate seat licences"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Workflow",
+   "heading": "How Learning Flows",
+   "text": [
+    "From discovery to certification."
+   ],
+   "items": [
+    {
+     "title": "Discover",
+     "text": "Learners find a course through search, categories or recommendations."
+    },
+    {
+     "title": "Enrol",
+     "text": "They pay or join with an invite and get instant access."
+    },
+    {
+     "title": "Learn",
+     "text": "Lessons, live classes and discussions run on any device."
+    },
+    {
+     "title": "Assess",
+     "text": "Quizzes and assignments measure progress along the way."
+    },
+    {
+     "title": "Certify",
+     "text": "Completion unlocks a certificate and the next recommended course."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "label": "Tech Stack",
+   "heading": "Technology and Integrations",
+   "text": [
+    "Reliable video delivery and the integrations academies rely on."
+   ],
+   "tags": [
+    "React Native",
+    "Flutter",
+    "Swift",
+    "Kotlin",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Firebase",
+    "AWS MediaConvert",
+    "Vimeo",
+    "Zoom SDK",
+    "WebRTC",
+    "SCORM / xAPI",
+    "Stripe"
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "Business Impact",
+   "heading": "Business Impact and ROI",
+   "text": [
+    "What a dedicated learning platform delivers."
+   ],
+   "items": [
+    {
+     "title": "New Recurring Revenue",
+     "text": "Subscriptions and course bundles create predictable income."
+    },
+    {
+     "title": "Higher Completion Rates",
+     "text": "Progress tracking and reminders keep learners moving."
+    },
+    {
+     "title": "Lower Training Cost",
+     "text": "Enterprise teams train at scale without classroom overhead."
+    },
+    {
+     "title": "Your Brand, Your Data",
+     "text": "Own the learner relationship instead of renting it from a marketplace."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently Asked Questions",
+   "text": [
+    "Questions from schools, edtech startups and L&D teams."
+   ],
+   "items": [
+    {
+     "q": "Can we use it for internal corporate training?",
+     "a": "Yes. The platform supports private academies with teams, assigned courses, completion reports and SSO."
+    },
+    {
+     "q": "Do you support live classes?",
+     "a": "Yes. Live sessions with chat, Q&A, polls and recordings are built in or connected through tools like Zoom."
+    },
+    {
+     "q": "Can we import existing SCORM courses?",
+     "a": "Yes. SCORM and xAPI content can be uploaded and tracked alongside native lessons."
+    },
+    {
+     "q": "Can instructors earn revenue on the platform?",
+     "a": "Yes. Marketplace mode supports instructor payouts with configurable revenue share."
+    }
+   ]
+  }
+ ]
+}

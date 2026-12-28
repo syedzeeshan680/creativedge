@@ -1,0 +1,421 @@
+{
+ "slug": "mobile-wallet-development",
+ "source": "https://www.cubix.co/mobile-wallet-development/",
+ "label": "mobile-wallet-development",
+ "metaTitle": "Mobile Wallet Development Services",
+ "description": "Cubix offers mobile wallet development services for fintech, retail, and banking businesses, with secure payments, custom features, and scalable infrastructure.",
+ "blocks": [
+  {
+   "type": "hero",
+   "heading": "Mobile Wallet Development Company",
+   "text": [
+    "Money moved into people's pockets years ago. Cubix has spent 18+ years building the payment rails behind that shift, becoming a mobile wallet development company startups trust."
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Our Mobile wallet development services at Cubix",
+   "text": [
+    "Payment habits shift fast, and so do the businesses chasing them. Our mobile wallet development services flex around your stage, your users, and the outcomes you're actually chasing this quarter."
+   ],
+   "items": [
+    {
+     "title": "Custom Digital Wallet Solutions",
+     "text": "No two payment businesses run the same playbook, so we don't hand out templates. Every wallet is engineered around your specific transaction flows and compliance needs."
+    },
+    {
+     "title": "Wallet Interface Design",
+     "text": "A confusing checkout kills conversion faster than any bug. We design wallet screens people trust instantly, tap through quickly, and actually enjoy returning to."
+    },
+    {
+     "title": "Payment & Wallet Integration",
+     "text": "Old ledgers, new rails, dozens of processors. We stitch it all into one dependable wallet backend, so switching providers never means rebuilding your app."
+    },
+    {
+     "title": "Security Testing & PCI-DSS",
+     "text": "We stress-test every wallet against fraud attempts, edge-case failures, and audit requirements long before a compliance officer ever asks a question."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "heading": "Nearly two decades, one growing book of trust",
+   "text": [
+    "Payment apps don't earn loyalty through marketing; they earn it transaction by transaction. Cubix has spent almost 18 years proving reliability at scale, turning first downloads into daily habits users actually rely on."
+   ],
+   "stats": [
+    {
+     "value": "18+",
+     "label": "Years Building Fintech Products"
+    },
+    {
+     "value": "1,300+",
+     "label": "Wallets, Apps & Platforms"
+    },
+    {
+     "value": "600+",
+     "label": "Businesses Trusting Us"
+    },
+    {
+     "value": "350+",
+     "label": "Engineers & Designers"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Technology that sits underneath a wallet worth trusting",
+   "text": [
+    "Anyone can wrap a balance and a button in an app icon. What separates a wallet users trust with rent money from one they delete after a bad experience is everything happening beneath the surface, and at Cubix, those foundational choices get made with 18 years of payment engineering behind them."
+   ],
+   "items": [
+    {
+     "title": "Fraud Detection Powered by Machine Learning",
+     "text": "Every transaction teaches our models something new about what normal spending looks like for that specific user. When a pattern breaks, the system flags it in milliseconds, not after a chargeback lands. That's the difference between a wallet that reacts to fraud and one that quietly prevents it."
+    },
+    {
+     "title": "Biometric Login & Authentication",
+     "text": "Make account access easier with fingerprint, face, and voice authentication. We integrate biometric checks that help users sign in with fewer steps and less reliance on passwords. A simpler login experience reduces friction when users open the app, check their balance, or manage everyday transactions."
+    },
+    {
+     "title": "Nfc & Tap-to-pay Engineering",
+     "text": "Standing at a register waiting for a payment to process feels like an eternity now. We build the tap-to-pay layer that talks to point-of-sale terminals instantly, confirms the charge before doubt creeps in, and gets your customer walking out the door before they've even put their phone away again, already planning to return."
+    },
+    {
+     "title": "Cloud Infrastructure That doesn't Flinch under Load",
+     "text": "Payday, holidays, viral moments, wallets get hammered at the worst possible times. We build on AWS, Google Cloud, and Azure with elastic scaling baked into the architecture from day one, so a sudden traffic spike becomes a routine non-event instead of an outage your support team has to apologize for."
+    },
+    {
+     "title": "Spending Analytics & Behavioral Intelligence",
+     "text": "Turn everyday app activity into clear insights with Firebase, BigQuery, and Mixpanel connected to your backend. Monitor taps, transfers, and top-ups to understand spending patterns as they develop. Give your team fresh data to assess user behavior, guide product improvements, and act before the monthly report arrives."
+    },
+    {
+     "title": "Blockchain-backed Crypto Wallets",
+     "text": "We build blockchain wallets that let users verify transaction records and interact with smart contracts. Clearly defined contract rules support automated transactions, while accessible records help users review activity. This gives your wallet a transparent foundation for managing digital assets and tracking transfers."
+    }
+   ]
+  },
+  {
+   "type": "cases",
+   "heading": "Real wallets, real transaction volume, real business impact",
+   "text": [
+    "Our case studies showcase Cubix’s experience in building reliable digital products for businesses across industries, combining technical expertise and practical solutions to create applications that meet real business needs and support long-term growth."
+   ],
+   "items": [
+    {
+     "title": "Telemetryx: long-term financial forecasting Web App",
+     "text": "Cubix developed Telemetryx, a financial forecasting web app that transforms complex Excel-based calculations into accurate, automated projections for up to 30 years. The platform helps HOA managers, contractors, and financial planners reduce manual errors, access clear financial reports, and make informed long-term planning decisions through intuitive dashboards and collaborative tools."
+    },
+    {
+     "title": "Wedisphere: AI-Powered professional networking platform",
+     "text": "Cubix developed Wedisphere, an AI-powered networking platform built for wedding professionals. Our QA team validated AI-driven recommendations, user collaboration features, subscription management, and platform integrations while ensuring consistent performance, data accuracy, and a seamless experience across devices."
+    },
+    {
+     "title": "SES live safety: emergency response mobile App",
+     "text": "Cubix engineered SES Live Safety, an advanced workplace safety Mobile application built with React Native, Node.js, and PostgreSQL, designed to improve emergency preparedness by enabling real-time alerts, location-based assistance, coordination tools, and seamless communication for faster, more effective organizational response during critical situations and emergencies."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "heading": "Hear it from the people whose money runs through what we built",
+   "text": [
+    "Anyone can claim their wallets are secure and their teams are responsive. We'd rather let the founders and finance leads who actually shipped with us tell you whether that held up once real users and real transactions showed up.",
+    "Cubix did an excellent job, particularly with the dashboard and front-end development. The GUI was outstanding, and the team was exceptionally easy to work with and communicate with."
+   ],
+   "tags": [
+    "Vanessa Osbourne",
+    "Founder, CEO of Smart Emergency Solutions",
+    "600+",
+    "SATISFIED CLIENTS"
+   ]
+  },
+  {
+   "type": "steps",
+   "heading": "A five-stage build process shaped by fintech's zero-margin-for-error reality",
+   "text": [
+    "Hiring wallet developers means trusting someone with your users' money, so Cubix runs every engagement through a disciplined process designed to catch problems before they ever reach production."
+   ],
+   "items": [
+    {
+     "title": "Discovery & Strategy",
+     "text": "We start by mapping how money should actually move through your product, then build a roadmap around that reality instead of a generic template borrowed from someone else's app.",
+     "num": "01"
+    },
+    {
+     "title": "Interface Design",
+     "text": "Every screen gets tested against a simple question: would a first-time user trust this enough to link their real bank account here without hesitating?",
+     "num": "02"
+    },
+    {
+     "title": "Agile Build Sprints",
+     "text": "Two-week cycles keep progress visible and honest. You see working features constantly, not a mysterious black box that only opens near launch day.",
+     "num": "03"
+    },
+    {
+     "title": "Security & QA",
+     "text": "We hammer every build with penetration testing, device coverage, and compliance checks, because a wallet bug isn't an inconvenience, it's someone's money.",
+     "num": "04"
+    },
+    {
+     "title": "Launch & Ongoing Support",
+     "text": "Shipping is the start, not the finish. We stay on to patch, monitor, and evolve the wallet as regulations shift and your user base keeps growing.",
+     "num": "05"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "One payment engine, reshaped for how every industry actually spends",
+   "text": [
+    "A hospital wallet and a retail wallet solve completely different problems even though both move money. Cubix brings sector-specific fluency to every build, so the solution fits how your industry actually operates, not a repurposed template."
+   ],
+   "items": [
+    {
+     "title": "Banking",
+     "text": "Wallets built for how banks actually move regulated money."
+    },
+    {
+     "title": "Fintech",
+     "text": "Digital wallet platforms that make financial access effortless."
+    },
+    {
+     "title": "Retail & E-Commerce",
+     "text": "Tap-to-pay and QR checkout that shorten every line."
+    },
+    {
+     "title": "Travel",
+     "text": "Wallets that follow travelers across currencies and borders."
+    },
+    {
+     "title": "Healthcare",
+     "text": "Patient billing made painless through secure wallet flows."
+    },
+    {
+     "title": "Food & Beverage",
+     "text": "Tap-and-go ordering that keeps kitchens moving fast."
+    },
+    {
+     "title": "Fashion and Apparel",
+     "text": "Checkout experiences as polished as the products."
+    },
+    {
+     "title": "Enterprise",
+     "text": "Wallet infrastructure built to survive enterprise scale."
+    },
+    {
+     "title": "Fitness",
+     "text": "Reward-linked wallets that turn spending into motivation."
+    },
+    {
+     "title": "Automotive",
+     "text": "In-dash and in-app payments for the connected vehicle."
+    },
+    {
+     "title": "Education",
+     "text": "Campus wallets that simplify tuition and everyday fees."
+    },
+    {
+     "title": "Logistics",
+     "text": "Driver and fleet payments tracked in real time, always."
+    },
+    {
+     "title": "B2B Software",
+     "text": "Vendor and invoice payments without the paperwork chase."
+    },
+    {
+     "title": "Finance",
+     "text": "Crypto and fiat wallets built for serious transaction volume."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "Why businesses choose Cubix for the app development",
+   "text": [
+    "Anyone can promise a secure wallet. Fewer companies can back that promise with 18 years of fintech delivery, enterprise clients like Walmart and DreamWorks, and engineers who've actually shipped products handling real customer money at scale."
+   ],
+   "items": [
+    {
+     "title": "Payment-Focused Engineers",
+     "text": "350+ developers who've spent years specifically inside Kotlin and Java payment systems, not generalists learning fintech compliance on your project's dime."
+    },
+    {
+     "title": "Transparent Agile Delivery",
+     "text": "Stay informed about every sprint, decision, and tradeoff in your payments project, with clear updates that help you track progress and plan your next steps."
+    },
+    {
+     "title": "Round-the-Clock Monitoring",
+     "text": "Wallets don't get to go down at 2am just because it's inconvenient. Our support team watches uptime and transaction health continuously, every single day."
+    },
+    {
+     "title": "Built to Scale Without Rewrites",
+     "text": "We plan your application architecture for growth from the first sprint, helping it handle more users and rising demand while reducing the risk of costly rework."
+    },
+    {
+     "title": "Compliance-First Engineering",
+     "text": "PCI-DSS isn't bolted on at the end. Security and regulatory requirements shape architecture decisions from day one, saving painful rework down the line."
+    },
+    {
+     "title": "A Delivery Record That Speaks For Itself",
+     "text": "With 1,300+ products shipped across 20+ industries, we draw on past experience to identify wallet development challenges early and address issues before launch."
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "heading": "Technologies powering our Mobile wallet applications",
+   "text": [
+    "Our wallet builds run on tools proven under real transaction load, not whatever happens to be trending."
+   ],
+   "items": [
+    {
+     "title": "Languages",
+     "list": [
+      "Java",
+      "Kotlin",
+      "JavaScript",
+      "Dart"
+     ]
+    },
+    {
+     "title": "Frameworks",
+     "list": [
+      "Flutter",
+      "React Native"
+     ]
+    },
+    {
+     "title": "Databases",
+     "list": [
+      "Firebase",
+      "SQLite",
+      "Realm",
+      "PostgreSQL"
+     ]
+    },
+    {
+     "title": "Payments & Security",
+     "list": [
+      "NFC",
+      "QR Code",
+      "Biometric Authentication",
+      "PCI-DSS"
+     ]
+    },
+    {
+     "title": "Blockchain",
+     "list": [
+      "Ethereum",
+      "Solana",
+      "Hyperledger"
+     ]
+    },
+    {
+     "title": "Tools",
+     "list": [
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "Jenkins"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "heading": "A well-built wallet drives business growth",
+   "text": [
+    "A mobile wallet isn't just a convenience feature bolted onto your product, it's a growth engine that keeps working long after launch day, if it's built correctly from the start."
+   ],
+   "items": [
+    {
+     "title": "New Revenue Streams",
+     "text": "Transaction fees, premium tiers, and cashback partnerships all become viable once users trust your wallet enough to store a real balance. Cubix architects wallets specifically to support these revenue layers from day one, rather than bolting monetization onto a product that was never designed to carry it, so income scales alongside usage. Let's Discuss"
+    },
+    {
+     "title": "Compliance-Grade Security",
+     "text": "Every stored card, balance, and transaction history is a target, and users know it. We build PCI-DSS aligned architecture, encrypted data pipelines, and layered fraud protection into every wallet, turning security from a checkbox into a genuine selling point that reduces churn and builds lasting customer confidence."
+    },
+    {
+     "title": "Access to a Cashless Generation",
+     "text": "Cash is disappearing from daily transactions faster than most roadmaps account for, and an entire generation now expects to pay with a tap instead of a card or bill. Cubix builds wallets ready to capture that shift immediately, positioning your brand inside a payment habit that's only getting more universal,"
+    },
+    {
+     "title": "Stronger Brand Recall",
+     "text": "A wallet sitting on someone's home screen gets opened daily, unlike most apps people forget within a week. That kind of routine visibility builds brand familiarity organically, turning a functional payment tool into a recurring touchpoint that keeps your business top of mind long after the initial download decision was made."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "heading": "Hear from our valued clients",
+   "text": [],
+   "items": [
+    {
+     "name": "Omar Khaled",
+     "role": "CPO at Glamic Inc",
+     "title": "Highly Professional Team Delivering Quality at Speed with Clear Expectations",
+     "quote": "Team at Cubix are very professional. They are capable of developing anything and in high quality in a short amount of time. However, you need to be very clear with your expectations to avoid any delays.",
+     "project": "Social Networking App for Beauty Professionals",
+     "country": "Canada"
+    },
+    {
+     "name": "Jean Franco Rivera",
+     "role": "President/Owner at JFR FINANCING LLC",
+     "title": "DEW is a blockchain-powered global domino platform for playing, hosting tournaments, and earning real rewards, built with Cubix.",
+     "quote": "The Domino NFT Game, also known as \"Domino Earning World (DEW)\", is a decentralized blockchain-based gaming platform that will bring together millions of domino enthusiasts in a community where you can buy, make your own, host games and tournaments at domino centers, with rewards such as real cash prizes, and morCubix, With its headquarters in Florida, USA, serves my company in the development of DEW for a worldwide deployment supporting innovative digital products that help me reach my goal",
+     "project": "Blockchain-Based Dominoes Mobile Gaming App",
+     "country": "Florida"
+    },
+    {
+     "name": "Kimberly A. Dalius M.S.Ed. M.C.P.C.",
+     "role": "Founder/CEO at Pauseitive LLC",
+     "title": "Cubix perfectly aligned with my vision, delivering an innovative product with precision, dedication, and excellence.",
+     "quote": "Cubix's press release on Pauseitive summed up my experience, fantastic! So on point with my goal directives! I'm so impressed! Honestly, it's been a pleasure working with the entire team through this development process. Thank you for your dedication, motivation, and, most importantly, your genuine efficacy in bringing this innovative and creative digital tool to the market.",
+     "project": "Mental Health & Wellness App for Employees",
+     "country": "Florida, United States"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "heading": "Frequently asked questions",
+   "text": [],
+   "items": [
+    {
+     "q": "Still looking for wallet development answers?",
+     "a": "If so, feel free to contact us. Our team is always ready to help you understand your options and make sure you have everything you need to move forward with confidence."
+    },
+    {
+     "q": "What does it actually cost to build a mobile wallet app?",
+     "a": "Pricing depends on scope: a basic eWallet with card storage and transfers sits at one end, while a full crypto wallet development project with blockchain integration, NFC payments, and multi-region PCI-DSS compliance sits at the other. Most Cubix mobile wallet development projects fall between $40,000 and $250,000+. We scope a fixed estimate after a discovery call, so you're never guessing."
+    },
+    {
+     "q": "How long does an eWallet build usually take from kickoff to launch?",
+     "a": "A focused MVP with core wallet features — onboarding, balance management, and basic payments — typically ships in 10 to 14 weeks. Adding NFC payment app development, biometric authentication, or crypto wallet functionality extends that to 16–24 weeks. We break every timeline into two-week sprints so you always know exactly where the build stands."
+    },
+    {
+     "q": "What kinds of custom digital wallet solutions has Cubix shipped before?",
+     "a": "Our mobile wallet app developers have delivered consumer eWallets, cross-exchange crypto wallets, in-store NFC payment apps, loyalty-linked retail wallets, and enterprise B2B payment platforms. Whatever the use case, each build is engineered as a custom digital wallet solution around your specific transaction flows rather than adapted from a generic template."
+    },
+    {
+     "q": "How is PCI-DSS compliance handled across the build?",
+     "a": "Compliance isn't a final checklist item — it shapes architecture from day one. We handle secure mobile wallet integration with encrypted data pipelines, tokenized card storage, and access controls designed around PCI-DSS requirements from the first sprint, then validate everything through dedicated security testing before launch and again at every major release."
+    },
+    {
+     "q": "What's in the standard tech stack for a Cubix wallet project?",
+     "a": "Most builds run on Kotlin, Java, or React Native for the app layer; Firebase, PostgreSQL, or Realm for data; and AWS, Google Cloud, or Azure for backend infrastructure. Wallets requiring crypto wallet development add Ethereum, Solana, or Hyperledger, while every project includes NFC, QR code, and biometric authentication support as standard, not an upsell."
+    },
+    {
+     "q": "How do we get started working with your wallet app developers?",
+     "a": "Book an introductory call through the contact form below. We'll walk through your payment flows, compliance requirements, and target launch window, then follow up with a scoped proposal and timeline within a few business days — no lengthy sales process before you get real answers."
+    },
+    {
+     "q": "What actually makes Cubix a trusted leader in this space?",
+     "a": "18+ years of fintech delivery, 1,300+ shipped digital products, and a client roster that includes Walmart and DreamWorks back that claim with more than marketing language. As a most-rated mobile wallet development company, our track record across banking, crypto, and retail payment builds speaks louder than any pitch deck could."
+    }
+   ]
+  }
+ ]
+}
